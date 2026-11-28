@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:22:50+02:00",
+  "updatedAt": "2026-11-28T20:16:00+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -31,10 +31,15 @@
   "periods": {
     "today": {
       "site": {
-        "revenue": 2209.85,
-        "orders": 7
+        "revenue": 3486.55,
+        "orders": 11
       },
       "byState": [
+        {
+          "state": "CA",
+          "revenue": 726.75,
+          "orders": 1
+        },
         {
           "state": "NY",
           "revenue": 661.3,
@@ -59,11 +64,26 @@
           "state": "CO",
           "revenue": 228.65,
           "orders": 1
+        },
+        {
+          "state": "NJ",
+          "revenue": 186.15,
+          "orders": 1
+        },
+        {
+          "state": "OH",
+          "revenue": 186.15,
+          "orders": 1
+        },
+        {
+          "state": "CT",
+          "revenue": 177.65,
+          "orders": 1
         }
       ],
       "repeatCustomers": {
         "count": 0,
-        "totalCustomers": 7,
+        "totalCustomers": 11,
         "percent": 0.0
       },
       "closedDeals": {
@@ -71,20 +91,20 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 50.57,
-        "google": 6.58
+        "meta": 920.02,
+        "google": 17.24
       },
-      "spend": 57.15,
+      "spend": 937.26,
       "analytics": {
-        "sessions": 767,
-        "transactions": 12
+        "sessions": 149,
+        "transactions": 1
       },
       "funnel": {
-        "visitors": 767,
-        "productViews": 707,
-        "addToCart": 52,
-        "checkout": 14,
-        "purchases": 12
+        "visitors": 149,
+        "productViews": 115,
+        "addToCart": 8,
+        "checkout": 0,
+        "purchases": 1
       }
     },
     "yesterday": {
@@ -139,32 +159,32 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 1651.92,
+        "meta": 1666.94,
         "google": 14.91
       },
-      "spend": 1666.83,
+      "spend": 1681.85,
       "analytics": {
-        "sessions": 2226,
-        "transactions": 38
+        "sessions": 940,
+        "transactions": 15
       },
       "funnel": {
-        "visitors": 2226,
-        "productViews": 1910,
-        "addToCart": 96,
-        "checkout": 47,
-        "purchases": 38
+        "visitors": 940,
+        "productViews": 849,
+        "addToCart": 60,
+        "checkout": 16,
+        "purchases": 15
       }
     },
     "last3d": {
       "site": {
-        "revenue": 13009.7,
-        "orders": 55
+        "revenue": 14286.4,
+        "orders": 59
       },
       "byState": [
         {
           "state": "CA",
-          "revenue": 2031.0,
-          "orders": 5
+          "revenue": 2757.75,
+          "orders": 6
         },
         {
           "state": "IL",
@@ -207,56 +227,61 @@
           "orders": 1
         },
         {
+          "state": "OH",
+          "revenue": 275.15,
+          "orders": 2
+        },
+        {
+          "state": "NJ",
+          "revenue": 275.15,
+          "orders": 2
+        },
+        {
           "state": "CO",
           "revenue": 228.65,
           "orders": 1
         },
         {
-          "state": "OH",
-          "revenue": 89.0,
+          "state": "CT",
+          "revenue": 177.65,
           "orders": 1
         },
         {
           "state": "ME",
           "revenue": 89.0,
           "orders": 1
-        },
-        {
-          "state": "NJ",
-          "revenue": 89.0,
-          "orders": 1
         }
       ],
       "repeatCustomers": {
         "count": 1,
-        "totalCustomers": 55,
-        "percent": 1.8
+        "totalCustomers": 59,
+        "percent": 1.7
       },
       "closedDeals": {
         "count": 0,
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 7427.94,
-        "google": 43.87
+        "meta": 7442.97,
+        "google": 54.53
       },
-      "spend": 7471.81,
+      "spend": 7497.5,
       "analytics": {
-        "sessions": 5224,
-        "transactions": 69
+        "sessions": 4511,
+        "transactions": 61
       },
       "funnel": {
-        "visitors": 5224,
-        "productViews": 4479,
-        "addToCart": 217,
-        "checkout": 82,
-        "purchases": 69
+        "visitors": 4511,
+        "productViews": 3924,
+        "addToCart": 194,
+        "checkout": 78,
+        "purchases": 61
       }
     },
     "last7d": {
       "site": {
-        "revenue": 24018.49,
-        "orders": 89
+        "revenue": 25295.19,
+        "orders": 93
       },
       "byState": [
         {
@@ -265,19 +290,19 @@
           "orders": 11
         },
         {
-          "state": "IL",
-          "revenue": 2322.45,
-          "orders": 4
+          "state": "CA",
+          "revenue": 2846.75,
+          "orders": 7
         },
         {
           "state": "NJ",
-          "revenue": 2292.2,
-          "orders": 5
+          "revenue": 2478.35,
+          "orders": 6
         },
         {
-          "state": "CA",
-          "revenue": 2120.0,
-          "orders": 6
+          "state": "IL",
+          "revenue": 2322.45,
+          "orders": 4
         },
         {
           "state": "NY",
@@ -320,6 +345,11 @@
           "orders": 1
         },
         {
+          "state": "OH",
+          "revenue": 275.15,
+          "orders": 2
+        },
+        {
           "state": "CO",
           "revenue": 228.65,
           "orders": 1
@@ -340,6 +370,11 @@
           "orders": 1
         },
         {
+          "state": "CT",
+          "revenue": 177.65,
+          "orders": 1
+        },
+        {
           "state": "VA",
           "revenue": 161.0,
           "orders": 2
@@ -350,11 +385,6 @@
           "orders": 1
         },
         {
-          "state": "OH",
-          "revenue": 89.0,
-          "orders": 1
-        },
-        {
           "state": "ME",
           "revenue": 89.0,
           "orders": 1
@@ -362,34 +392,34 @@
       ],
       "repeatCustomers": {
         "count": 4,
-        "totalCustomers": 88,
-        "percent": 4.5
+        "totalCustomers": 92,
+        "percent": 4.3
       },
       "closedDeals": {
         "count": 0,
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 12553.33,
+        "meta": 12568.36,
         "google": 119.28
       },
-      "spend": 12672.61,
+      "spend": 12687.64,
       "analytics": {
-        "sessions": 9325,
-        "transactions": 94
+        "sessions": 8713,
+        "transactions": 91
       },
       "funnel": {
-        "visitors": 9325,
-        "productViews": 7991,
-        "addToCart": 359,
-        "checkout": 110,
-        "purchases": 94
+        "visitors": 8713,
+        "productViews": 7396,
+        "addToCart": 355,
+        "checkout": 107,
+        "purchases": 91
       }
     },
     "last30d": {
       "site": {
-        "revenue": 43726.21,
-        "orders": 161
+        "revenue": 44833.62,
+        "orders": 164
       },
       "byState": [
         {
@@ -399,181 +429,8 @@
         },
         {
           "state": "CA",
-          "revenue": 3942.65,
-          "orders": 12
-        },
-        {
-          "state": "IL",
-          "revenue": 3798.9,
-          "orders": 8
-        },
-        {
-          "state": "NY",
-          "revenue": 3384.53,
-          "orders": 14
-        },
-        {
-          "state": "GA",
-          "revenue": 3041.77,
-          "orders": 10
-        },
-        {
-          "state": "NJ",
-          "revenue": 2937.65,
-          "orders": 8
-        },
-        {
-          "state": "PA",
-          "revenue": 1472.64,
-          "orders": 7
-        },
-        {
-          "state": "SC",
-          "revenue": 1314.6,
-          "orders": 3
-        },
-        {
-          "state": "VA",
-          "revenue": 1308.2,
-          "orders": 6
-        },
-        {
-          "state": "CT",
-          "revenue": 956.79,
-          "orders": 5
-        },
-        {
-          "state": "MA",
-          "revenue": 950.29,
-          "orders": 4
-        },
-        {
-          "state": "NV",
-          "revenue": 726.75,
-          "orders": 1
-        },
-        {
-          "state": "MD",
-          "revenue": 619.3,
-          "orders": 2
-        },
-        {
-          "state": "OR",
-          "revenue": 592.2,
-          "orders": 2
-        },
-        {
-          "state": "OH",
-          "revenue": 493.1,
-          "orders": 2
-        },
-        {
-          "state": "OK",
-          "revenue": 467.1,
-          "orders": 1
-        },
-        {
-          "state": "AZ",
-          "revenue": 404.1,
-          "orders": 1
-        },
-        {
-          "state": "MN",
-          "revenue": 367.2,
-          "orders": 1
-        },
-        {
-          "state": "TX",
-          "revenue": 306.18,
-          "orders": 2
-        },
-        {
-          "state": "WA",
-          "revenue": 259.25,
-          "orders": 2
-        },
-        {
-          "state": "CO",
-          "revenue": 228.65,
-          "orders": 1
-        },
-        {
-          "state": "KY",
-          "revenue": 223.2,
-          "orders": 1
-        },
-        {
-          "state": "NE",
-          "revenue": 201.0,
-          "orders": 1
-        },
-        {
-          "state": "MO",
-          "revenue": 188.1,
-          "orders": 1
-        },
-        {
-          "state": "AL",
-          "revenue": 177.65,
-          "orders": 1
-        },
-        {
-          "state": "MI",
-          "revenue": 146.85,
-          "orders": 2
-        },
-        {
-          "state": "KS",
-          "revenue": 143.65,
-          "orders": 1
-        },
-        {
-          "state": "ME",
-          "revenue": 89.0,
-          "orders": 1
-        }
-      ],
-      "repeatCustomers": {
-        "count": 16,
-        "totalCustomers": 155,
-        "percent": 10.3
-      },
-      "closedDeals": {
-        "count": 1,
-        "revenue": 100
-      },
-      "spendBreakdown": {
-        "meta": 21534.49,
-        "google": 431.55
-      },
-      "spend": 21966.04,
-      "analytics": {
-        "sessions": 18385,
-        "transactions": 158
-      },
-      "funnel": {
-        "visitors": 18385,
-        "productViews": 16501,
-        "addToCart": 699,
-        "checkout": 220,
-        "purchases": 158
-      }
-    },
-    "monthToDate": {
-      "site": {
-        "revenue": 43368.82,
-        "orders": 159
-      },
-      "byState": [
-        {
-          "state": "FL",
-          "revenue": 7765.95,
-          "orders": 23
-        },
-        {
-          "state": "CA",
-          "revenue": 3942.65,
-          "orders": 12
+          "revenue": 4669.4,
+          "orders": 13
         },
         {
           "state": "IL",
@@ -586,14 +443,14 @@
           "orders": 13
         },
         {
+          "state": "NJ",
+          "revenue": 3123.8,
+          "orders": 9
+        },
+        {
           "state": "GA",
           "revenue": 3041.77,
           "orders": 10
-        },
-        {
-          "state": "NJ",
-          "revenue": 2937.65,
-          "orders": 8
         },
         {
           "state": "PA",
@@ -611,19 +468,24 @@
           "orders": 6
         },
         {
-          "state": "MA",
-          "revenue": 950.29,
-          "orders": 4
+          "state": "CT",
+          "revenue": 1134.44,
+          "orders": 6
         },
         {
-          "state": "CT",
-          "revenue": 768.69,
+          "state": "MA",
+          "revenue": 950.29,
           "orders": 4
         },
         {
           "state": "NV",
           "revenue": 726.75,
           "orders": 1
+        },
+        {
+          "state": "OH",
+          "revenue": 679.25,
+          "orders": 3
         },
         {
           "state": "MD",
@@ -633,11 +495,6 @@
         {
           "state": "OR",
           "revenue": 592.2,
-          "orders": 2
-        },
-        {
-          "state": "OH",
-          "revenue": 493.1,
           "orders": 2
         },
         {
@@ -708,28 +565,201 @@
       ],
       "repeatCustomers": {
         "count": 16,
-        "totalCustomers": 153,
-        "percent": 10.5
+        "totalCustomers": 158,
+        "percent": 10.1
       },
       "closedDeals": {
         "count": 1,
         "revenue": 100
       },
       "spendBreakdown": {
-        "meta": 20833.74,
-        "google": 426.14
+        "meta": 21549.52,
+        "google": 431.55
       },
-      "spend": 21259.88,
+      "spend": 21981.07,
       "analytics": {
-        "sessions": 17369,
-        "transactions": 155
+        "sessions": 18414,
+        "transactions": 160
       },
       "funnel": {
-        "visitors": 17369,
-        "productViews": 15525,
-        "addToCart": 671,
-        "checkout": 197,
-        "purchases": 155
+        "visitors": 18414,
+        "productViews": 16344,
+        "addToCart": 705,
+        "checkout": 213,
+        "purchases": 160
+      }
+    },
+    "monthToDate": {
+      "site": {
+        "revenue": 44645.52,
+        "orders": 163
+      },
+      "byState": [
+        {
+          "state": "FL",
+          "revenue": 7765.95,
+          "orders": 23
+        },
+        {
+          "state": "CA",
+          "revenue": 4669.4,
+          "orders": 13
+        },
+        {
+          "state": "IL",
+          "revenue": 3798.9,
+          "orders": 8
+        },
+        {
+          "state": "NY",
+          "revenue": 3215.24,
+          "orders": 13
+        },
+        {
+          "state": "NJ",
+          "revenue": 3123.8,
+          "orders": 9
+        },
+        {
+          "state": "GA",
+          "revenue": 3041.77,
+          "orders": 10
+        },
+        {
+          "state": "PA",
+          "revenue": 1472.64,
+          "orders": 7
+        },
+        {
+          "state": "SC",
+          "revenue": 1314.6,
+          "orders": 3
+        },
+        {
+          "state": "VA",
+          "revenue": 1308.2,
+          "orders": 6
+        },
+        {
+          "state": "MA",
+          "revenue": 950.29,
+          "orders": 4
+        },
+        {
+          "state": "CT",
+          "revenue": 946.34,
+          "orders": 5
+        },
+        {
+          "state": "NV",
+          "revenue": 726.75,
+          "orders": 1
+        },
+        {
+          "state": "OH",
+          "revenue": 679.25,
+          "orders": 3
+        },
+        {
+          "state": "MD",
+          "revenue": 619.3,
+          "orders": 2
+        },
+        {
+          "state": "OR",
+          "revenue": 592.2,
+          "orders": 2
+        },
+        {
+          "state": "OK",
+          "revenue": 467.1,
+          "orders": 1
+        },
+        {
+          "state": "AZ",
+          "revenue": 404.1,
+          "orders": 1
+        },
+        {
+          "state": "MN",
+          "revenue": 367.2,
+          "orders": 1
+        },
+        {
+          "state": "TX",
+          "revenue": 306.18,
+          "orders": 2
+        },
+        {
+          "state": "WA",
+          "revenue": 259.25,
+          "orders": 2
+        },
+        {
+          "state": "CO",
+          "revenue": 228.65,
+          "orders": 1
+        },
+        {
+          "state": "KY",
+          "revenue": 223.2,
+          "orders": 1
+        },
+        {
+          "state": "NE",
+          "revenue": 201.0,
+          "orders": 1
+        },
+        {
+          "state": "MO",
+          "revenue": 188.1,
+          "orders": 1
+        },
+        {
+          "state": "AL",
+          "revenue": 177.65,
+          "orders": 1
+        },
+        {
+          "state": "MI",
+          "revenue": 146.85,
+          "orders": 2
+        },
+        {
+          "state": "KS",
+          "revenue": 143.65,
+          "orders": 1
+        },
+        {
+          "state": "ME",
+          "revenue": 89.0,
+          "orders": 1
+        }
+      ],
+      "repeatCustomers": {
+        "count": 16,
+        "totalCustomers": 157,
+        "percent": 10.2
+      },
+      "closedDeals": {
+        "count": 1,
+        "revenue": 100
+      },
+      "spendBreakdown": {
+        "meta": 21718.22,
+        "google": 436.81
+      },
+      "spend": 22155.03,
+      "analytics": {
+        "sessions": 17677,
+        "transactions": 159
+      },
+      "funnel": {
+        "visitors": 17677,
+        "productViews": 15782,
+        "addToCart": 687,
+        "checkout": 199,
+        "purchases": 159
       }
     }
   },
@@ -1041,11 +1071,11 @@
       },
       {
         "date": "2026-11-28",
-        "siteRevenue": 2209.85,
+        "siteRevenue": 3486.55,
         "closedDealsRevenue": 0,
-        "spend": 57.15,
-        "roasSite": 38.67,
-        "roasTotal": 38.67
+        "spend": 937.26,
+        "roasSite": 3.72,
+        "roasTotal": 3.72
       }
     ]
   }
