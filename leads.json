@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-11-29T07:10:00+02:00",
-  "scanDate": "2026-11-29",
+  "updatedAt": "2026-11-30T07:15:00+02:00",
+  "scanDate": "2026-11-30",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "48 שעות: 12 רשומות. עודכנו Tom Seymour, Brad Orelowitz, Rachel (We Will Dance) לפי הזמנות שופיפיי. CRM Tasks לא הורצו"
+      "note": "48 שעות: 7 רשומות, כולן כבר מטופלות בריצה קודמת. CRM Tasks לא נשלף, לכן לא נגעתי ב-Next Action Date של רשומות קיימות"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 40 שיחות, נסרק. אין שיחה תלויה חדשה מלבד Tom (הזמין) ושרשור Aviva/Fred Forster (כתובת בלבד)"
+      "note": "14 יום, 41 שיחות, נסרק. אין שיחה תלויה שדורשת תשובה היום. Adam ביקש עד מחר מידות, Tom הזמין"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "2d, buy.stripe.com 7d (רק אישור הזמנה #4507), סווף 30 יום category:primary החזיר ריק"
+      "note": "2d, buy.stripe.com 7d (אישור #4507 בלבד), סווף 30 יום category:primary החזיר ריק. נמצאו Heather Cohen, Betsy Stern, Glen Overhulser"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: אין חיבור פעיל ל-gmail (No active connection). לא נסרק"
+      "note": "לא נסרק. Composio לא נטען בריצה הזו (אין חיבור פעיל לפי הריצה הקודמת)"
     },
     "shopify": {
       "status": "ok",
-      "note": "26 הזמנות מ-27.11, כולן PAID. מדדי לקוחות לא עודכנו"
+      "note": "20 הזמנות מ-29.11, כולן PAID. לא נרשמו במנדיי חוץ מהקודמות. #4534 annamariekatz 143.12$ לקוחה קיימת, לא נרשם. מדדי לקוחות לא עודכנו"
     },
     "stripe": {
-      "status": "error",
-      "note": "Stripe דורש התחברות מחדש (OAuth). חיובים לא נסרקו"
+      "status": "ok",
+      "note": "100 חיובים נמשכו, 100 מתוכם מאז 07.10 בתוך 30 יום והחיוב ה-100 מ-13.11, כלומר יותר מ-100 בחודש, תקלה. נרשמו: Jason Birnhak 1,095$, Kari Altman 152$ (ליד חדש). 6 חיובים כבר מסומנים. ממתין לאלברט: Jonathan Alexander 65$ (28.11, כנראה הזמנת שופיפיי #4507)"
     },
     "autocalls": {
       "status": "ok",
-      "note": "12 שיחות מ-27.11, כולן תא קולי או קצרות, אין שיחה אמיתית חדשה מלבד Fred Epstein (82 שניות)"
+      "note": "7 שיחות מ-29.11, כולן תא קולי או קצרות, מלבד Fred Epstein 82 שניות שנסרק קודם"
     },
     "googleAnalytics": {
       "status": "error",
@@ -39,12 +39,12 @@
       "note": "לא נסרק בריצה זו"
     },
     "metaAds": {
-      "status": "error",
-      "note": "לא נסרק בריצה זו"
+      "status": "ok",
+      "note": "29.11 חשבון USD: הוצאה 1,723.80$, 26,220 חשיפות, 1,071 קליקים. חשבון השקלים לא נבדק"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "GREEN API: 153 הודעות נכנסות ב-5 ימים, 32 צ'אטים נסרקו בלי 429. lastOutgoingMessages ו-getChatHistory החזירו רק הודעות נכנסות, לכן לא ברור מי כבר נענה"
+      "note": "GREEN API: 179 הודעות נכנסות ב-5 ימים, 31 צ'אטים, כולם נשלפו בלי 429. outgoing לא זמין"
     },
     "calendar": {
       "status": "ok",
@@ -57,170 +57,181 @@
   },
   "needsAnswer": [
     {
+      "name": "Heather Cohen",
+      "why": "ביקשה: מסגרת או קנבס, שחור, לינק תשלום, זמן הכנה, בלי Am Yisrael Chai, חתימה. פגישה ביום חמישי. טיוטה מוכנה",
+      "channel": "Email עסקי",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Bruce Rubinberg (14349428395)",
+      "why": "שאל איך רוכשים ואם משלמים בלינק ואז שולחים כתובות. ליד חדש, נוצר במנדיי",
+      "channel": "WhatsApp",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Libby (16472336886)",
+      "why": "לקוחה שקיבלה Strong Together, רוצה יצירה 108-120 על 48-60 אינץ",
+      "channel": "WhatsApp",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Howard Steiman (14165055550)",
+      "why": "יצירה מותאמת לסטודיו ספינינג, רוכב אופניים בישראל עם אלמנטים יהודיים",
+      "channel": "WhatsApp",
+      "waitingDays": 1,
+      "urgency": "medium"
+    },
+    {
+      "name": "Betsy Stern",
+      "why": "Circle of Life 32 או 36 אינץ, קנבס מתוח או ממוסגר, רוצה ויז'ואל בחדר. טיוטה מוכנה",
+      "channel": "Email עסקי",
+      "waitingDays": 1,
+      "urgency": "medium"
+    },
+    {
       "name": "Rachel Horowitz (We Will Dance)",
-      "why": "הזמינה 40x30 embellished (#4520), שואלת כמה זמן ייקח",
+      "why": "הזמינה 40x30 embellished, שואלת אם 30 אורך או רוחב",
       "channel": "WhatsApp",
       "waitingDays": 1,
-      "urgency": "high"
+      "urgency": "medium"
     },
     {
-      "name": "Robin (3212776168)",
-      "why": "הזמינה 2 הדפסים ורוצה לדעת אם יגיעו עד הלילה השני של חנוכה",
+      "name": "Kari Altman",
+      "why": "שילמה 152$, שואלת מתי ישלח. נוצרה רשומה",
       "channel": "WhatsApp",
       "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "לקוחה 16472336886 (Strong Together)",
-      "why": "רוצה קנבס מותאם 108-120 על 48-60 אינץ'",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Stephen Glazer",
-      "why": "רוצה 1-2 יצירות עם מרקם, אחת מתנת חתונה",
-      "channel": "Email עסקי",
-      "waitingDays": 2,
-      "urgency": "high"
-    },
-    {
-      "name": "Sandy and Scott Cooksey",
-      "why": "שלחו תוכנית קומה ותמונות, שואלים על תאריכי מיאמי",
-      "channel": "Email עסקי",
-      "waitingDays": 1,
-      "urgency": "high"
+      "urgency": "medium"
     },
     {
       "name": "Glen Overhulser",
-      "why": "רוצה ציור אגרטל עם פרחים, מספר חדש 8283052742",
+      "why": "כתב ב-28.11 שמספרו החדש 8283052742 ומבקש שיחה על האגרטל עם פרחים",
       "channel": "Email עסקי",
-      "waitingDays": 1,
+      "waitingDays": 2,
       "urgency": "medium"
     },
     {
-      "name": "Brad Orelowitz",
-      "why": "שילם #4525, שאל על מסגרת לאימבליש",
+      "name": "Robin Friedman (3212776168)",
+      "why": "2 הדפסים, מגיעים עד הלילה השני של חנוכה? לא בלוח",
       "channel": "WhatsApp",
       "waitingDays": 2,
       "urgency": "medium"
     },
     {
-      "name": "Dan Cooper",
-      "why": "רוצה עצה לפני הזמנה",
+      "name": "Becky (19082569113)",
+      "why": "הדפס Tree of Life כחול בלי עברית, מתנת אניברסרי מההורים. לא בלוח",
       "channel": "WhatsApp",
       "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "לקוחה 12013908095",
-      "why": "מחכה לעדכון משלוח לפני 16.12",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "medium"
+      "urgency": "low"
     }
   ],
   "newYesterday": [
     {
-      "name": "Allison Kava",
-      "source": "מנדיי",
-      "detail": "רוצה אריה וזאב לנכדים, Unreachable"
+      "name": "Libby (Strong Together)",
+      "source": "WhatsApp",
+      "detail": "נוצרה רשומה, יצירה ענקית"
     },
     {
-      "name": "Fred Epstein",
-      "source": "מנדיי",
-      "detail": "Tree of Life מותאם למתנת חתונה, שיחת 82 שניות, אין סלוט בפגישה"
+      "name": "Bruce Rubinberg",
+      "source": "WhatsApp",
+      "detail": "נוצרה רשומה, רוצה לרכוש למשפחה"
     },
     {
-      "name": "Werner Svellingen",
-      "source": "מנדיי",
-      "detail": "New Lead בלי פרטים"
+      "name": "Howard Steiman",
+      "source": "WhatsApp",
+      "detail": "נוצרה רשומה, יצירה מותאמת"
+    },
+    {
+      "name": "Kari Altman",
+      "source": "Stripe+WhatsApp",
+      "detail": "נוצרה רשומה, שילמה 152$"
+    },
+    {
+      "name": "Betsy Stern",
+      "source": "מייל עסקי",
+      "detail": "נוצרה רשומה, Circle of Life"
     }
   ],
   "replied": [
     {
-      "name": "Tom Seymour",
-      "channel": "SMS",
-      "said": "הזמין Tree of Life מסגור ו-Hamsa קטן, #4516"
+      "name": "Heather Cohen",
+      "channel": "Email",
+      "said": "קיבלה את ההצעה ל-Tree of Life 60x40 ושאלה על תשלום וזמנים"
     },
     {
-      "name": "Annie (19175584859)",
-      "channel": "WhatsApp",
-      "said": "כתבה שהזמינה. הזמנה #4521 Annie Roth כנראה שלה, לא נרשם"
+      "name": "Tom Seymour",
+      "channel": "SMS",
+      "said": "הזמין הדפס מסגור ו-Hamsa (#4516), טופל"
     }
   ],
   "revenue": {
     "monthToDate": null,
-    "cashNotTurnover": null,
+    "cashNotTurnover": 1247,
     "openBalances": null,
     "currency": "USD",
-    "note": "לא חושב מחדש. נרשמו 2,362.05$ מעסקאות חדשות משופיפיי ב-29.11. Stripe מנותק"
+    "note": "לא חושב מחדש. כסף שנכנס ללא Close Date: Jason Birnhak 1,095 ו-Kari Altman 152, נכנס עוד לא שויך לעסקה"
   },
   "draftsPrepared": [
     {
-      "name": "Stephen Glazer",
+      "name": "Heather Cohen",
       "inbox": "business",
-      "gist": "מציע שליחה מגולגלת, סרטון של המרקם, שואל איזו יצירה",
+      "gist": "עונה על 6 השאלות: מסגור, שחור, תשלום, זמן, בלי Am Yisrael Chai, חתימה, ופגישת חמישי",
       "needsInput": false
     },
     {
-      "name": "Sandy and Scott Cooksey",
+      "name": "Betsy Stern",
       "inbox": "business",
-      "gist": "תודה על התוכנית, יחזור עם מידה, שואל רוחב קיר",
-      "needsInput": false
-    },
-    {
-      "name": "Glen Overhulser",
-      "inbox": "business",
-      "gist": "מאשר, שואל מידה וחדר",
+      "gist": "36 אינץ לקיר של 9 רגל, מציע ויז'ואל בחדר, שואל על איזה קיר",
       "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 3,
-    "created": 0,
+    "updated": 2,
+    "created": 5,
     "details": [
-      "Tom Seymour: Deal 886.05, Close 28.11, Paid 886.05, סטטוס Conversation Active",
-      "Brad Orelowitz: Deal ו-Paid 831.75, Close 29.11",
-      "Rachel (We Will Dance): Deal ו-Paid 644.25, Close 29.11"
+      "Jason Birnhak: Amount Paid 1,095, Conversation Active, סימון Stripe",
+      "Heather Cohen: Notes",
+      "נוצרו: Libby, Bruce Rubinberg, Howard Steiman, Kari Altman (Amount Paid 152), Betsy Stern"
     ]
   },
   "faults": [
     {
-      "what": "Stripe דורש OAuth מחדש, חיובים לא נסרקו",
-      "severity": "high"
-    },
-    {
-      "what": "Gmail פרטי: אין חיבור Composio",
+      "what": "Stripe: יותר מ-100 חיובים ב-30 יום, החיוב ה-100 מ-13.11. נדרש מנגנון מעבר ל-has_more",
       "severity": "medium"
     },
     {
-      "what": "אנליטיקס, גוגל אדס ומטא לא נסרקו",
-      "severity": "low"
-    },
-    {
-      "what": "הזמנה #4521 (Annie Roth, 644.25$) כנראה של Annie בטלפון 19175584859, לא נרשמה כי ההתאמה לא בטוחה",
+      "what": "Stripe: 83 חיובים בלי פרטי משלם, סך 34,400$ מ-13.11, אלברט לשייך",
       "severity": "medium"
     },
     {
-      "what": "הזמנות שופיפיי אחרות ב-27 עד 29.11 ללא ליד תואם נבדק במנדיי (לא נבדקו)",
+      "what": "Stripe: Jonathan Alexander 65$ (28.11, jona1214@yahoo.com) כנראה הזמנת שופיפיי #4507, לא נרשם, ממתין לאלברט",
+      "severity": "medium"
+    },
+    {
+      "what": "כפילות: Alejandro Altaras ו-Alejandro באותו טלפון 6095404025",
       "severity": "low"
     },
     {
-      "what": "Brad Orelowitz: התאמה לפי שם ומוצר בלבד, לוודא",
+      "what": "Gmail פרטי, Google Analytics ו-Google Ads לא נסרקו",
+      "severity": "medium"
+    },
+    {
+      "what": "הזמנות שופיפיי 29-30.11 (#4526 עד #4545) לא נרשמו במנדיי, ביניהן #4534 Anna Katz 143.12$ לקוחה קיימת",
       "severity": "low"
     }
   ],
-  "whatsappNote": "נסרק דרך GREEN API ב-2026-11-29, 32 צ'אטים. outgoing לא זמין",
+  "whatsappNote": "נסרק דרך GREEN API ב-2026-11-30, 31 צ'אטים פעילים. outgoing לא זמין, לא ברור מי כבר נענה",
   "meetings": [
     {
-      "when": "28.11 10:30 ET",
-      "who": "Sandy, ייעוץ אישי (Calendly)"
+      "when": "יום חמישי 03.12 ערב",
+      "who": "Heather Cohen, בולטימור"
     },
     {
-      "when": "26-27.5.2027",
-      "who": "JCC Dallas, תאריך להכרעה"
+      "when": "מ-05.12",
+      "who": "תערוכה במיאמי, Sandy ו-Scott Cooksey מתכננים להגיע"
     }
   ],
   "customerMetrics": {
@@ -245,22 +256,22 @@
     }
   ],
   "traffic": {
-    "note": "GA לא נסרק ב-23.11, ערכים ישנים",
+    "note": "GA לא נסרק, ערכים ישנים",
     "date": "2026-11-17",
     "sessions": 629,
     "avg7": 370,
-    "metaSpendUSD": 313.46,
+    "metaSpendUSD": 1723.8,
     "googleSpendUSD": 87.51,
     "organicSearch": 22,
     "unassignedPct": 17,
-    "metaSpendDate": "2026-11-18",
+    "metaSpendDate": "2026-11-29",
     "googleSpendDate": "2026-11-18"
   },
   "ads": {
     "meta": {
-      "spend": 1033.81,
-      "date": "2026-11-21",
-      "clicks": 1196
+      "spend": 1723.8,
+      "date": "2026-11-29",
+      "clicks": 1071
     },
     "google": {
       "spend": 87.51,
