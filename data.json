@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:22:04+02:00",
+  "updatedAt": "2026-12-02T20:23:20+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "אין חיבור פעיל ל-google_analytics ב-Composio בסשן הזה (No active connection found for toolkit google_analytics), נבדק עם COMPOSIO_MULTI_EXECUTE_TOOL"
+      "note": "אין חיבור פעיל ל-google_analytics ב-Composio בסשן הזה (No active connection found for toolkit google_analytics), נבדק עם COMPOSIO_MULTI_EXECUTE_TOOL ונסיון חיבור מחדש עם COMPOSIO_MANAGE_CONNECTIONS (status: initiated, 0 accounts)"
     }
   },
   "metaAccountNote": "חשבון Albert Levi Art (USD) בלבד, חשבון ILS בלי הוצאה ב-30 הימים האחרונים",
@@ -40,8 +40,8 @@
       ],
       "repeatCustomers": {"count": 1, "totalCustomers": 2, "percent": 50.0},
       "closedDeals": {"count": 1, "revenue": 3600},
-      "spendBreakdown": {"meta": 10.97, "google": 6.13},
-      "spend": 17.10,
+      "spendBreakdown": {"meta": 153.75, "google": 6.64},
+      "spend": 160.39,
       "analytics": {"sessions": 149, "transactions": 1},
       "funnel": {"visitors": 149, "productViews": 115, "addToCart": 8, "checkout": 0, "purchases": 1}
     },
@@ -62,8 +62,8 @@
       ],
       "repeatCustomers": {"count": 2, "totalCustomers": 11, "percent": 18.2},
       "closedDeals": {"count": 1, "revenue": 3600},
-      "spendBreakdown": {"meta": 1005.08, "google": 33.34},
-      "spend": 1038.42,
+      "spendBreakdown": {"meta": 1011.53, "google": 33.34},
+      "spend": 1044.87,
       "analytics": {"sessions": 940, "transactions": 15},
       "funnel": {"visitors": 940, "productViews": 849, "addToCart": 60, "checkout": 16, "purchases": 15}
     },
@@ -89,8 +89,8 @@
       ],
       "repeatCustomers": {"count": 3, "totalCustomers": 35, "percent": 8.6},
       "closedDeals": {"count": 3, "revenue": 5076},
-      "spendBreakdown": {"meta": 5778.60, "google": 61.23},
-      "spend": 5839.83,
+      "spendBreakdown": {"meta": 5785.21, "google": 61.74},
+      "spend": 5846.95,
       "analytics": {"sessions": 4511, "transactions": 61},
       "funnel": {"visitors": 4511, "productViews": 3924, "addToCart": 194, "checkout": 78, "purchases": 61}
     },
@@ -125,8 +125,8 @@
       ],
       "repeatCustomers": {"count": 5, "totalCustomers": 111, "percent": 4.5},
       "closedDeals": {"count": 4, "revenue": 5962.05},
-      "spendBreakdown": {"meta": 14946.43, "google": 149.94},
-      "spend": 15096.37,
+      "spendBreakdown": {"meta": 14953.04, "google": 149.94},
+      "spend": 15102.98,
       "analytics": {"sessions": 8713, "transactions": 91},
       "funnel": {"visitors": 8713, "productViews": 7396, "addToCart": 355, "checkout": 107, "purchases": 91}
     },
@@ -170,8 +170,8 @@
       ],
       "repeatCustomers": {"count": 19, "totalCustomers": 207, "percent": 9.2},
       "closedDeals": {"count": 5, "revenue": 6062.05},
-      "spendBreakdown": {"meta": 27959.59, "google": 523.24},
-      "spend": 28482.83,
+      "spendBreakdown": {"meta": 27966.20, "google": 523.24},
+      "spend": 28489.44,
       "analytics": {"sessions": 18414, "transactions": 160},
       "funnel": {"visitors": 18414, "productViews": 16344, "addToCart": 705, "checkout": 213, "purchases": 160}
     },
@@ -192,8 +192,8 @@
       ],
       "repeatCustomers": {"count": 3, "totalCustomers": 13, "percent": 23.1},
       "closedDeals": {"count": 1, "revenue": 3600},
-      "spendBreakdown": {"meta": 1016.05, "google": 39.47},
-      "spend": 1055.52,
+      "spendBreakdown": {"meta": 1165.28, "google": 39.98},
+      "spend": 1205.26,
       "analytics": {"sessions": 17677, "transactions": 159},
       "funnel": {"visitors": 17677, "productViews": 15782, "addToCart": 687, "checkout": 199, "purchases": 159}
     }
@@ -253,7 +253,7 @@
       {"date": "2026-11-29", "siteRevenue": 6062.8, "closedDealsRevenue": 2362.05, "spend": 1190.54, "roasSite": 5.09, "roasTotal": 7.08},
       {"date": "2026-11-30", "siteRevenue": 4868.72, "closedDealsRevenue": 1476, "spend": 960.95, "roasSite": 5.07, "roasTotal": 6.6},
       {"date": "2026-12-01", "siteRevenue": 2495.28, "closedDealsRevenue": 0, "spend": 791.36, "roasSite": 3.15, "roasTotal": 3.15},
-      {"date": "2026-12-02", "siteRevenue": 517.0, "closedDealsRevenue": 3600, "spend": 17.10, "roasSite": 30.23, "roasTotal": 240.76}
+      {"date": "2026-12-02", "siteRevenue": 517.0, "closedDealsRevenue": 3600, "spend": 160.39, "roasSite": 3.22, "roasTotal": 25.67}
     ]
   }
 }
