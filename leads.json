@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-01T07:15:00+02:00",
-  "scanDate": "2026-12-01",
+  "updatedAt": "2026-12-02T07:20:00+02:00",
+  "scanDate": "2026-12-02",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "48 שעות: 12 רשומות. CRM Tasks לא נשלף, לא נגעתי ב-Next Action Date. עודכנה רשומה אחת (Heather Cohen)"
+      "note": "לידים חדשים 48 שעות נסרקו (12). נכתבו 2 רשומות"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 40 שיחות. אין שיחה תלויה חדשה שלא נענתה. Adam (Quo) קיבל PDF ב-01.12 ועונה בבוקר. Beth חוזרת בשבוע הבא"
+      "note": "14 יום, 35 שיחות פעילות"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "2d, buy.stripe.com 7d, סווף 30 יום category:primary החזיר ריק. אין ליד חדש"
+      "note": "שלושה חיפושים בוצעו. הסוופ 30 יום קטגוריית primary החזיר ריק"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: אין חיבור פעיל ל-gmail בסשן הזה. לא נסרק"
+      "note": "אין חיבור Composio ל-gmail (No active connection)"
     },
     "shopify": {
       "status": "ok",
-      "note": "14 הזמנות מ-30.11 עד 01.12 (#4546 עד #4559), כולן PAID. לא נרשמו במנדיי. מדדי לקוחות לא עודכנו"
+      "note": "7 הזמנות מ-01.12 עד 02.12 (#4561 עד #4567), כולן PAID"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים, 92 בחלון (07.10 עד 30 יום), החיוב ה-100 מ-14.11: יותר מ-100 בחודש, תקלה. נרשם: Heather Cohen 1,050$. ממתין לאלברט: Bruce Rubinberg 89$ (השם זהה לרשומה 3397253885 אך המייל brucefeks לא ברשומה). רוב החיובים בלי פרטי משלם"
+      "note": "100 חיובים עד 15.11 (יותר מ-100 בחודש). 92 לאחר סינון, רק 14 עם פרטי משלם"
     },
     "autocalls": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "status": "ok",
+      "note": "5 שיחות, כולן Rachel Test, אין שיחה אמיתית חדשה"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "לא נסרק"
+      "note": "לא נסרק בריצה הזו"
     },
     "googleAds": {
       "status": "error",
-      "note": "לא נסרק"
+      "note": "לא נסרק בריצה הזו"
     },
     "metaAds": {
       "status": "error",
-      "note": "לא נסרק"
+      "note": "12 חשבונות רשומים, לא נמשכה הוצאה בריצה הזו"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "GREEN API: lastIncomingMessages 162 הודעות, 28 צ׳אטים. lastOutgoingMessages החזיר 0. לא בוצעה קריאת getChatHistory, ללא עדכון במנדיי"
+      "note": "GREEN API: 135 הודעות נכנסות ב-25 צ׳אטים ב-5 ימים. outgoing החזיר 0. נקראה היסטוריה ל-3 צ׳אטים בלבד"
     },
     "calendar": {
       "status": "ok",
@@ -57,136 +57,169 @@
   },
   "needsAnswer": [
     {
-      "name": "Bruce Rubinberg",
-      "why": "וואטסאפ: שאל איך רוכשים. ב-30.11 שולם 89$ ב-Stripe (brucefeks) וממתין לשיוך",
-      "channel": "WhatsApp",
-      "waitingDays": 2,
-      "urgency": "high"
-    },
-    {
-      "name": "Lanni Zinberg-Swartz",
-      "why": "Tree of Life Blue 60x40, שואלת אם מחיר בלאק פריידי עדיין תקף. יש שיחה ביום 06.12 11:00 ET",
-      "channel": "Email/WhatsApp",
+      "name": "Glenn (+13134109007)",
+      "why": "שלח תמונת הקיר ומידות מסגרת 25x30, מחפש בערך 50x30. שאל על חמסה, מחכה להמלצה",
+      "channel": "Quo",
       "waitingDays": 0,
       "urgency": "high"
     },
     {
-      "name": "Libby (Strong Together)",
-      "why": "יצירה 108-120 על 48-60, וידאו חדש ב-30.11",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Howard Steiman",
-      "why": "אישר בהתלהבות את הרעיון, צריך נוסח והצעה",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Gail (15142340623)",
-      "why": "שלחה מידות הספה, מחכה להמלצה",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Betsy Stern",
-      "why": "טיוטה כבר מוכנה מהריצה הקודמת, לבדוק שנשלחה",
+      "name": "Heather Horowitz",
+      "why": "רשומה לאירוע בבולטימור ב-03.12 ב-19:00 ולא יודעת היכן. טיוטה מוכנה",
       "channel": "Email",
+      "waitingDays": 2,
+      "urgency": "high"
+    },
+    {
+      "name": "Rachelle Weiss Crane (JCC Dallas)",
+      "why": "הזמנה ל-16.05.2027 וסדנה ב-17.05, מבקשת פורמט ושכר לשני הימים. טיוטה מוכנה",
+      "channel": "Email",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Fran Levin",
+      "why": "מחכה לאפשרויות לאירוע או מסיבת ציור במרץ, ארגון 2GNJ",
+      "channel": "Email",
+      "waitingDays": 1,
+      "urgency": "medium"
+    },
+    {
+      "name": "Fred Diaz",
+      "why": "השיב מס׳ 2 (ציור מקורי) לקמפיין המייל. טיוטה מוכנה",
+      "channel": "Email",
+      "waitingDays": 1,
+      "urgency": "medium"
+    },
+    {
+      "name": "Lanni Zinberg-Swartz",
+      "why": "שיחה ביום ראשון 06.12 11:00, יש תמונה עם שתי גדלים, הגדול 60x40. טיוטה מהיום הקודם",
+      "channel": "Email/WhatsApp",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Bruce Rubinberg",
+      "why": "89$ ב-Stripe ב-30.11 עדיין ממתין לשיוך, שאל איך רוכשים",
+      "channel": "WhatsApp",
       "waitingDays": 2,
       "urgency": "medium"
     }
   ],
   "newYesterday": [
     {
-      "name": "Lanni Zinberg-Swartz",
-      "source": "מנדיי/טופס",
-      "detail": "Tree of Life Blue 60x40 מהאירוע בטורונטו"
+      "name": "Lisa Bendetowicz",
+      "source": "טופס אתר",
+      "detail": "מבקשת להאריך את מבצע בלאק פריידי, 02.12"
     },
     {
-      "name": "Barry",
-      "source": "מנדיי",
-      "detail": "פנייה לא קשורה ליצירה, ייעוץ נקבע 05.12"
+      "name": "Joni Ostrich",
+      "source": "טופס אתר",
+      "detail": "שאלה על כיסויי טלפון"
     },
     {
-      "name": "Luca Moretti",
-      "source": "טופס",
-      "detail": "ספאם שיווקי GrowGanic, לא ליד"
+      "name": "Adam Berman",
+      "source": "Quo",
+      "detail": "נסגרה עסקה 3,600$, מקדמה 900$"
     }
   ],
   "replied": [
     {
-      "name": "Heather Cohen",
+      "name": "Adam Berman",
+      "channel": "Quo",
+      "said": "מאשר הצעה ושילם מקדמה, שמות עבריים בהמשך"
+    },
+    {
+      "name": "Werner Svellingen",
+      "channel": "WhatsApp",
+      "said": "שילם ומסר כתובת בנורבגיה"
+    },
+    {
+      "name": "Becky Dubansky",
+      "channel": "WhatsApp",
+      "said": "אמא שלה הזמינה את Tree of Life Blue (#4566)"
+    },
+    {
+      "name": "Fran Levin",
       "channel": "Email",
-      "said": "שילמה מקדמה 1,050$ ועונה שסומכת על הצבעים"
-    },
-    {
-      "name": "Adam (14018291559)",
-      "channel": "Quo",
-      "said": "קיבל את ה-PDF, יסקור בבוקר"
-    },
-    {
-      "name": "Beth (13144898137)",
-      "channel": "Quo",
-      "said": "תחזור בשבוע הבא אחרי שבעלה חוזר"
+      "said": "מחכה לאפשרויות לאירוע במרץ"
     }
   ],
   "revenue": {
     "monthToDate": null,
-    "cashNotTurnover": 1247,
-    "openBalances": null,
+    "cashNotTurnover": 0,
+    "openBalances": 2700,
     "currency": "USD",
-    "note": "לא חושב מחדש. כסף שנכנס ללא Close Date: Jason Birnhak 1,095 ו-Kari Altman 152, נכנס עוד לא שויך לעסקה"
+    "note": "Adam Berman נסגר 01.12: Deal 3,600, Close Date 01.12, Amount Paid 900, יתרה 2,700. המחזור לדצמבר מחושב ברמת הדשבורד"
   },
   "draftsPrepared": [
     {
-      "name": "Lanni Zinberg-Swartz",
+      "name": "Heather Horowitz",
       "inbox": "business",
-      "gist": "תודה, שיחה 06.12 11:00 ET, אבדוק מחיר בלאק פריידי",
+      "gist": "מבטיח לשלוח היום את פרטי המקום לאירוע בבולטימור",
+      "needsInput": false
+    },
+    {
+      "name": "Rachelle Weiss Crane",
+      "inbox": "business",
+      "gist": "מאשר עניין, בודק יומן ויחזור עם פורמט ושכר",
+      "needsInput": false
+    },
+    {
+      "name": "Fred Diaz",
+      "inbox": "business",
+      "gist": "שואל איזו יצירה, גודל וקיר לציור מקורי",
       "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 1,
+    "updated": 2,
     "created": 0,
     "details": [
-      "Heather Cohen: Amount Paid 1,050$ + סימון stripe, Deal Value/Close Date ריקים (מחיר לא נכתב במפורש)"
+      "Adam Berman 3392019673: Deal 3600, Close Date 01.12, Amount Paid 900",
+      "Werner Svellingen 3393018149: Amount Paid 1150, Conversation Active"
     ]
   },
   "faults": [
     {
-      "what": "Stripe: יותר מ-100 חיובים בחודש וכ-70 חיובים בלי פרטי משלם (אירועים)",
+      "what": "Stripe: יותר מ-100 חיובים ב-30 יום ורק 14 עם פרטי משלם. כ-78 חיובים קטנים בלי מייל או לקוח, אי אפשר לשייך",
       "severity": "medium"
     },
     {
-      "what": "Stripe ch_3UhU9b37dfJIOq2B1FzOfdlL 89$ Bruce Rubinberg (brucefeks@gmail.com) ממתין: ייתכן שזו רשומה 3397253885 (אותו שם, בלי מייל). אלברט מחליט",
+      "what": "Stripe ממתין לאלברט: Bruce Rubinberg 89$ (brucefeks, אותו שם כמו הרשומה 3397253885 בלי מייל). Jonathan Alexander 65$ ב-28.11 (jona1214@yahoo.com), נראה כהזמנת שופיפיי #4507, אין רשומה",
       "severity": "medium"
     },
     {
-      "what": "Heather Cohen: מקדמה 25 אחוז 1,050$ מרמזת על 4,200$ אך המחיר לא נכתב. Deal Value ו-Close Date ריקים, אלברט לאשר",
+      "what": "Werner Svellingen: 1,150$ נרשם כ-Amount Paid, לא ידוע אם מקדמה ומה מחיר העסקה",
       "severity": "medium"
     },
     {
-      "what": "גמייל פרטי, Autocalls, GA, Google Ads ו-Meta לא נסרקו",
+      "what": "גמייל פרטי לא נסרק: אין חיבור Composio",
+      "severity": "high"
+    },
+    {
+      "what": "Google Analytics, Google Ads ו-Meta לא נסרקו בריצה הזו",
       "severity": "medium"
     },
     {
-      "what": "שופיפיי #4546 עד #4559 לא נרשמו במנדיי",
+      "what": "Google Workspace: התשלום עבור albertlevi.com נדחה ויש Payment failure. לבדוק מהר כדי שהדומיין והמייל לא ייפגעו",
+      "severity": "high"
+    },
+    {
+      "what": "Calendly: תשלום Stripe של 12$ נכשל",
       "severity": "low"
     }
   ],
-  "whatsappNote": "GREEN API נסרק 01.12: 28 צ׳אטים פעילים ב-5 ימים (נכנסות בלבד, outgoing החזיר 0). בלי היסטוריה מלאה",
+  "whatsappNote": "נסרק 02.12 דרך GREEN API: 25 צ׳אטים פעילים ב-5 ימים (נכנסות בלבד). דורש בדיקה שלך: Gail, Brad Orelowitz, Dan Cooper, Howard Steiman, Anna Katz",
   "meetings": [
     {
-      "when": "03.12 ערב",
-      "who": "Heather Cohen, בולטימור"
+      "when": "03.12 19:00",
+      "who": "בולטימור, אירוע FIDF, Heather Horowitz ו-Heather Cohen"
     },
     {
-      "when": "05.12 19:00 ET",
-      "who": "Barry, ייעוץ"
+      "when": "05.12 19:00",
+      "who": "Barry"
     },
     {
       "when": "06.12 11:00 ET",
