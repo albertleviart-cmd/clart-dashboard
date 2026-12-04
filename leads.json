@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-03T07:30:00+02:00",
-  "scanDate": "2026-12-03",
+  "updatedAt": "2026-12-04T07:20:00+02:00",
+  "scanDate": "2026-12-04",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים 48 שעות נסרקו (4). נוצרה רשומה אחת (Jonathan Alexander) מתשלום Stripe"
+      "note": "לידים 48 שעות נסרקו (3). לא נכתב דבר במנדיי בריצה הזו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 34 שיחות פעילות"
+      "note": "14 יום, 21 שיחות פעילות"
     },
     "gmailBusiness": {
-      "status": "partial",
-      "note": "חיפוש newer_than:2d בוצע. חיפושי buy.stripe.com והסוופ 30 יום לא בוצעו בריצה הזו"
+      "status": "ok",
+      "note": "שלושת החיפושים בוצעו. לא נקראו גופי שרשורים, לכן לא הוכנו טיוטות"
     },
     "gmailPrivate": {
       "status": "error",
       "note": "לא נסרק בריצה הזו (Composio לא נבדק)"
     },
     "shopify": {
-      "status": "error",
-      "note": "השאילתה נדחתה (שדה Customer.email deprecated), לא נשלפו הזמנות"
+      "status": "ok",
+      "note": "הזמנות מ-03.12 נשלפו (עד #4623, רובן 100-250$ סביב אירוע בולטימור). customerMetrics לא חושב היום"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים עד 18.11 (יותר מ-100 בחודש). כל החיובים עם משלם כבר מסומנים, חוץ מ-Bruce Rubinberg 89$ (ממתין לאלברט) ו-Jonathan Alexander 65$ (נוצר). רוב החיובים בלי פרטי משלם"
+      "note": "100 חיובים עד 22.11, יש יותר מ-100 בחלון 30 יום (תקלה). כל החיובים עם משלם מזוהה כבר מסומנים, חוץ מ-Bruce Rubinberg 89$ (ממתין לאלברט). 81 חיובים (כ-34,700$) בלי פרטי משלם, כנראה הזמנות שופיפיי, לא נרשמו"
     },
     "autocalls": {
       "status": "ok",
-      "note": "6 שיחות מ-01.12, כולן Rachel Test, אין שיחה אמיתית חדשה"
+      "note": "שתי שיחות מ-02.12 (Rachel Test), אין שיחה אמיתית חדשה"
     },
     "googleAnalytics": {
       "status": "error",
@@ -43,8 +43,8 @@
       "note": "לא נסרק בריצה הזו"
     },
     "whatsapp": {
-      "status": "ok",
-      "note": "GREEN API: 124 הודעות נכנסות ב-5 ימים, 27 צ'אטים. lastOutgoingMessages החזיר רשימה ריקה (חשוד, לא מהימן). לא עודכנו רשומות מוואטסאפ בריצה הזו"
+      "status": "partial",
+      "note": "GREEN API מחובר (authorized). lastIncoming החזיר 24 צ'אטים ב-5 ימים, lastOutgoing החזיר ריק. מייל Suspend notice מ-GREEN API ב-04.12 ויש לבדוק"
     },
     "calendar": {
       "status": "ok",
@@ -58,51 +58,51 @@
   "needsAnswer": [
     {
       "name": "Glenn (+13134109007)",
-      "why": "ענה ב-02.12 עם תמונת הקיר, מסגרות 25x30, מחפש מסגרת מלבנית כ-50x30. אין תשובה",
+      "why": "Quo 03.12: 'I'm open to the idea depending on cost for the painting'. מחכה למחיר לציור מקורי מלבני בערך 50x30",
       "channel": "Quo",
       "waitingDays": 1,
       "urgency": "high"
     },
     {
-      "name": "+15142340623",
-      "why": "ווטסאפ 02.12: הגודל מתאים, שואל על זמן ועלות",
+      "name": "Free Epstein (+14348257795)",
+      "why": "וואטסאפ 03.12: 'We'd like to get a quote for this'",
       "channel": "WhatsApp",
       "waitingDays": 1,
       "urgency": "high"
     },
     {
-      "name": "+14348257795",
-      "why": "וואטסאפ 02.12: רוצה ציור מתנת חתונה לבן ולכלה",
+      "name": "Gail (+15142340623)",
+      "why": "וואטסאפ 03.12: רוצה את היצירה, בודקת תקציב",
       "channel": "WhatsApp",
       "waitingDays": 1,
       "urgency": "high"
     },
     {
-      "name": "+18608305596",
-      "why": "וואטסאפ 02.12: שואל מתי יישלח order #4514",
+      "name": "Steve Lipman (+18608305596)",
+      "why": "וואטסאפ 02.12: מתי יישלח order #4514",
       "channel": "WhatsApp",
-      "waitingDays": 1,
+      "waitingDays": 2,
       "urgency": "high"
     },
     {
-      "name": "Jenna Sperber",
-      "why": "מייל עסקי: Baltimore, December 3",
-      "channel": "Gmail עסקי",
+      "name": "Lanni (+14164567334)",
+      "why": "וואטסאפ 03.12: מתאימה, דואגת למסגור",
+      "channel": "WhatsApp",
       "waitingDays": 1,
       "urgency": "medium"
     },
     {
-      "name": "JCC Dallas",
-      "why": "מייל עסקי: בקשת תוכנית ל-16.05.2027",
-      "channel": "Gmail עסקי",
+      "name": "Libby (+16472336886)",
+      "why": "וואטסאפ 03.12: מסתכלת על עוד יצירה, Tree of Life",
+      "channel": "WhatsApp",
       "waitingDays": 1,
       "urgency": "medium"
     },
     {
       "name": "Rochelle Cohen",
-      "why": "מבקשת קישור החזרה להזמנה #4438. נקבעה שיחה ל-07.12",
+      "why": "מבקשת קישור החזרה להזמנה #4438. שיחה ב-07.12",
       "channel": "טלפון/מייל",
-      "waitingDays": 1,
+      "waitingDays": 2,
       "urgency": "medium"
     }
   ],
@@ -155,40 +155,29 @@
   "draftsPrepared": [],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 1,
-    "created": 1,
-    "details": [
-      "נוצר Jonathan Alexander עם סימון Stripe 65$",
-      "תוקן סימון Stripe של אותה רשומה (ה-id נכתב שגוי ותוקן מיד)"
-    ]
+    "updated": 0,
+    "created": 0,
+    "details": []
   },
   "faults": [
     {
-      "what": "Werner Svellingen: 1,150$ נרשם כ-Amount Paid, לא ידוע אם מקדמה ומה מחיר העסקה",
+      "what": "Stripe: יותר מ-100 חיובים בחלון 30 יום, החיוב ה-100 מ-22.11. ייתכנו חיובים ישנים לא נבדקים",
       "severity": "medium"
     },
     {
-      "what": "גמייל פרטי לא נסרק: אין חיבור Composio",
-      "severity": "high"
-    },
-    {
-      "what": "Google Analytics, Google Ads ו-Meta לא נסרקו בריצה הזו",
+      "what": "Bruce Rubinberg 89$ (30.11) ממתין להחלטת אלברט",
       "severity": "medium"
     },
     {
-      "what": "Google Workspace: התשלום עבור albertlevi.com נדחה ויש Payment failure. לבדוק מהר כדי שהדומיין והמייל לא ייפגעו",
+      "what": "GREEN API שלח Suspend notice ב-04.12. הודעות יוצאות לא נשלפות, לבדוק את המנוי",
       "severity": "high"
     },
     {
-      "what": "Stripe: חיוב 89$ ב-30.11 על Bruce Rubinberg (brucefeks@gmail.com) לא נרשם. קיימת רשומה באותו שם בלי מייל (טלפון 14349428395, ליד וואטסאפ). אלברט מאשר אם זה אותו אדם",
+      "what": "לא נסרקו: גמייל פרטי, GA, Google Ads, Meta Ads, customerMetrics",
       "severity": "medium"
-    },
-    {
-      "what": "בריצה הזו לא נעשו: טיוטות, סוופ גמייל 30 יום, גמייל פרטי, GA, Google Ads, Meta, ושאילתת Shopify נכשלה",
-      "severity": "high"
     }
   ],
-  "whatsappNote": "נסרק דרך GREEN API ב-03.12: 27 צ'אטים פעילים. הודעות יוצאות לא הוחזרו",
+  "whatsappNote": "נסרק דרך GREEN API ב-04.12: 24 צ'אטים נכנסים ב-5 ימים. יוצאות לא הוחזרו. לא עודכן מנדיי",
   "meetings": [
     {
       "when": "03.12 19:00",
