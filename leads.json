@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-05T07:20:00+02:00",
+  "updatedAt": "2026-12-05T17:30:00+02:00",
   "scanDate": "2026-12-05",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים 48 שעות: 1 (Jonathan Alexander, כבר מטופל). עודכנה רשומה אחת (Larry Dubin). משימות CRM Tasks ודה-דופליקציית תזכורות לא נסרקו בריצה הזו"
+      "note": "לידים 48 שעות: Jonathan Alexander (מטופל), Elysa (+12017577888, Unreachable, נוצרה היום). לא נכתב כלום במנדיי בריצה הזו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 22 שיחות פעילות"
+      "note": "14 יום, 22 שיחות פעילות. חדש: Aliza (+12404010095) כתבה היום"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "שלושה חיפושים בוצעו (חיפוש category:primary החזיר ריק, הוחלף בחיפוש רחב ללא קטגוריה). נקראו 4 שרשורים, 2 טיוטות"
+      "note": "שלושה חיפושים בוצעו, נקראו שרשורים מרכזיים, 3 טיוטות חדשות"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio לא נסרק בריצה הזו"
+      "note": "Composio: No active connection found for toolkit gmail in this session. לא נסרק"
     },
     "shopify": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים עד 22.11, יש יותר מ-100 בחלון 30 יום (תקלה). נרשם Larry Dubin 2,625$ (04.12, השלמת יתרה, Deal Value ו-Close Date ריקים). ממתין לאלברט: Bruce Rubinberg 89$ (30.11). שאר החיובים עם משלם מסומנים. כ-80 חיובים בלי פרטי משלם, כנראה הזמנות שופיפיי, לא נרשמו"
+      "note": "100 חיובים, אין חיוב חדש עם פרטי משלם מאז הריצה הקודמת. Larry Dubin כבר מסומן. שאר חיובי 03-04.12 בלי פרטי משלם (כנראה מכירות האירועים), לא נרשמו, ממתין לאלברט"
     },
     "autocalls": {
       "status": "ok",
@@ -56,6 +56,13 @@
     }
   },
   "needsAnswer": [
+    {
+      "name": "Aliza (+12404010095)",
+      "why": "כתבה היום אחרי האירוע: תהיה בישראל באפריל ומאי, רוצה לבוא לסטודיו עם בעלה Jon, לא מחליטה לפני. אין מייל, אין טיוטה",
+      "channel": "Quo",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
     {
       "name": "Glenn (+13134109007)",
       "why": "אלברט הבטיח הצעה מפורטת ליצירה מקורית (חמסה, הרחבה לפורמט אופקי) אחרי הנחיתה במיאמי. הלקוח כתב 'open depending on cost' ו'no urgency'",
@@ -104,6 +111,27 @@
       "channel": "Quo",
       "waitingDays": 7,
       "urgency": "low"
+    },
+    {
+      "name": "Ellen Taller",
+      "why": "ביקשה לשנות כתובת חיוב להזמנת Nova Dancing Woman. טיוטה מוכנה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 1,
+      "urgency": "medium"
+    },
+    {
+      "name": "Sandy & Scott Cooksey",
+      "why": "עסקה בתהליך (We Shall Dance Again), 95 אחוז יגיעו לדוכן במיאמי. הטיוטה שואלת באיזה יום",
+      "channel": "Gmail עסקי",
+      "waitingDays": 6,
+      "urgency": "medium"
+    },
+    {
+      "name": "Bonnie Gordon",
+      "why": "קיבלה את Circle of Life ומאושרת. טיוטת תודה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "low"
     }
   ],
   "newYesterday": [],
@@ -149,6 +177,24 @@
       "inbox": "business",
       "gist": "הזמנה #4518 בתהליך, מעקב ישלח כשתצא",
       "needsInput": false
+    },
+    {
+      "name": "Ellen Taller",
+      "inbox": "business",
+      "gist": "מאשר כתובת חיוב חדשה, שואל אם המשלוח גם לקייטי",
+      "needsInput": false
+    },
+    {
+      "name": "Bonnie Gordon",
+      "inbox": "business",
+      "gist": "תודה על המילים וברכת היומולדת, שואל איפה נתלתה",
+      "needsInput": false
+    },
+    {
+      "name": "Sandy & Scott Cooksey",
+      "inbox": "business",
+      "gist": "הדוכן במיאמי מוכן, שואל באיזה יום יגיעו",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
@@ -169,10 +215,6 @@
       "severity": "medium"
     },
     {
-      "what": "לא נסרקו: גמייל פרטי, GA, Google Ads, Meta Ads, customerMetrics",
-      "severity": "medium"
-    },
-    {
       "what": "GREEN API: מופע וואטסאפ פג (Instance account is expired). לחדש באזור האישי, אחרת אין סריקת וואטסאפ",
       "severity": "high"
     },
@@ -183,9 +225,13 @@
     {
       "what": "Stripe: יותר מ-100 חיובים בחלון 30 יום, ייתכן שחיובים ישנים יותר נחתכו",
       "severity": "medium"
+    },
+    {
+      "what": "לא נסרקו בריצה הזו: גמייל פרטי (Composio ללא חיבור gmail), GA, Google Ads, Meta, customerMetrics, משימות CRM Tasks",
+      "severity": "medium"
     }
   ],
-  "whatsappNote": "לא נסרק 05.12: GREEN API פג תוקף. סריקה אחרונה מוצלחת לפני כן",
+  "whatsappNote": "לא נסרק 05.12: GREEN API עדיין \"Instance account is expired\", צריך לחדש",
   "meetings": [
     {
       "when": "06.12 02:00",
