@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-04T07:20:00+02:00",
-  "scanDate": "2026-12-04",
+  "updatedAt": "2026-12-05T07:20:00+02:00",
+  "scanDate": "2026-12-05",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים 48 שעות נסרקו (3). לא נכתב דבר במנדיי בריצה הזו"
+      "note": "לידים 48 שעות: 1 (Jonathan Alexander, כבר מטופל). עודכנה רשומה אחת (Larry Dubin). משימות CRM Tasks ודה-דופליקציית תזכורות לא נסרקו בריצה הזו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 21 שיחות פעילות"
+      "note": "14 יום, 22 שיחות פעילות"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "שלושת החיפושים בוצעו. לא נקראו גופי שרשורים, לכן לא הוכנו טיוטות"
+      "note": "שלושה חיפושים בוצעו (חיפוש category:primary החזיר ריק, הוחלף בחיפוש רחב ללא קטגוריה). נקראו 4 שרשורים, 2 טיוטות"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו (Composio לא נבדק)"
+      "note": "Composio לא נסרק בריצה הזו"
     },
     "shopify": {
       "status": "ok",
-      "note": "הזמנות מ-03.12 נשלפו (עד #4623, רובן 100-250$ סביב אירוע בולטימור). customerMetrics לא חושב היום"
+      "note": "נבדקו מוצר Circle of Life והזמנה #4518 בלבד. customerMetrics לא חושב היום"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים עד 22.11, יש יותר מ-100 בחלון 30 יום (תקלה). כל החיובים עם משלם מזוהה כבר מסומנים, חוץ מ-Bruce Rubinberg 89$ (ממתין לאלברט). 81 חיובים (כ-34,700$) בלי פרטי משלם, כנראה הזמנות שופיפיי, לא נרשמו"
+      "note": "100 חיובים עד 22.11, יש יותר מ-100 בחלון 30 יום (תקלה). נרשם Larry Dubin 2,625$ (04.12, השלמת יתרה, Deal Value ו-Close Date ריקים). ממתין לאלברט: Bruce Rubinberg 89$ (30.11). שאר החיובים עם משלם מסומנים. כ-80 חיובים בלי פרטי משלם, כנראה הזמנות שופיפיי, לא נרשמו"
     },
     "autocalls": {
       "status": "ok",
-      "note": "שתי שיחות מ-02.12 (Rachel Test), אין שיחה אמיתית חדשה"
+      "note": "אין שיחות מ-03.12"
     },
     "googleAnalytics": {
       "status": "error",
@@ -43,12 +43,12 @@
       "note": "לא נסרק בריצה הזו"
     },
     "whatsapp": {
-      "status": "partial",
-      "note": "GREEN API מחובר (authorized). lastIncoming החזיר 24 צ'אטים ב-5 ימים, lastOutgoing החזיר ריק. מייל Suspend notice מ-GREEN API ב-04.12 ויש לבדוק"
+      "status": "error",
+      "note": "GREEN API: Instance account is expired (HTTP 400). חשבון המופע פג, צריך לחדש באזור האישי של GREEN API. לא נסרק"
     },
     "calendar": {
       "status": "ok",
-      "note": "JNF טורונטו 25 עד 27.11"
+      "note": "ייעוצים: 06.12 02:00 Barry, 06.12 18:00 Lanni Zinberg-Swartz, 07.12 19:15 Rochelle Cohen. טיסת גל IAD-TLV 07.12"
     },
     "ga": {
       "status": "error",
@@ -58,91 +58,76 @@
   "needsAnswer": [
     {
       "name": "Glenn (+13134109007)",
-      "why": "Quo 03.12: 'I'm open to the idea depending on cost for the painting'. מחכה למחיר לציור מקורי מלבני בערך 50x30",
+      "why": "אלברט הבטיח הצעה מפורטת ליצירה מקורית (חמסה, הרחבה לפורמט אופקי) אחרי הנחיתה במיאמי. הלקוח כתב 'open depending on cost' ו'no urgency'",
+      "channel": "Quo",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Adam (+14018291559)",
+      "why": "כתב 'will review, probably not the trunk' על שמות ליד הגזע. לא נענה. עסקה סגורה 3,600$",
+      "channel": "Quo",
+      "waitingDays": 3,
+      "urgency": "medium"
+    },
+    {
+      "name": "Larry Dubin",
+      "why": "ביקש אישור ששולם ומספר מעקב UPS בלי חתימה. הכתובת אושרה, אלברט שולח היום",
       "channel": "Quo",
       "waitingDays": 1,
       "urgency": "high"
     },
     {
-      "name": "Free Epstein (+14348257795)",
-      "why": "וואטסאפ 03.12: 'We'd like to get a quote for this'",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
+      "name": "Sara (+14103710152)",
+      "why": "זכתה בציור במכירה הפומבית, קיבלה אותו וכתבה תודה. אין צורך בטיוטה, רק תגובה חמה",
+      "channel": "Quo",
+      "waitingDays": 0,
+      "urgency": "low"
+    },
+    {
+      "name": "Betsy Stern",
+      "why": "שואלת על Circle of Life, גודל 32 או 36 למסגרת/קנבס וקיר של 9 רגל. מחכה מ-29.11",
+      "channel": "Gmail עסקי",
+      "waitingDays": 6,
       "urgency": "high"
     },
     {
-      "name": "Gail (+15142340623)",
-      "why": "וואטסאפ 03.12: רוצה את היצירה, בודקת תקציב",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Steve Lipman (+18608305596)",
-      "why": "וואטסאפ 02.12: מתי יישלח order #4514",
-      "channel": "WhatsApp",
-      "waitingDays": 2,
-      "urgency": "high"
-    },
-    {
-      "name": "Lanni (+14164567334)",
-      "why": "וואטסאפ 03.12: מתאימה, דואגת למסגור",
-      "channel": "WhatsApp",
+      "name": "Christine Marks",
+      "why": "הזמנה #4518 ללא מעקב, שאלה אם נשלחה",
+      "channel": "Gmail עסקי",
       "waitingDays": 1,
       "urgency": "medium"
     },
     {
-      "name": "Libby (+16472336886)",
-      "why": "וואטסאפ 03.12: מסתכלת על עוד יצירה, Tree of Life",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Rochelle Cohen",
-      "why": "מבקשת קישור החזרה להזמנה #4438. שיחה ב-07.12",
-      "channel": "טלפון/מייל",
-      "waitingDays": 2,
-      "urgency": "medium"
+      "name": "Tom (+16099725592)",
+      "why": "הזמין הדפס עץ ממוסגר וחמסה קטנה בשופיפיי, בלי תשובה מאז 28.11",
+      "channel": "Quo",
+      "waitingDays": 7,
+      "urgency": "low"
     }
   ],
-  "newYesterday": [
-    {
-      "name": "Rochelle Cohen",
-      "source": "טופס אתר",
-      "detail": "החזרת הזמנה #4438"
-    },
-    {
-      "name": "Lisa Bendetowicz",
-      "source": "טופס אתר",
-      "detail": "מבקשת להאריך את מבצע בלאק פריידיי"
-    },
-    {
-      "name": "Lanni Zinberg-Swartz",
-      "source": "טופס אתר",
-      "detail": "Tree of Life 60x40, שיחה נקבעה ל-06.12"
-    }
-  ],
+  "newYesterday": [],
   "replied": [
     {
-      "name": "Adam Berman",
+      "name": "Sara",
       "channel": "Quo",
-      "said": "מאשר הצעה ושילם מקדמה, שמות עבריים בהמשך"
+      "said": "קיבלה את הציור ומודה"
     },
     {
-      "name": "Werner Svellingen",
-      "channel": "WhatsApp",
-      "said": "שילם ומסר כתובת בנורבגיה"
+      "name": "Glenn",
+      "channel": "Quo",
+      "said": "Sounds great, no urgency"
     },
     {
-      "name": "Becky Dubansky",
-      "channel": "WhatsApp",
-      "said": "אמא שלה הזמינה את Tree of Life Blue (#4566)"
+      "name": "Larry Dubin",
+      "channel": "Quo",
+      "say": "",
+      "said": "אישר מדרך, ביקש מעקב"
     },
     {
-      "name": "Fran Levin",
-      "channel": "Email",
-      "said": "מחכה לאפשרויות לאירוע במרץ"
+      "name": "Kym",
+      "channel": "Quo",
+      "said": "Shabbat shalom, happy Hanukkah"
     }
   ],
   "revenue": {
@@ -152,12 +137,27 @@
     "currency": "USD",
     "note": "Adam Berman נסגר 01.12: Deal 3,600, Close Date 01.12, Amount Paid 900, יתרה 2,700. המחזור לדצמבר מחושב ברמת הדשבורד"
   },
-  "draftsPrepared": [],
+  "draftsPrepared": [
+    {
+      "name": "Betsy Stern",
+      "inbox": "business",
+      "gist": "Circle of Life, ממליץ על 36 אינץ' לקיר 9 רגל, מציע מוקאפ, שואל קנבס או מסגרת",
+      "needsInput": false
+    },
+    {
+      "name": "Christine Marks",
+      "inbox": "business",
+      "gist": "הזמנה #4518 בתהליך, מעקב ישלח כשתצא",
+      "needsInput": false
+    }
+  ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 0,
+    "updated": 1,
     "created": 0,
-    "details": []
+    "details": [
+      "Larry Dubin: Amount Paid 2,625, סימון Stripe, ערוץ QUO"
+    ]
   },
   "faults": [
     {
@@ -169,27 +169,35 @@
       "severity": "medium"
     },
     {
-      "what": "GREEN API שלח Suspend notice ב-04.12. הודעות יוצאות לא נשלפות, לבדוק את המנוי",
+      "what": "לא נסרקו: גמייל פרטי, GA, Google Ads, Meta Ads, customerMetrics",
+      "severity": "medium"
+    },
+    {
+      "what": "GREEN API: מופע וואטסאפ פג (Instance account is expired). לחדש באזור האישי, אחרת אין סריקת וואטסאפ",
       "severity": "high"
     },
     {
-      "what": "לא נסרקו: גמייל פרטי, GA, Google Ads, Meta Ads, customerMetrics",
+      "what": "Stripe: Bruce Rubinberg 89$ מ-30.11 ממתין לאלברט (לאיזו עסקה לשייך)",
+      "severity": "medium"
+    },
+    {
+      "what": "Stripe: יותר מ-100 חיובים בחלון 30 יום, ייתכן שחיובים ישנים יותר נחתכו",
       "severity": "medium"
     }
   ],
-  "whatsappNote": "נסרק דרך GREEN API ב-04.12: 24 צ'אטים נכנסים ב-5 ימים. יוצאות לא הוחזרו. לא עודכן מנדיי",
+  "whatsappNote": "לא נסרק 05.12: GREEN API פג תוקף. סריקה אחרונה מוצלחת לפני כן",
   "meetings": [
     {
-      "when": "03.12 19:00",
-      "who": "בולטימור, אירוע FIDF, Heather Horowitz ו-Heather Cohen"
-    },
-    {
-      "when": "05.12 19:00",
+      "when": "06.12 02:00",
       "who": "Barry"
     },
     {
-      "when": "06.12 11:00 ET",
+      "when": "06.12 18:00",
       "who": "Lanni Zinberg-Swartz"
+    },
+    {
+      "when": "07.12 19:15",
+      "who": "Rochelle Cohen"
     }
   ],
   "customerMetrics": {
