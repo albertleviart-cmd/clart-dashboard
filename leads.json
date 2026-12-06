@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-05T17:30:00+02:00",
-  "scanDate": "2026-12-05",
+  "updatedAt": "2026-12-06T07:30:00+02:00",
+  "scanDate": "2026-12-06",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים 48 שעות: Jonathan Alexander (מטופל), Elysa (+12017577888, Unreachable, נוצרה היום). לא נכתב כלום במנדיי בריצה הזו"
+      "note": "לידים 48 שעות: Ari (+13107407370, Unreachable, תא קולי), Elysa (קיים). לא נכתב כלום במנדיי בריצה הזו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 22 שיחות פעילות. חדש: Aliza (+12404010095) כתבה היום"
+      "note": "14 יום, 22 שיחות פעילות. חדש: Bronna ענתה Absolutely לבקשת ההיכרות עם לקוח בטורונטו"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "שלושה חיפושים בוצעו, נקראו שרשורים מרכזיים, 3 טיוטות חדשות"
+      "note": "שלושה חיפושים בוצעו. כל השרשורים של אנשים אמיתיים כבר נענו על ידי אלברט ב-06.12 (Deborah, Lee Rosen, Lissa, Christine Marks, Lisa Beth, Wendie). אין טיוטות חדשות"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: No active connection found for toolkit gmail in this session. לא נסרק"
+      "note": "Composio: No active connection found for toolkit gmail. לא נסרק"
     },
     "shopify": {
       "status": "ok",
-      "note": "נבדקו מוצר Circle of Life והזמנה #4518 בלבד. customerMetrics לא חושב היום"
+      "note": "17 הזמנות ששולמו מ-04.12 עד 06.12 (#4624 עד #4640). customerMetrics לא עודכן"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים, אין חיוב חדש עם פרטי משלם מאז הריצה הקודמת. Larry Dubin כבר מסומן. שאר חיובי 03-04.12 בלי פרטי משלם (כנראה מכירות האירועים), לא נרשמו, ממתין לאלברט"
+      "note": "100 חיובים נמשכו, החיוב ה-100 מ-22.11 (מעל 100 בחודש). כל חיוב עם משלם מזוהה כבר מסומן, חוץ מ-Bruce Rubinberg 89$ ב-30.11 (brucefeks@gmail.com) שממתין לאלברט. חיובי 02 עד 04.12 בלי פרטי משלם לא שויכו"
     },
     "autocalls": {
-      "status": "ok",
-      "note": "אין שיחות מ-03.12"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "note": "Composio: אין חיבור פעיל ל-google_analytics. לא נסרק"
     },
     "googleAds": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "note": "החיבור הפעיל הוא googleads_runner-unwire ולא הוזכר בהוראות. לא נסרק"
     },
     "metaAds": {
       "status": "error",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired (HTTP 400). חשבון המופע פג, צריך לחדש באזור האישי של GREEN API. לא נסרק"
+      "note": "GREEN API: Instance account is expired. צריך לחדש את המופע"
     },
     "calendar": {
       "status": "ok",
@@ -57,105 +57,51 @@
   },
   "needsAnswer": [
     {
-      "name": "Aliza (+12404010095)",
-      "why": "כתבה היום אחרי האירוע: תהיה בישראל באפריל ומאי, רוצה לבוא לסטודיו עם בעלה Jon, לא מחליטה לפני. אין מייל, אין טיוטה",
-      "channel": "Quo",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Glenn (+13134109007)",
-      "why": "אלברט הבטיח הצעה מפורטת ליצירה מקורית (חמסה, הרחבה לפורמט אופקי) אחרי הנחיתה במיאמי. הלקוח כתב 'open depending on cost' ו'no urgency'",
+      "name": "Bronna (+14169908668)",
+      "why": "ענתה Absolutely!! לבקשת אלברט שתפגוש לקוח מטורונטו ותראה לו את היצירה. צריך לתאם. SMS בלבד, אין מייל",
       "channel": "Quo",
       "waitingDays": 0,
       "urgency": "high"
-    },
-    {
-      "name": "Adam (+14018291559)",
-      "why": "כתב 'will review, probably not the trunk' על שמות ליד הגזע. לא נענה. עסקה סגורה 3,600$",
-      "channel": "Quo",
-      "waitingDays": 3,
-      "urgency": "medium"
     },
     {
       "name": "Larry Dubin",
-      "why": "ביקש אישור ששולם ומספר מעקב UPS בלי חתימה. הכתובת אושרה, אלברט שולח היום",
+      "why": "ביקש מספר מעקב UPS בלי חתימה ואישור תשלום. אין מספר מעקב בידי הסריקה",
       "channel": "Quo",
-      "waitingDays": 1,
+      "waitingDays": 2,
       "urgency": "high"
     },
     {
-      "name": "Sara (+14103710152)",
-      "why": "זכתה בציור במכירה הפומבית, קיבלה אותו וכתבה תודה. אין צורך בטיוטה, רק תגובה חמה",
+      "name": "Aliza (+12404010095)",
+      "why": "תהיה בישראל באפריל ומאי ותבוא לסטודיו עם Jon. אין מייל",
       "channel": "Quo",
-      "waitingDays": 0,
+      "waitingDays": 1,
       "urgency": "low"
     },
     {
-      "name": "Betsy Stern",
-      "why": "שואלת על Circle of Life, גודל 32 או 36 למסגרת/קנבס וקיר של 9 רגל. מחכה מ-29.11",
-      "channel": "Gmail עסקי",
-      "waitingDays": 6,
-      "urgency": "high"
-    },
-    {
-      "name": "Christine Marks",
-      "why": "הזמנה #4518 ללא מעקב, שאלה אם נשלחה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Tom (+16099725592)",
-      "why": "הזמין הדפס עץ ממוסגר וחמסה קטנה בשופיפיי, בלי תשובה מאז 28.11",
-      "channel": "Quo",
-      "waitingDays": 7,
-      "urgency": "low"
-    },
-    {
-      "name": "Ellen Taller",
-      "why": "ביקשה לשנות כתובת חיוב להזמנת Nova Dancing Woman. טיוטה מוכנה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Sandy & Scott Cooksey",
-      "why": "עסקה בתהליך (We Shall Dance Again), 95 אחוז יגיעו לדוכן במיאמי. הטיוטה שואלת באיזה יום",
-      "channel": "Gmail עסקי",
+      "name": "Bruce Rubinberg",
+      "why": "שילם 89$ ב-30.11 ב-Stripe, לא מסומן במנדיי. הרשומה 3397253885 בלי מייל",
+      "channel": "Stripe",
       "waitingDays": 6,
       "urgency": "medium"
-    },
-    {
-      "name": "Bonnie Gordon",
-      "why": "קיבלה את Circle of Life ומאושרת. טיוטת תודה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 0,
-      "urgency": "low"
     }
   ],
-  "newYesterday": [],
+  "newYesterday": [
+    {
+      "name": "Ari",
+      "source": "Autocalls/מנדיי",
+      "detail": "Unreachable, תא קולי"
+    }
+  ],
   "replied": [
     {
-      "name": "Sara",
+      "name": "Bronna",
       "channel": "Quo",
-      "said": "קיבלה את הציור ומודה"
+      "said": "Absolutely!!"
     },
     {
-      "name": "Glenn",
+      "name": "Aliza",
       "channel": "Quo",
-      "said": "Sounds great, no urgency"
-    },
-    {
-      "name": "Larry Dubin",
-      "channel": "Quo",
-      "say": "",
-      "said": "אישר מדרך, ביקש מעקב"
-    },
-    {
-      "name": "Kym",
-      "channel": "Quo",
-      "said": "Shabbat shalom, happy Hanukkah"
+      "said": "בישראל באפריל ומאי, תבוא לסטודיו עם Jon"
     }
   ],
   "revenue": {
@@ -165,73 +111,36 @@
     "currency": "USD",
     "note": "Adam Berman נסגר 01.12: Deal 3,600, Close Date 01.12, Amount Paid 900, יתרה 2,700. המחזור לדצמבר מחושב ברמת הדשבורד"
   },
-  "draftsPrepared": [
-    {
-      "name": "Betsy Stern",
-      "inbox": "business",
-      "gist": "Circle of Life, ממליץ על 36 אינץ' לקיר 9 רגל, מציע מוקאפ, שואל קנבס או מסגרת",
-      "needsInput": false
-    },
-    {
-      "name": "Christine Marks",
-      "inbox": "business",
-      "gist": "הזמנה #4518 בתהליך, מעקב ישלח כשתצא",
-      "needsInput": false
-    },
-    {
-      "name": "Ellen Taller",
-      "inbox": "business",
-      "gist": "מאשר כתובת חיוב חדשה, שואל אם המשלוח גם לקייטי",
-      "needsInput": false
-    },
-    {
-      "name": "Bonnie Gordon",
-      "inbox": "business",
-      "gist": "תודה על המילים וברכת היומולדת, שואל איפה נתלתה",
-      "needsInput": false
-    },
-    {
-      "name": "Sandy & Scott Cooksey",
-      "inbox": "business",
-      "gist": "הדוכן במיאמי מוכן, שואל באיזה יום יגיעו",
-      "needsInput": false
-    }
-  ],
+  "draftsPrepared": [],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 1,
+    "updated": 0,
     "created": 0,
-    "details": [
-      "Larry Dubin: Amount Paid 2,625, סימון Stripe, ערוץ QUO"
-    ]
+    "details": []
   },
   "faults": [
     {
-      "what": "Stripe: יותר מ-100 חיובים בחלון 30 יום, החיוב ה-100 מ-22.11. ייתכנו חיובים ישנים לא נבדקים",
-      "severity": "medium"
-    },
-    {
-      "what": "Bruce Rubinberg 89$ (30.11) ממתין להחלטת אלברט",
-      "severity": "medium"
-    },
-    {
-      "what": "GREEN API: מופע וואטסאפ פג (Instance account is expired). לחדש באזור האישי, אחרת אין סריקת וואטסאפ",
+      "what": "GREEN API פג תוקף, וואטסאפ לא נסרק. צריך לחדש את המופע",
       "severity": "high"
     },
     {
-      "what": "Stripe: Bruce Rubinberg 89$ מ-30.11 ממתין לאלברט (לאיזו עסקה לשייך)",
+      "what": "Gmail פרטי: Composio לא מחובר ל-gmail, ו-Google Analytics לא מחובר",
+      "severity": "high"
+    },
+    {
+      "what": "Bruce Rubinberg 89$ ב-30.11 (ch_3UhU9b37dfJIOq2B1FzOfdlL): אותו שם כמו רשומה 3397253885 אבל אין מייל להצלבה, אלברט לאשר",
       "severity": "medium"
     },
     {
-      "what": "Stripe: יותר מ-100 חיובים בחלון 30 יום, ייתכן שחיובים ישנים יותר נחתכו",
+      "what": "מעל 100 חיובים ב-Stripe ב-30 יום, וחיובי 02 עד 04.12 בלי פרטי משלם (כולל 3,000, 2,800, 4,700) לא שויכו",
       "severity": "medium"
     },
     {
-      "what": "לא נסרקו בריצה הזו: גמייל פרטי (Composio ללא חיבור gmail), GA, Google Ads, Meta, customerMetrics, משימות CRM Tasks",
-      "severity": "medium"
+      "what": "Autocalls, Google Ads, Meta, משימות CRM ודה-דופליקציית תזכורות לא רצו",
+      "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק 05.12: GREEN API עדיין \"Instance account is expired\", צריך לחדש",
+  "whatsappNote": "לא נסרק, GREEN API פג תוקף (Instance account is expired). סריקה אחרונה מוצלחת: לא ידוע",
   "meetings": [
     {
       "when": "06.12 02:00",
