@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:10:00+02:00",
+  "updatedAt": "2026-12-08T00:05:00+02:00",
   "scanDate": "2026-12-07",
   "sources": {
     "monday": {
@@ -8,11 +8,11 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום נסרק (חלון 5 ימים נטען). אין הודעה נכנסת חדשה ללא מענה פרט לבתיה Bronna (ענתה היום 13:28, אלברט שאל אותה ב-13:24)"
+      "note": "14 יום נסרק, 25 שיחות פעילות, אין הודעה נכנסת ללא מענה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:1d נסרק (40 שרשורים). 25 טיוטות בסך הכל היום, 3 חדשות בריצה זו. סווף 30 יום ו-buy.stripe לא הורצו בריצה זו"
+      "note": "50 שרשורים מ-2 ימים נסרקו. חדש: Rochelle Cohen. סווף 30 יום לא הורץ בריצה זו"
     },
     "gmailPrivate": {
       "status": "error",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired. צריך לחדש את המופע"
+      "note": "GREEN API: Instance account is expired. לא נסרק, דורש חידוש מנוי"
     },
     "calendar": {
       "status": "ok",
@@ -153,6 +153,13 @@
       "channel": "Email",
       "waitingDays": 0,
       "urgency": "medium"
+    },
+    {
+      "name": "Rochelle Cohen",
+      "why": "ביקשה להחזיר הזמנה #4438 ושוחחה על שיחה שהובטחה ולא קרתה",
+      "channel": "Email",
+      "waitingDays": 0,
+      "urgency": "high"
     }
   ],
   "newYesterday": [
@@ -160,6 +167,11 @@
       "name": "Connie",
       "source": "טופס אתר, מנדיי 07.12 (crowlcc@aol.com, 1772708252)",
       "detail": "ליד חדש בלי פעילות בערוצים, סטטוס New Lead"
+    },
+    {
+      "name": "Rochelle Cohen",
+      "source": "טופס אתר/אימייל",
+      "detail": "בקשת החזרה"
     }
   ],
   "replied": [
@@ -319,6 +331,12 @@
       "inbox": "business",
       "gist": "שואלת על זמינות לאירוע בטורונטו ועל מייל על Chasdei Kaduri Charity. הטיוטה שואלת תאריך וסוג אירוע",
       "needsInput": false
+    },
+    {
+      "name": "Rochelle Cohen",
+      "inbox": "business",
+      "gist": "ביקשה להחזיר הזמנה #4438, התנצלות על שיחה שלא קרתה, הבטחה לחזור עם שלבי ההחזרה",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
@@ -359,7 +377,7 @@
       "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק, GREEN API פג תוקף. סריקה ידנית אחרונה לא ידועה",
+  "whatsappNote": "לא נסרק: GREEN API Instance account is expired (07.12.2026)",
   "meetings": [
     {
       "when": "06.12 02:00",
