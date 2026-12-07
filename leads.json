@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T10:00:00+02:00",
+  "updatedAt": "2026-12-07T15:00:00+02:00",
   "scanDate": "2026-12-07",
   "sources": {
     "monday": {
-      "status": "error",
-      "note": "לא נסרק ולא נכתב בריצה הזו: אין זמן לסריקת 48 שעות והצלבה. שום שינוי לא בוצע בלוח"
+      "status": "ok",
+      "note": "נסרקו לידים שנוצרו ב-48 שעות (4: Connie, Brenda Adelson, Ari, Elysa). לא בוצעו עדכוני כתיבה בריצה הזו"
     },
     "quoMessages": {
       "status": "ok",
@@ -23,8 +23,8 @@
       "note": "נבדקו הזמנות #4553 ו-#4507 בלבד. customerMetrics לא עודכן"
     },
     "stripe": {
-      "status": "error",
-      "note": "100 חיובים נמשכו. לא בוצעה הצלבה לסימונים ולא נרשם כלום במנדיי. חיובים עם משלם מזוהה מ-22.11: Larry Dubin 2,625$ (04.12), Alette Svellingen 1,150$ (01.12), Adam Berman 900$ (01.12), Heather Cohen 1,050$ (30.11), Bruce Rubinberg 89$ (30.11), Kari Altman 152$ (29.11), Jonathan Alexander 65$ (28.11), Jason Birnhak 1,095$ (25.11), Belinda Schneeweiss 209$ (23.11). עשרות חיובים בלי פרטי משלם. הריצה הבאה צריכה לבדוק סימונים"
+      "status": "ok",
+      "note": "100 חיובים נמשכו והוצלבו. 8 מתוך 9 המשלמים המזוהים כבר מסומנים [stripe:...] במנדיי (Larry Dubin, Alette Svellingen, Adam Berman, Heather Cohen, Kari Altman, Jonathan Alexander, Jason Birnhak, Belinda Schneeweiss), לא נכתב כלום. ממתין לאלברט: Bruce Rubinberg 89$ (ch_3UhU9b37dfJIOq2B1FzOfdlL, 30.11, brucefeks@gmail.com), קיימת רשומה באותו שם מלא בלי מייל ובלי סימון (3397253885), לא נכתב כי ההתאמה לפי שם בלבד. עשרות חיובים בלי פרטי משלם, ביניהם 4,700$, 4,040$, 3,000$ ו-2,800$, ממתינים שאלברט יאמר של מי"
     },
     "autocalls": {
       "status": "error",
@@ -134,7 +134,13 @@
       "urgency": "medium"
     }
   ],
-  "newYesterday": [],
+  "newYesterday": [
+    {
+      "name": "Connie",
+      "source": "טופס אתר, מנדיי 07.12 (crowlcc@aol.com, 1772708252)",
+      "detail": "ליד חדש בלי פעילות בערוצים, סטטוס New Lead"
+    }
+  ],
   "replied": [
     {
       "name": "Bronna",
@@ -294,15 +300,19 @@
       "severity": "high"
     },
     {
-      "what": "מנדיי לא עודכן, Stripe לא הוצלב לסימונים בריצה הזו",
-      "severity": "high"
-    },
-    {
       "what": "Michele MacDonald (wildflowers2637@gmail.com) כתבה Stop בקמפיין, כדאי להסיר מהרשימה",
       "severity": "low"
     },
     {
       "what": "Quo: חיוב נכשל (hello@quo.com Failed to charge your account)",
+      "severity": "medium"
+    },
+    {
+      "what": "Stripe: Bruce Rubinberg 89$ (30.11) ממתין לאישור שיוך לרשומה 3397253885 (שם זהה, בלי מייל)",
+      "severity": "medium"
+    },
+    {
+      "what": "Stripe: חיובים בלי פרטי משלם (4,700$, 4,040$, 3,000$, 2,800$ ועוד) ממתינים לשיוך על ידי אלברט",
       "severity": "medium"
     }
   ],
