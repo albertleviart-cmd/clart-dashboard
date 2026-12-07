@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:00:00+02:00",
+  "updatedAt": "2026-12-07T18:10:00+02:00",
   "scanDate": "2026-12-07",
   "sources": {
     "monday": {
@@ -8,11 +8,11 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 25 שיחות פעילות. אין הודעה נכנסת חדשה ללא מענה מעבר למה שברשימה"
+      "note": "14 יום נסרק (חלון 5 ימים נטען). אין הודעה נכנסת חדשה ללא מענה פרט לבתיה Bronna (ענתה היום 13:28, אלברט שאל אותה ב-13:24)"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d נסרק (55 שרשורים, עמוד ראשון של 50). 22 טיוטות נוצרו. שני החיפושים הנוספים (buy.stripe, סווף 30 יום) לא הורצו"
+      "note": "in:inbox newer_than:1d נסרק (40 שרשורים). 25 טיוטות בסך הכל היום, 3 חדשות בריצה זו. סווף 30 יום ו-buy.stripe לא הורצו בריצה זו"
     },
     "gmailPrivate": {
       "status": "error",
@@ -27,8 +27,8 @@
       "note": "100 חיובים נמשכו והוצלבו. 8 מתוך 9 המשלמים המזוהים כבר מסומנים [stripe:...] במנדיי (Larry Dubin, Alette Svellingen, Adam Berman, Heather Cohen, Kari Altman, Jonathan Alexander, Jason Birnhak, Belinda Schneeweiss), לא נכתב כלום. ממתין לאלברט: Bruce Rubinberg 89$ (ch_3UhU9b37dfJIOq2B1FzOfdlL, 30.11, brucefeks@gmail.com), קיימת רשומה באותו שם מלא בלי מייל ובלי סימון (3397253885), לא נכתב כי ההתאמה לפי שם בלבד. עשרות חיובים בלי פרטי משלם, ביניהם 4,700$, 4,040$, 3,000$ ו-2,800$, ממתינים שאלברט יאמר של מי"
     },
     "autocalls": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "status": "ok",
+      "note": "3 שיחות מאז 06.12, כולן no-answer / תא קולי (Rachel Test, Call Reporting)"
     },
     "googleAnalytics": {
       "status": "error",
@@ -129,6 +129,27 @@
     {
       "name": "Barbara Chasnov",
       "why": "מעוניינת בעותק של הסינר, בלי מחיר",
+      "channel": "Email",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Eric Siber",
+      "why": "מעוניין בעץ החיים (בית בפלורידה), שאל על מסגרת לבנה/כחולה, בלי קנבס, הלבנת עברית, מבצע לפני/אחרי חג, מקור או פרינט וחתימה. ההנחה 15% בתוקף עד 12.12. הטיוטה לא מבטיחה מסגרת או סוג",
+      "channel": "Email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Marc Edelstein",
+      "why": "העץ תלוי בדירה שלו, שואל למה חצי בצבע אחד וחצי באחר ואיפה האריה. הטיוטה מבקשת תמונה",
+      "channel": "Email",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Sanchia Rabin",
+      "why": "שואלת על זמינות לאירוע בטורונטו ועל מייל על Chasdei Kaduri Charity. הטיוטה שואלת תאריך וסוג אירוע",
       "channel": "Email",
       "waitingDays": 0,
       "urgency": "medium"
@@ -280,6 +301,24 @@
       "inbox": "business",
       "gist": "לקוחה קיימת, קנתה עוד 3 פרינטים",
       "needsInput": false
+    },
+    {
+      "name": "Eric Siber",
+      "inbox": "business",
+      "gist": "מעוניין בעץ החיים (בית בפלורידה), שאל על מסגרת לבנה/כחולה, בלי קנבס, הלבנת עברית, מבצע לפני/אחרי חג, מקור או פרינט וחתימה. ההנחה 15% בתוקף עד 12.12. הטיוטה לא מבטיחה מסגרת או סוג",
+      "needsInput": false
+    },
+    {
+      "name": "Marc Edelstein",
+      "inbox": "business",
+      "gist": "העץ תלוי בדירה שלו, שואל למה חצי בצבע אחד וחצי באחר ואיפה האריה. הטיוטה מבקשת תמונה",
+      "needsInput": false
+    },
+    {
+      "name": "Sanchia Rabin",
+      "inbox": "business",
+      "gist": "שואלת על זמינות לאירוע בטורונטו ועל מייל על Chasdei Kaduri Charity. הטיוטה שואלת תאריך וסוג אירוע",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
@@ -314,9 +353,13 @@
     {
       "what": "Stripe: חיובים בלי פרטי משלם (4,700$, 4,040$, 3,000$, 2,800$ ועוד) ממתינים לשיוך על ידי אלברט",
       "severity": "medium"
+    },
+    {
+      "what": "Bronna (+14169908668) ענתה ב-Quo שדיברה עם הלקוח מטורונטו והוא אולי יבוא בשבועיים הקרובים. אין מייל, אין טיוטה",
+      "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק, GREEN API פג תוקף (Instance account is expired). סריקה אחרונה מוצלחת: לא ידוע",
+  "whatsappNote": "לא נסרק, GREEN API פג תוקף. סריקה ידנית אחרונה לא ידועה",
   "meetings": [
     {
       "when": "06.12 02:00",
