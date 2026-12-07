@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:20:00+02:00",
+  "updatedAt": "2026-12-07T20:20:00+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -31,8 +31,8 @@
   "periods": {
     "today": {
       "site": {
-        "revenue": 464.95,
-        "orders": 3
+        "revenue": 565.25,
+        "orders": 5
       },
       "byState": [
         {
@@ -49,11 +49,21 @@
           "state": "WI",
           "revenue": 75.65,
           "orders": 1
+        },
+        {
+          "state": "NM",
+          "revenue": 50.15,
+          "orders": 1
+        },
+        {
+          "state": "FL",
+          "revenue": 50.15,
+          "orders": 1
         }
       ],
       "repeatCustomers": {
         "count": 0,
-        "totalCustomers": 3,
+        "totalCustomers": 5,
         "percent": 0.0
       },
       "closedDeals": {
@@ -61,10 +71,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 18.73,
-        "google": 5.02
+        "meta": 347.52,
+        "google": 7.62
       },
-      "spend": 23.75,
+      "spend": 355.14,
       "analytics": {
         "sessions": 149,
         "transactions": 1
@@ -134,10 +144,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 904.58,
+        "meta": 910.52,
         "google": 22.95
       },
-      "spend": 927.53,
+      "spend": 933.47,
       "analytics": {
         "sessions": 940,
         "transactions": 15
@@ -152,8 +162,8 @@
     },
     "last3d": {
       "site": {
-        "revenue": 3907.45,
-        "orders": 20
+        "revenue": 4007.75,
+        "orders": 22
       },
       "byState": [
         {
@@ -178,8 +188,8 @@
         },
         {
           "state": "FL",
-          "revenue": 294.95,
-          "orders": 2
+          "revenue": 345.1,
+          "orders": 3
         },
         {
           "state": "PA",
@@ -227,6 +237,11 @@
           "orders": 1
         },
         {
+          "state": "NM",
+          "revenue": 50.15,
+          "orders": 1
+        },
+        {
           "state": "MA",
           "revenue": 33.15,
           "orders": 1
@@ -234,18 +249,18 @@
       ],
       "repeatCustomers": {
         "count": 2,
-        "totalCustomers": 20,
-        "percent": 10.0
+        "totalCustomers": 22,
+        "percent": 9.1
       },
       "closedDeals": {
         "count": 0,
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 2337.69,
-        "google": 47.93
+        "meta": 2343.69,
+        "google": 50.53
       },
-      "spend": 2385.62,
+      "spend": 2394.22,
       "analytics": {
         "sessions": 4511,
         "transactions": 61
@@ -260,14 +275,14 @@
     },
     "last7d": {
       "site": {
-        "revenue": 17108.28,
-        "orders": 95
+        "revenue": 17208.58,
+        "orders": 97
       },
       "byState": [
         {
           "state": "FL",
-          "revenue": 1165.75,
-          "orders": 5
+          "revenue": 1215.9,
+          "orders": 6
         },
         {
           "state": "NJ",
@@ -358,22 +373,27 @@
           "state": "WI",
           "revenue": 75.65,
           "orders": 1
+        },
+        {
+          "state": "NM",
+          "revenue": 50.15,
+          "orders": 1
         }
       ],
       "repeatCustomers": {
         "count": 6,
-        "totalCustomers": 93,
-        "percent": 6.5
+        "totalCustomers": 95,
+        "percent": 6.3
       },
       "closedDeals": {
         "count": 1,
         "revenue": 3600
       },
       "spendBreakdown": {
-        "meta": 6256.83,
+        "meta": 6262.83,
         "google": 164.31
       },
-      "spend": 6421.14,
+      "spend": 6427.14,
       "analytics": {
         "sessions": 8713,
         "transactions": 91
@@ -388,14 +408,14 @@
     },
     "last30d": {
       "site": {
-        "revenue": 72769.06,
-        "orders": 283
+        "revenue": 72869.36,
+        "orders": 285
       },
       "byState": [
         {
           "state": "FL",
-          "revenue": 9094.22,
-          "orders": 27
+          "revenue": 9144.37,
+          "orders": 28
         },
         {
           "state": "NY",
@@ -561,11 +581,16 @@
           "state": "WI",
           "revenue": 75.65,
           "orders": 1
+        },
+        {
+          "state": "NM",
+          "revenue": 50.15,
+          "orders": 1
         }
       ],
       "repeatCustomers": {
         "count": 20,
-        "totalCustomers": 277,
+        "totalCustomers": 279,
         "percent": 7.2
       },
       "closedDeals": {
@@ -573,10 +598,10 @@
         "revenue": 6062.05
       },
       "spendBreakdown": {
-        "meta": 29183.48,
+        "meta": 29189.48,
         "google": 557.73
       },
-      "spend": 29741.21,
+      "spend": 29747.21,
       "analytics": {
         "sessions": 18414,
         "transactions": 160
@@ -591,14 +616,14 @@
     },
     "monthToDate": {
       "site": {
-        "revenue": 17108.28,
-        "orders": 95
+        "revenue": 17208.58,
+        "orders": 97
       },
       "byState": [
         {
           "state": "FL",
-          "revenue": 1165.75,
-          "orders": 5
+          "revenue": 1215.9,
+          "orders": 6
         },
         {
           "state": "NJ",
@@ -689,22 +714,27 @@
           "state": "WI",
           "revenue": 75.65,
           "orders": 1
+        },
+        {
+          "state": "NM",
+          "revenue": 50.15,
+          "orders": 1
         }
       ],
       "repeatCustomers": {
         "count": 6,
-        "totalCustomers": 93,
-        "percent": 6.5
+        "totalCustomers": 95,
+        "percent": 6.3
       },
       "closedDeals": {
         "count": 1,
         "revenue": 3600
       },
       "spendBreakdown": {
-        "meta": 3940.86,
-        "google": 147.58
+        "meta": 4275.65,
+        "google": 150.18
       },
-      "spend": 4088.44,
+      "spend": 4425.83,
       "analytics": {
         "sessions": 17677,
         "transactions": 159
@@ -719,16 +749,16 @@
     }
   },
   "leadVelocity": {
-    "today": 1,
+    "today": 2,
     "yesterday": 1,
-    "last7d": 18,
-    "last14d": 44,
-    "last30d": 104
+    "last7d": 19,
+    "last14d": 45,
+    "last30d": 105
   },
   "leadSources": {
     "today": {
-      "total": 1,
-      "form": 0,
+      "total": 2,
+      "form": 1,
       "other": 1
     },
     "yesterday": {
@@ -737,18 +767,18 @@
       "other": 1
     },
     "last7d": {
-      "total": 18,
-      "form": 11,
+      "total": 19,
+      "form": 12,
       "other": 7
     },
     "last14d": {
-      "total": 44,
-      "form": 26,
+      "total": 45,
+      "form": 27,
       "other": 18
     },
     "last30d": {
-      "total": 104,
-      "form": 44,
+      "total": 105,
+      "form": 45,
       "other": 60
     }
   },
@@ -756,7 +786,7 @@
     {
       "key": "new",
       "label": "ליד חדש",
-      "count": 50
+      "count": 51
     },
     {
       "key": "working",
@@ -789,7 +819,7 @@
       "count": 593
     }
   ],
-  "totalLeads": 1915,
+  "totalLeads": 1916,
   "history": {
     "days": [
       {
@@ -1026,11 +1056,11 @@
       },
       {
         "date": "2026-12-07",
-        "siteRevenue": 464.95,
+        "siteRevenue": 565.25,
         "closedDealsRevenue": 0,
-        "spend": 23.75,
-        "roasSite": 19.58,
-        "roasTotal": 19.58
+        "spend": 355.14,
+        "roasSite": 1.59,
+        "roasTotal": 1.59
       }
     ]
   }
