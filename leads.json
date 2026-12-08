@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:10:00+02:00",
+  "updatedAt": "2026-12-08T18:20:00+02:00",
   "scanDate": "2026-12-08",
   "sources": {
     "monday": {
@@ -8,11 +8,11 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום נסרק, 21 שיחות פעילות. תלויה חדשה: Beth Lehrer (+13144898137) כתבה 08.12 09:46 ישראל וביקשה מוקאפ עם אותיות עבריות של אהבה במקום מגן דוד, עדיין לא נענתה ב-Quo"
+      "note": "14 יום נסרק, 21 שיחות פעילות. Beth Lehrer: אלברט כבר ענה ב-Quo ב-17:38 ישראל עם מוקאפ AI. Bronna (+14169908668) שלחה תמונה ללא טקסט ב-15:52 ישראל אחרי שאלברט ענה, נראה תגובה חמה, לבדוק"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "סריקת 2 ימים (70 שרשורים, נקראו כ-20 בגוף). לכל מי שמחכה יש כבר טיוטה (הוכן ב-06-07.12). סווף 30 יום לא הורץ בריצה הזו"
+      "note": "סריקת 2 ימים (50 שרשורים ראשונים מתוך כ-56), סווף 30 יום category:primary החזיר ריק. לכל מי שמחכה יש טיוטה (גם drsglazer ו-sherrymarler מ-14:40 UTC). לא נקראו כל הגופים מחדש בריצה זו"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,27 +24,27 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו, החדש ביותר 06.12. לא נוספו חיובים מאז הריצה הקודמת. Larry Dubin 2,625$ ב-04.12 כבר מסומן. עשרות חיובים בלי פרטי משלם, בהם 1,120 CAD ב-06.12 (ch_3Ujhy837dfJIOq2B0kEH6Gd3). לא נכתב כלום במנדיי"
+      "note": "100 חיובים נמשכו, החדש ביותר 06.12 16:07 UTC. אין חיובים חדשים מאז הריצה הקודמת. כל החיובים החדשים בלי פרטי משלם נשארים ממתינים לאלברט, לא נכתב כלום"
     },
     "autocalls": {
       "status": "ok",
-      "note": "3 שיחות מאז 07.12: שתי שיחות no-answer ל-Brenda Adelson (תא קולי), ושיחה אמיתית של 104 שניות עם Pamela McCrossin ב-08.12 שנסגרה בייעוץ"
+      "note": "3 שיחות מ-07.12: Pamela McCrossin שיחה אמיתית 104 שניות (נקבע ייעוץ), Brenda Adelson שתי שיחות לתא קולי"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
+      "note": "Composio ללא חיבור פעיל, לא נסרק"
     },
     "googleAds": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
+      "note": "Composio ללא חיבור פעיל, לא נסרק"
     },
     "metaAds": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
+      "status": "ok",
+      "note": "חשבון USD 400319919198934, אתמול: הוצאה 703.09$, 19,033 חשיפות, 725 קליקים. חשבון שקלים לא נבדק"
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired. דורש חידוש מנוי"
+      "note": "GREEN API: Instance account is expired (HTTP 400). דורש חידוש מנוי. לא נסרק"
     },
     "calendar": {
       "status": "ok",
@@ -56,13 +56,6 @@
     }
   },
   "needsAnswer": [
-    {
-      "name": "Beth Lehrer",
-      "why": "ביקשה מוקאפ של החמסה עם אותיות עבריות של אהבה במקום מגן דוד כחול, מחכה ב-Quo",
-      "channel": "Quo SMS",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
     {
       "name": "Rochelle Cohen",
       "why": "מבקשת להחזיר 2 פריטים מהזמנה 4438, ציפתה לשיחה שלא קרתה",
@@ -90,6 +83,13 @@
       "channel": "Email",
       "waitingDays": 0,
       "urgency": "high"
+    },
+    {
+      "name": "Bronna (Toronto, קולקטורית)",
+      "why": "שלחה תמונה ללא טקסט ב-Quo אחרי שאלברט ענה לה, קשורה להכרות עם הלקוח בטורונטו",
+      "channel": "Quo SMS",
+      "waitingDays": 0,
+      "urgency": "low"
     }
   ],
   "newYesterday": [
@@ -117,7 +117,7 @@
     {
       "name": "Beth Lehrer",
       "inbox": "business",
-      "gist": "נוצרה בריצה זו: מאשרת את הרעיון, מבטיחה מוקאפ ושואלת אם שאר הצבעים נשארים. שים לב: היא כתבה ב-Quo ולא במייל, אפשר לשלוח את אותו טקסט ב-SMS",
+      "gist": "הטיוטה במייל כבר לא נחוצה: אלברט ענה ב-Quo עם מוקאפ ב-17:38",
       "needsInput": false
     },
     {
@@ -167,8 +167,8 @@
       "severity": "medium"
     },
     {
-      "what": "Meta Ads, Autocalls, סווף 30 יום, מדדי לקוחות ו-CRM Tasks לא נסרקו בריצה הזו",
-      "severity": "medium"
+      "what": "סווף 30 יום בגמייל עסקי החזיר ריק, מדדי לקוחות ו-CRM Tasks לא נסרקו בריצה זו",
+      "severity": "low"
     }
   ],
   "whatsappNote": "GREEN API: Instance account is expired. לא נסרק, דורש חידוש מנוי",
