@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-08T00:05:00+02:00",
-  "scanDate": "2026-12-07",
+  "updatedAt": "2026-12-08T07:10:00+02:00",
+  "scanDate": "2026-12-08",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "נסרקו לידים שנוצרו ב-48 שעות (4: Connie, Brenda Adelson, Ari, Elysa). לא בוצעו עדכוני כתיבה בריצה הזו"
+      "note": "לידים מ-48 שעות: Rochelle Cohen, Connie, Brenda Adelson. אין עדכוני כתיבה בריצה הזו. לא נשלפו משימות CRM Tasks"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום נסרק, 25 שיחות פעילות, אין הודעה נכנסת ללא מענה"
+      "note": "14 יום נסרק, 21 שיחות פעילות. אין שיחה תלויה חדשה. Aliza (+12404010095) כתבה תודה, אלברט כבר ענה לפניה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "50 שרשורים מ-2 ימים נסרקו. חדש: Rochelle Cohen. סווף 30 יום לא הורץ בריצה זו"
+      "note": "סריקת 2 ימים: נקראו 9 שרשורים מרכזיים. סווף 30 יום לא הורץ. שאר השרשורים (כ-65): קמפיין, אוטומטי, ספק או כבר ענה/יש טיוטה"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,27 +24,27 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו והוצלבו. 8 מתוך 9 המשלמים המזוהים כבר מסומנים [stripe:...] במנדיי (Larry Dubin, Alette Svellingen, Adam Berman, Heather Cohen, Kari Altman, Jonathan Alexander, Jason Birnhak, Belinda Schneeweiss), לא נכתב כלום. ממתין לאלברט: Bruce Rubinberg 89$ (ch_3UhU9b37dfJIOq2B1FzOfdlL, 30.11, brucefeks@gmail.com), קיימת רשומה באותו שם מלא בלי מייל ובלי סימון (3397253885), לא נכתב כי ההתאמה לפי שם בלבד. עשרות חיובים בלי פרטי משלם, ביניהם 4,700$, 4,040$, 3,000$ ו-2,800$, ממתינים שאלברט יאמר של מי"
+      "note": "100 חיובים נמשכו. 8 משלמים מזוהים כבר מסומנים, Bruce Rubinberg 89$ (ch_3UhU9b37dfJIOq2B1FzOfdlL) ממתין לאלברט. חדש: 1,120 CAD ב-06.12 (ch_3Ujhy837dfJIOq2B0kEH6Gd3) בלי פרטי משלם. עשרות חיובים בלי משלם (4,700$, 3,000$, 2,800$). לא נכתב כלום"
     },
     "autocalls": {
-      "status": "ok",
-      "note": "3 שיחות מאז 06.12, כולן no-answer / תא קולי (Rachel Test, Call Reporting)"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "לא נסרק. Composio gmail/analytics ללא חיבור פעיל"
+      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
     },
     "googleAds": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
     },
     "metaAds": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired. לא נסרק, דורש חידוש מנוי"
+      "note": "GREEN API: Instance account is expired. דורש חידוש מנוי"
     },
     "calendar": {
       "status": "ok",
@@ -52,111 +52,34 @@
     },
     "ga": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
     }
   },
   "needsAnswer": [
     {
-      "name": "Lisa Bendetowicz",
-      "why": "מבקשת Tree of Life Colorful Life 48x32 ב-499$ עם הנחת בלאק פריידי. הטיוטה לא מבטיחה הנחה",
+      "name": "Rochelle Cohen",
+      "why": "מבקשת להחזיר 2 פריטים מהזמנה 4438, ציפתה לשיחה שלא קרתה",
       "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Pamela Fish",
-      "why": "רוצה להגדיל את ההזמנה. בודקים אפשרות שינוי",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Aaron Stulman",
-      "why": "מצב הזמנה #4553, טרם נשלחה",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Soozie Block",
-      "why": "מעוניינת ב-Hamsa עם הלב, שואלת גדלים ומחיר. הטיוטה שואלת על גודל הקיר, בלי מחירים",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Jay Sterman",
-      "why": "רוצה לקנות לאשתו, שואלים איזה ציור",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Heath Schecter",
-      "why": "מתעניין, שואלים על ציור או חדר",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Kevin Corwin",
-      "why": "בחר מקור, שואלים איזה ציור",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Laurie Hudson",
-      "why": "בחרה 1 (פרינט), שואלים איזה ציור",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Shanna McGraw",
-      "why": "רוצה מקור אבל פרינט כרגע, קישור לפרינטים",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Pieternel van Valen",
-      "why": "רוצה לבוא לסטודיו בישראל, שואלים מתי",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Barbara Chasnov",
-      "why": "מעוניינת בעותק של הסינר, בלי מחיר",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Eric Siber",
-      "why": "מעוניין בעץ החיים (בית בפלורידה), שאל על מסגרת לבנה/כחולה, בלי קנבס, הלבנת עברית, מבצע לפני/אחרי חג, מקור או פרינט וחתימה. ההנחה 15% בתוקף עד 12.12. הטיוטה לא מבטיחה מסגרת או סוג",
-      "channel": "Email",
-      "waitingDays": 0,
+      "waitingDays": 1,
       "urgency": "high"
     },
     {
-      "name": "Marc Edelstein",
-      "why": "העץ תלוי בדירה שלו, שואל למה חצי בצבע אחד וחצי באחר ואיפה האריה. הטיוטה מבקשת תמונה",
+      "name": "Lisa Bendetowicz",
+      "why": "רוצה Tree of Life Colorful Life 48x32 קנבס ב-499$ ומבקשת לכבד מבצע בלאק פריידי 20%",
       "channel": "Email",
-      "waitingDays": 0,
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Aaron Stulman",
+      "why": "קנה Tree of Life embellished לפני שבוע ומבקש עדכון סטטוס",
+      "channel": "Email",
+      "waitingDays": 1,
       "urgency": "medium"
     },
     {
-      "name": "Sanchia Rabin",
-      "why": "שואלת על זמינות לאירוע בטורונטו ועל מייל על Chasdei Kaduri Charity. הטיוטה שואלת תאריך וסוג אירוע",
-      "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Rochelle Cohen",
-      "why": "ביקשה להחזיר הזמנה #4438 ושוחחה על שיחה שהובטחה ולא קרתה",
+      "name": "Rachelle Weiss Crane (JCC Dallas)",
+      "why": "מחכה לאישור תאריכים 16-17.05.2027, פורמט ושכר",
       "channel": "Email",
       "waitingDays": 0,
       "urgency": "high"
@@ -164,26 +87,16 @@
   ],
   "newYesterday": [
     {
-      "name": "Connie",
-      "source": "טופס אתר, מנדיי 07.12 (crowlcc@aol.com, 1772708252)",
-      "detail": "ליד חדש בלי פעילות בערוצים, סטטוס New Lead"
-    },
-    {
       "name": "Rochelle Cohen",
-      "source": "טופס אתר/אימייל",
-      "detail": "בקשת החזרה"
+      "source": "טופס אתר",
+      "detail": "מבקשת להחזיר מוצרים, איבדה עבודה"
     }
   ],
   "replied": [
     {
-      "name": "Bronna",
-      "channel": "Quo",
-      "said": "Absolutely!!"
-    },
-    {
       "name": "Aliza",
-      "channel": "Quo",
-      "said": "בישראל באפריל ומאי, תבוא לסטודיו עם Jon"
+      "channel": "SMS",
+      "said": "תודה, ביקור באולפן באפריל-מאי"
     }
   ],
   "revenue": {
@@ -195,147 +108,27 @@
   },
   "draftsPrepared": [
     {
-      "name": "Lisa Bendetowicz",
+      "name": "Rachelle Weiss Crane (JCC Dallas)",
       "inbox": "business",
-      "gist": "מבקשת Tree of Life Colorful Life 48x32 ב-499$ עם הנחת בלאק פריידי. הטיוטה לא מבטיחה הנחה",
-      "needsInput": false
-    },
-    {
-      "name": "Pamela Fish",
-      "inbox": "business",
-      "gist": "רוצה להגדיל את ההזמנה. בודקים אפשרות שינוי",
-      "needsInput": false
-    },
-    {
-      "name": "Aaron Stulman",
-      "inbox": "business",
-      "gist": "מצב הזמנה #4553, טרם נשלחה",
-      "needsInput": false
-    },
-    {
-      "name": "Soozie Block",
-      "inbox": "business",
-      "gist": "מעוניינת ב-Hamsa עם הלב, שואלת גדלים ומחיר. הטיוטה שואלת על גודל הקיר, בלי מחירים",
-      "needsInput": false
-    },
-    {
-      "name": "Jay Sterman",
-      "inbox": "business",
-      "gist": "רוצה לקנות לאשתו, שואלים איזה ציור",
-      "needsInput": false
-    },
-    {
-      "name": "Heath Schecter",
-      "inbox": "business",
-      "gist": "מתעניין, שואלים על ציור או חדר",
-      "needsInput": false
-    },
-    {
-      "name": "Kevin Corwin",
-      "inbox": "business",
-      "gist": "בחר מקור, שואלים איזה ציור",
-      "needsInput": false
-    },
-    {
-      "name": "Laurie Hudson",
-      "inbox": "business",
-      "gist": "בחרה 1 (פרינט), שואלים איזה ציור",
-      "needsInput": false
-    },
-    {
-      "name": "Shanna McGraw",
-      "inbox": "business",
-      "gist": "רוצה מקור אבל פרינט כרגע, קישור לפרינטים",
-      "needsInput": false
-    },
-    {
-      "name": "Pieternel van Valen",
-      "inbox": "business",
-      "gist": "רוצה לבוא לסטודיו בישראל, שואלים מתי",
-      "needsInput": false
-    },
-    {
-      "name": "Barbara Chasnov",
-      "inbox": "business",
-      "gist": "מעוניינת בעותק של הסינר, בלי מחיר",
-      "needsInput": false
-    },
-    {
-      "name": "Gloria Cohen",
-      "inbox": "business",
-      "gist": "מספר מעקב TBA337117081541 להזמנה #4530",
-      "needsInput": false
-    },
-    {
-      "name": "Jonathan Alexander",
-      "inbox": "business",
-      "gist": "זמן משלוח #4507, בתהליך",
-      "needsInput": false
-    },
-    {
-      "name": "Muss High School",
-      "inbox": "business",
-      "gist": "פגישת היכרות בינואר, cc לכולם",
-      "needsInput": false
-    },
-    {
-      "name": "Susan Crawford",
-      "inbox": "business",
-      "gist": "מתעניינת בפרינטים",
-      "needsInput": false
-    },
-    {
-      "name": "Sherry Nir",
-      "inbox": "business",
-      "gist": "יקר לה, הפניה לפרינטים",
-      "needsInput": false
-    },
-    {
-      "name": "Mark Drucker",
-      "inbox": "business",
-      "gist": "לא בטוח פרינט או ציור",
-      "needsInput": false
-    },
-    {
-      "name": "Sonya Meyers",
-      "inbox": "business",
-      "gist": "בחרה 1, פרינט",
-      "needsInput": false
-    },
-    {
-      "name": "Mike Rubin",
-      "inbox": "business",
-      "gist": "לקוח קיים, מפגש בניו ג'רזי",
-      "needsInput": false
-    },
-    {
-      "name": "Marci Reiter",
-      "inbox": "business",
-      "gist": "לקוחה קיימת, קנתה עוד 3 פרינטים",
-      "needsInput": false
-    },
-    {
-      "name": "Eric Siber",
-      "inbox": "business",
-      "gist": "מעוניין בעץ החיים (בית בפלורידה), שאל על מסגרת לבנה/כחולה, בלי קנבס, הלבנת עברית, מבצע לפני/אחרי חג, מקור או פרינט וחתימה. ההנחה 15% בתוקף עד 12.12. הטיוטה לא מבטיחה מסגרת או סוג",
-      "needsInput": false
-    },
-    {
-      "name": "Marc Edelstein",
-      "inbox": "business",
-      "gist": "העץ תלוי בדירה שלו, שואל למה חצי בצבע אחד וחצי באחר ואיפה האריה. הטיוטה מבקשת תמונה",
-      "needsInput": false
-    },
-    {
-      "name": "Sanchia Rabin",
-      "inbox": "business",
-      "gist": "שואלת על זמינות לאירוע בטורונטו ועל מייל על Chasdei Kaduri Charity. הטיוטה שואלת תאריך וסוג אירוע",
+      "gist": "נוצרה בריצה זו: מאשר שבודק יומן ויחזור עם תאריכים, פורמט ושכר",
       "needsInput": false
     },
     {
       "name": "Rochelle Cohen",
       "inbox": "business",
-      "gist": "ביקשה להחזיר הזמנה #4438, התנצלות על שיחה שלא קרתה, הבטחה לחזור עם שלבי ההחזרה",
+      "gist": "טיוטה כבר מחכה",
+      "needsInput": false
+    },
+    {
+      "name": "Lisa Bendetowicz",
+      "inbox": "business",
+      "gist": "טיוטה כבר מחכה",
+      "needsInput": false
+    },
+    {
+      "name": "Aaron Stulman",
+      "inbox": "business",
+      "gist": "טיוטה כבר מחכה",
       "needsInput": false
     }
   ],
@@ -343,9 +136,7 @@
   "mondayUpdated": {
     "updated": 0,
     "created": 0,
-    "details": [
-      "לא נסרק ולא נכתב בריצה הזו"
-    ]
+    "details": []
   },
   "faults": [
     {
@@ -353,31 +144,19 @@
       "severity": "high"
     },
     {
-      "what": "Composio ללא חיבור gmail, תיבה פרטית לא נסרקה",
+      "what": "Composio Gmail/Analytics/Ads ללא חיבור פעיל, גמייל פרטי, GA ו-Google Ads לא נסרקו",
       "severity": "high"
     },
     {
-      "what": "Michele MacDonald (wildflowers2637@gmail.com) כתבה Stop בקמפיין, כדאי להסיר מהרשימה",
-      "severity": "low"
-    },
-    {
-      "what": "Quo: חיוב נכשל (hello@quo.com Failed to charge your account)",
+      "what": "Stripe: Bruce Rubinberg 89$ ממתין להחלטה, 1,120 CAD ו-3,000/4,700/2,800$ בלי משלם",
       "severity": "medium"
     },
     {
-      "what": "Stripe: Bruce Rubinberg 89$ (30.11) ממתין לאישור שיוך לרשומה 3397253885 (שם זהה, בלי מייל)",
+      "what": "Meta Ads, Autocalls, סווף 30 יום, מדדי לקוחות ו-CRM Tasks לא נסרקו בריצה הזו",
       "severity": "medium"
-    },
-    {
-      "what": "Stripe: חיובים בלי פרטי משלם (4,700$, 4,040$, 3,000$, 2,800$ ועוד) ממתינים לשיוך על ידי אלברט",
-      "severity": "medium"
-    },
-    {
-      "what": "Bronna (+14169908668) ענתה ב-Quo שדיברה עם הלקוח מטורונטו והוא אולי יבוא בשבועיים הקרובים. אין מייל, אין טיוטה",
-      "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק: GREEN API Instance account is expired (07.12.2026)",
+  "whatsappNote": "GREEN API: Instance account is expired. לא נסרק, דורש חידוש מנוי",
   "meetings": [
     {
       "when": "06.12 02:00",
