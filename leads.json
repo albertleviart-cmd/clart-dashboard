@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-08T07:10:00+02:00",
+  "updatedAt": "2026-12-08T12:10:00+02:00",
   "scanDate": "2026-12-08",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים מ-48 שעות: Rochelle Cohen, Connie, Brenda Adelson. אין עדכוני כתיבה בריצה הזו. לא נשלפו משימות CRM Tasks"
+      "note": "לידים מ-48 שעות: Pamela McCrossin (חדשה, ייעוץ 14.12 18:30 ET), Rochelle Cohen, Connie, Brenda Adelson. עודכנה רשומה אחת: Beth Lehrer. CRM Tasks לא נשלפו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום נסרק, 21 שיחות פעילות. אין שיחה תלויה חדשה. Aliza (+12404010095) כתבה תודה, אלברט כבר ענה לפניה"
+      "note": "14 יום נסרק, 21 שיחות פעילות. תלויה חדשה: Beth Lehrer (+13144898137) כתבה 08.12 09:46 ישראל וביקשה מוקאפ עם אותיות עבריות של אהבה במקום מגן דוד, עדיין לא נענתה ב-Quo"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "סריקת 2 ימים: נקראו 9 שרשורים מרכזיים. סווף 30 יום לא הורץ. שאר השרשורים (כ-65): קמפיין, אוטומטי, ספק או כבר ענה/יש טיוטה"
+      "note": "סריקת 2 ימים (70 שרשורים, נקראו כ-20 בגוף). לכל מי שמחכה יש כבר טיוטה (הוכן ב-06-07.12). סווף 30 יום לא הורץ בריצה הזו"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,11 +24,11 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו. 8 משלמים מזוהים כבר מסומנים, Bruce Rubinberg 89$ (ch_3UhU9b37dfJIOq2B1FzOfdlL) ממתין לאלברט. חדש: 1,120 CAD ב-06.12 (ch_3Ujhy837dfJIOq2B0kEH6Gd3) בלי פרטי משלם. עשרות חיובים בלי משלם (4,700$, 3,000$, 2,800$). לא נכתב כלום"
+      "note": "100 חיובים נמשכו, החדש ביותר 06.12. לא נוספו חיובים מאז הריצה הקודמת. Larry Dubin 2,625$ ב-04.12 כבר מסומן. עשרות חיובים בלי פרטי משלם, בהם 1,120 CAD ב-06.12 (ch_3Ujhy837dfJIOq2B0kEH6Gd3). לא נכתב כלום במנדיי"
     },
     "autocalls": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "status": "ok",
+      "note": "3 שיחות מאז 07.12: שתי שיחות no-answer ל-Brenda Adelson (תא קולי), ושיחה אמיתית של 104 שניות עם Pamela McCrossin ב-08.12 שנסגרה בייעוץ"
     },
     "googleAnalytics": {
       "status": "error",
@@ -56,6 +56,13 @@
     }
   },
   "needsAnswer": [
+    {
+      "name": "Beth Lehrer",
+      "why": "ביקשה מוקאפ של החמסה עם אותיות עבריות של אהבה במקום מגן דוד כחול, מחכה ב-Quo",
+      "channel": "Quo SMS",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
     {
       "name": "Rochelle Cohen",
       "why": "מבקשת להחזיר 2 פריטים מהזמנה 4438, ציפתה לשיחה שלא קרתה",
@@ -108,6 +115,12 @@
   },
   "draftsPrepared": [
     {
+      "name": "Beth Lehrer",
+      "inbox": "business",
+      "gist": "נוצרה בריצה זו: מאשרת את הרעיון, מבטיחה מוקאפ ושואלת אם שאר הצבעים נשארים. שים לב: היא כתבה ב-Quo ולא במייל, אפשר לשלוח את אותו טקסט ב-SMS",
+      "needsInput": false
+    },
+    {
       "name": "Rachelle Weiss Crane (JCC Dallas)",
       "inbox": "business",
       "gist": "נוצרה בריצה זו: מאשר שבודק יומן ויחזור עם תאריכים, פורמט ושכר",
@@ -134,9 +147,11 @@
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 0,
+    "updated": 1,
     "created": 0,
-    "details": []
+    "details": [
+      "Beth Lehrer: הערה, ערוץ QUO ותאריך קשר אחרון"
+    ]
   },
   "faults": [
     {
