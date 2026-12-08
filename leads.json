@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:20:00+02:00",
+  "updatedAt": "2026-12-08T23:10:00+02:00",
   "scanDate": "2026-12-08",
   "sources": {
     "monday": {
@@ -8,11 +8,11 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום נסרק, 21 שיחות פעילות. Beth Lehrer: אלברט כבר ענה ב-Quo ב-17:38 ישראל עם מוקאפ AI. Bronna (+14169908668) שלחה תמונה ללא טקסט ב-15:52 ישראל אחרי שאלברט ענה, נראה תגובה חמה, לבדוק"
+      "note": "14 יום נסרק, 21 שיחות פעילות. Beth Lehrer: אלברט ענה ב-Quo 17:38. Bronna שלחה תמונה בלי טקסט 15:52 ישראל, עדיפות נמוכה, אין מייל"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "סריקת 2 ימים (50 שרשורים ראשונים מתוך כ-56), סווף 30 יום category:primary החזיר ריק. לכל מי שמחכה יש טיוטה (גם drsglazer ו-sherrymarler מ-14:40 UTC). לא נקראו כל הגופים מחדש בריצה זו"
+      "note": "in:inbox newer_than:2d נסרק, 40 שרשורים. שרשור חדש: Michelle Sims (Dancer print), נוצרה טיוטה. Rabbi Monosov (כתב שהוא בסדר), Barbara Chasnov (Perfect), Barbara Budd (אלברט ענה): בלי טיוטה. סווף 30 יום לא הורץ בנפרד"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,11 +24,11 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו, החדש ביותר 06.12 16:07 UTC. אין חיובים חדשים מאז הריצה הקודמת. כל החיובים החדשים בלי פרטי משלם נשארים ממתינים לאלברט, לא נכתב כלום"
+      "note": "100 חיובים נמשכו, החדש ביותר 06.12 16:07 UTC (1,120 CAD בלי משלם). אין חיובים חדשים מהריצה הקודמת. לא נכתב כלום"
     },
     "autocalls": {
       "status": "ok",
-      "note": "3 שיחות מ-07.12: Pamela McCrossin שיחה אמיתית 104 שניות (נקבע ייעוץ), Brenda Adelson שתי שיחות לתא קולי"
+      "note": "3 שיחות מ-07.12 ואילך: Pamela McCrossin שיחה אמיתית 104 שניות, Brenda Adelson שני תאי קול"
     },
     "googleAnalytics": {
       "status": "error",
@@ -56,6 +56,13 @@
     }
   },
   "needsAnswer": [
+    {
+      "name": "Michelle Sims (JNF Atlanta)",
+      "why": "קנתה את The Dancer print באירוע, שואלת אם נשלח. יעד: NYC",
+      "channel": "Email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
     {
       "name": "Rochelle Cohen",
       "why": "מבקשת להחזיר 2 פריטים מהזמנה 4438, ציפתה לשיחה שלא קרתה",
@@ -143,6 +150,12 @@
       "inbox": "business",
       "gist": "טיוטה כבר מחכה",
       "needsInput": false
+    },
+    {
+      "name": "Michelle Sims",
+      "inbox": "business",
+      "gist": "נוצרה בריצה זו: אישור שבודק את ההזמנה ושולח מעקב כשיישלח",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
@@ -167,7 +180,7 @@
       "severity": "medium"
     },
     {
-      "what": "סווף 30 יום בגמייל עסקי החזיר ריק, מדדי לקוחות ו-CRM Tasks לא נסרקו בריצה זו",
+      "what": "סווף 30 יום נפרד, מדדי לקוחות ו-CRM Tasks לא הורצו בריצה זו",
       "severity": "low"
     }
   ],
