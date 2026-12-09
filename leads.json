@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:10:00+02:00",
+  "updatedAt": "2026-12-09T18:30:00+02:00",
   "scanDate": "2026-12-09",
   "sources": {
     "monday": {
@@ -8,27 +8,27 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום (מ-25.11), 22 שיחות פעילות. אין שיחה תלויה עם שאלה. Beth (+13144898137) ביקשה מוקאפ, אלברט שלח 08.12 15:38, הכדור אצלה. Bronna שלחה תמונה בלי טקסט 08.12. UPS Store מבקשת מייל ותעודה, לא ליד"
+      "note": "נסרק 14 יום, 22 שיחות, אין שיחה תלויה עם שאלה. Bronna: תמונה בלי טקסט 08.12"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 35 שרשורים, אין הודעות חדשות שדורשות טיוטה מאז הריצה הקודמת. טיוטות כבר מחכות: Eric Siber, Stephen Glazer, Judith Rubin, Michelle Frank, Marc Edelstein, Rochelle Cohen. אחרים: ספאם, אוטומטי, ספקים, התראות. סווף 30 יום נפרד לא הורץ"
+      "note": "in:inbox newer_than:2d, 38 שרשורים נסרקו. נוצרו 2 טיוטות חדשות (Cara Herman, Jonathan Duker). כבר מחכות טיוטות: Michelle Frank, Stephen Glazer, Eric Siber, Judith Rubin, Rochelle Cohen, Aaron Stulman. סווף 30 יום נפרד לא הורץ"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: No active connection found for toolkit gmail. לא נסרק"
+      "note": "Composio GMAIL_FETCH_EMAILS: No active connection found for toolkit gmail. לא נסרק"
     },
     "shopify": {
       "status": "ok",
-      "note": "5 הזמנות מ-08.12: #4660 780.30$ Joshua Marotta, #4659 84.15$, #4658 177.65$, #4657 763.30$ Rona Shapiro, #4656 152.15$. customerMetrics לא עודכן, נשאר מ-26.10"
+      "note": "אין הזמנות חדשות מ-09.12 עד עכשיו"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו, אין חיובים חדשים מאז 06.12. כל חיוב עם משלם מזוהה מ-25.11 עד 04.12 כבר מסומן במנדיי (Larry Dubin 2,625$, Svellingen, Berman, Heather Cohen, Kari Altman, Alexander, Birnhak, Schneeweiss). ממתין לאלברט: Bruce Rubinberg 89$ 30.11, וחיובים בלי משלם (1,120 CAD 06.12, 3,000/4,700/2,800/4,040$ ועוד). לא נכתב כלום"
+      "note": "100 חיובים נמשכו. אין חיובים חדשים עם משלם מזוהה מאז 04.12. Bruce Rubinberg 89$ וחיובים בלי משלם (1,120 CAD 06.12, 3,000/4,700/2,800/4,040$ ועוד) ממתינים לאלברט. החלון של 100 חיובים מגיע רק ל-22.11, כלומר יותר מ-100 חיובים בחודש. לא נכתב כלום"
     },
     "autocalls": {
       "status": "ok",
-      "note": "3 שיחות מאז 08.12: Judith Rubin x2 תא קולי (09.12 02:23, 04:23), Pamela McCrossin שיחה אמיתית 104 שניות (08.12) שנסגרה בייעוץ"
+      "note": "3 שיחות מ-08.12: Judith Rubin 2 תאים קוליים, Pamela McCrossin שיחה אמיתית (104 שניות)"
     },
     "googleAnalytics": {
       "status": "error",
@@ -83,6 +83,20 @@
       "channel": "SMS",
       "waitingDays": 0,
       "urgency": "medium"
+    },
+    {
+      "name": "Cara Herman",
+      "why": "הזמינה בבלאק פריידיי (#4554, Tree of Life 40x30), מבקשת לכבד את המבצע הנוכחי 15% + מתנה. טרם קיבלה את ההזמנה. החלטה שלך",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Jonathan Duker (Muss High School Israel)",
+      "why": "מנהל חינוך, שמע אותך בכנס JNF, מציע ביקור בבית הספר: סיפור אישי וסדנה יצירתית לתלמידים",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "medium"
     }
   ],
   "newYesterday": [
@@ -124,6 +138,18 @@
       "inbox": "business",
       "gist": "הצעת קונסיגנציה מחנות ריהוט במדיסון. הטיוטה מודה, מברכת על 65 שנות נישואין ויום הולדת 85, ומציעה שיחה קצרה. בלי תנאים",
       "needsInput": false
+    },
+    {
+      "name": "Cara Herman",
+      "inbox": "business",
+      "gist": "תודה, שאלה הוגנת, אבדוק ואחזור עם תשובה. לא התחייבתי להנחה",
+      "needsInput": false
+    },
+    {
+      "name": "Jonathan Duker",
+      "inbox": "business",
+      "gist": "תודה, הרעיון משמעותי, מציע שיחה קצרה בשבוע הבא",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
@@ -136,39 +162,27 @@
   },
   "faults": [
     {
-      "what": "Composio Gmail/Analytics/Ads ללא חיבור פעיל, גמייל פרטי, GA ו-Google Ads לא נסרקו",
+      "what": "GREEN API: Instance account is expired. וואטסאפ לא נסרק. צריך לחדש מנוי",
       "severity": "high"
     },
     {
-      "what": "Stripe: Bruce Rubinberg 89$ ממתין להחלטה, 1,120 CAD ו-3,000/4,700/2,800$ בלי משלם",
+      "what": "Composio: אין חיבור פעיל לגמייל פרטי, Google Analytics ו-Google Ads. לא נסרקו",
+      "severity": "high"
+    },
+    {
+      "what": "Stripe: 100 חיובים מכסים רק עד 22.11, יותר מ-100 בחודש. Bruce Rubinberg 89$ ו-1,120 CAD וחיובים בלי משלם ממתינים לאלברט",
       "severity": "medium"
     },
     {
-      "what": "סווף 30 יום נפרד, מדדי לקוחות ו-CRM Tasks לא הורצו בריצה זו",
+      "what": "Judith Rubin עדיין Unreachable במנדיי. מומלץ Conversation Active",
       "severity": "low"
     },
     {
-      "what": "GREEN API: מנוי הוואטסאפ פג, לא נסרק",
-      "severity": "high"
-    },
-    {
-      "what": "גמייל פרטי, GA ו-Google Ads דרך Composio ללא חיבור פעיל",
-      "severity": "high"
-    },
-    {
-      "what": "חיובי Stripe מ-07.10 עם עשרות חיובים ללא פרטי משלם, לא ניתן לשייך, אלברט צריך להכריע. Bruce Rubinberg 89$ לא נרשם",
-      "severity": "medium"
-    },
-    {
-      "what": "Shopify, Autocalls ו-Meta לא נסרקו בריצה הזו",
-      "severity": "low"
-    },
-    {
-      "what": "הזמנות Shopify 08-09.12 (#4656 עד #4660, כ-1,958$) לא נבדקו מול Close Date במנדיי, לא נכתב כלום",
+      "what": "לא הורצו: סווף 30 יום נפרד, CRM Tasks, customerMetrics",
       "severity": "low"
     }
   ],
-  "whatsappNote": "GREEN API פג תוקף (09.12). לא נסרק",
+  "whatsappNote": "GREEN API: Instance account is expired (HTTP 400). וואטסאפ לא נסרק. נבדק שוב 09.12",
   "meetings": [
     {
       "when": "06.12 02:00",
