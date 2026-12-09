@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:30:00+02:00",
+  "updatedAt": "2026-12-09T12:10:00+02:00",
   "scanDate": "2026-12-09",
   "sources": {
     "monday": {
@@ -8,27 +8,27 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק מ-25.11, 22 שיחות פעילות. אין שיחה תלויה עם שאלה. Bronna שלחה תמונה בלי טקסט 08.12, UPS Store (+13016150887) מבקשת מייל נכון ותעודה מזהה 09.12 00:11 UTC, לא ליד"
+      "note": "נסרק 14 יום (מ-25.11), 22 שיחות פעילות. אין שיחה תלויה עם שאלה. Beth (+13144898137) ביקשה מוקאפ, אלברט שלח 08.12 15:38, הכדור אצלה. Bronna שלחה תמונה בלי טקסט 08.12. UPS Store מבקשת מייל ותעודה, לא ליד"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 35 שרשורים. חדשים עם טיוטה: Eric Siber (תגובה 08.12 16:21), Stephen Glazer (תגובה 08.12 14:58), Judith Rubin (ליד חדש). טיוטה כבר מחכה: Michelle Frank, Marc Edelstein, Rochelle Cohen, Aaron Stulman. בלי טיוטה: Rabbi Monosov (בסדר), Barbara Chasnov (Perfect), JCC Dallas (אלברט ענה 08.12), ספאם/אוטומטי/ספקים. סווף 30 יום לא הורץ בנפרד"
+      "note": "in:inbox newer_than:2d, 35 שרשורים, אין הודעות חדשות שדורשות טיוטה מאז הריצה הקודמת. טיוטות כבר מחכות: Eric Siber, Stephen Glazer, Judith Rubin, Michelle Frank, Marc Edelstein, Rochelle Cohen. אחרים: ספאם, אוטומטי, ספקים, התראות. סווף 30 יום נפרד לא הורץ"
     },
     "gmailPrivate": {
       "status": "error",
       "note": "Composio: No active connection found for toolkit gmail. לא נסרק"
     },
     "shopify": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו, customerMetrics לא עודכן"
+      "status": "ok",
+      "note": "5 הזמנות מ-08.12: #4660 780.30$ Joshua Marotta, #4659 84.15$, #4658 177.65$, #4657 763.30$ Rona Shapiro, #4656 152.15$. customerMetrics לא עודכן, נשאר מ-26.10"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו, החדש ביותר 06.12 (1,120 CAD בלי משלם). אין חיובים חדשים עם משלם מזוהה. כ-80 חיובים מ-07.10 בלי מייל או לקוח (רובם 100-300$ ו-3,000$ ב-04.12), לא ניתן לשייך, ממתינים לאלברט. Bruce Rubinberg 89$ 30.11 (brucefeks@gmail.com) לא נרשם, ייתכן שזו הרשומה Bruce Rubinberg ללא מייל (3397253885), אלברט מחליט. לא נכתב כלום"
+      "note": "100 חיובים נמשכו, אין חיובים חדשים מאז 06.12. כל חיוב עם משלם מזוהה מ-25.11 עד 04.12 כבר מסומן במנדיי (Larry Dubin 2,625$, Svellingen, Berman, Heather Cohen, Kari Altman, Alexander, Birnhak, Schneeweiss). ממתין לאלברט: Bruce Rubinberg 89$ 30.11, וחיובים בלי משלם (1,120 CAD 06.12, 3,000/4,700/2,800/4,040$ ועוד). לא נכתב כלום"
     },
     "autocalls": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "status": "ok",
+      "note": "3 שיחות מאז 08.12: Judith Rubin x2 תא קולי (09.12 02:23, 04:23), Pamela McCrossin שיחה אמיתית 104 שניות (08.12) שנסגרה בייעוץ"
     },
     "googleAnalytics": {
       "status": "error",
@@ -39,8 +39,8 @@
       "note": "Composio ללא חיבור פעיל, לא נסרק"
     },
     "metaAds": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "status": "ok",
+      "note": "חשבון USD 08.12: הוצאה 709$, 19,358 חשיפות, 717 קליקים, 4 רכישות. חשבון ILS לא נבדק"
     },
     "whatsapp": {
       "status": "error",
@@ -162,6 +162,10 @@
     {
       "what": "Shopify, Autocalls ו-Meta לא נסרקו בריצה הזו",
       "severity": "low"
+    },
+    {
+      "what": "הזמנות Shopify 08-09.12 (#4656 עד #4660, כ-1,958$) לא נבדקו מול Close Date במנדיי, לא נכתב כלום",
+      "severity": "low"
     }
   ],
   "whatsappNote": "GREEN API פג תוקף (09.12). לא נסרק",
@@ -205,18 +209,18 @@
     "date": "2026-11-17",
     "sessions": 629,
     "avg7": 370,
-    "metaSpendUSD": 1723.8,
+    "metaSpendUSD": 709,
     "googleSpendUSD": 87.51,
     "organicSearch": 22,
     "unassignedPct": 17,
-    "metaSpendDate": "2026-11-29",
+    "metaSpendDate": "2026-12-08",
     "googleSpendDate": "2026-11-18"
   },
   "ads": {
     "meta": {
-      "spend": 1723.8,
-      "date": "2026-11-29",
-      "clicks": 1071
+      "spend": 709,
+      "date": "2026-12-08",
+      "clicks": 717
     },
     "google": {
       "spend": 87.51,
