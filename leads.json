@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-08T23:10:00+02:00",
-  "scanDate": "2026-12-08",
+  "updatedAt": "2026-12-09T09:30:00+02:00",
+  "scanDate": "2026-12-09",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים מ-48 שעות: Pamela McCrossin (חדשה, ייעוץ 14.12 18:30 ET), Rochelle Cohen, Connie, Brenda Adelson. עודכנה רשומה אחת: Beth Lehrer. CRM Tasks לא נשלפו"
+      "note": "לידים מ-48 שעות: Judith Rubin (חדשה, טופס, הצעת קונסיגנציה), Pamela McCrossin, Rochelle Cohen, Connie. עודכנה רשומה אחת: Judith Rubin (Notes). CRM Tasks לא נשלפו, לכן לא נגעתי בתאריכי פעולה"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום נסרק, 21 שיחות פעילות. Beth Lehrer: אלברט ענה ב-Quo 17:38. Bronna שלחה תמונה בלי טקסט 15:52 ישראל, עדיפות נמוכה, אין מייל"
+      "note": "נסרק מ-25.11, 22 שיחות פעילות. אין שיחה תלויה עם שאלה. Bronna שלחה תמונה בלי טקסט 08.12, UPS Store (+13016150887) מבקשת מייל נכון ותעודה מזהה 09.12 00:11 UTC, לא ליד"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d נסרק, 40 שרשורים. שרשור חדש: Michelle Sims (Dancer print), נוצרה טיוטה. Rabbi Monosov (כתב שהוא בסדר), Barbara Chasnov (Perfect), Barbara Budd (אלברט ענה): בלי טיוטה. סווף 30 יום לא הורץ בנפרד"
+      "note": "in:inbox newer_than:2d, 35 שרשורים. חדשים עם טיוטה: Eric Siber (תגובה 08.12 16:21), Stephen Glazer (תגובה 08.12 14:58), Judith Rubin (ליד חדש). טיוטה כבר מחכה: Michelle Frank, Marc Edelstein, Rochelle Cohen, Aaron Stulman. בלי טיוטה: Rabbi Monosov (בסדר), Barbara Chasnov (Perfect), JCC Dallas (אלברט ענה 08.12), ספאם/אוטומטי/ספקים. סווף 30 יום לא הורץ בנפרד"
     },
     "gmailPrivate": {
       "status": "error",
       "note": "Composio: No active connection found for toolkit gmail. לא נסרק"
     },
     "shopify": {
-      "status": "ok",
-      "note": "נבדקו הזמנות #4553 ו-#4507 בלבד. customerMetrics לא עודכן"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו, customerMetrics לא עודכן"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו, החדש ביותר 06.12 16:07 UTC (1,120 CAD בלי משלם). אין חיובים חדשים מהריצה הקודמת. לא נכתב כלום"
+      "note": "100 חיובים נמשכו, החדש ביותר 06.12 (1,120 CAD בלי משלם). אין חיובים חדשים עם משלם מזוהה. כ-80 חיובים מ-07.10 בלי מייל או לקוח (רובם 100-300$ ו-3,000$ ב-04.12), לא ניתן לשייך, ממתינים לאלברט. Bruce Rubinberg 89$ 30.11 (brucefeks@gmail.com) לא נרשם, ייתכן שזו הרשומה Bruce Rubinberg ללא מייל (3397253885), אלברט מחליט. לא נכתב כלום"
     },
     "autocalls": {
-      "status": "ok",
-      "note": "3 שיחות מ-07.12 ואילך: Pamela McCrossin שיחה אמיתית 104 שניות, Brenda Adelson שני תאי קול"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו"
     },
     "googleAnalytics": {
       "status": "error",
@@ -39,8 +39,8 @@
       "note": "Composio ללא חיבור פעיל, לא נסרק"
     },
     "metaAds": {
-      "status": "ok",
-      "note": "חשבון USD 400319919198934, אתמול: הוצאה 703.09$, 19,033 חשיפות, 725 קליקים. חשבון שקלים לא נבדק"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו"
     },
     "whatsapp": {
       "status": "error",
@@ -52,58 +52,44 @@
     },
     "ga": {
       "status": "error",
-      "note": "לא נסרק בריצה הזו, Composio ללא חיבור פעיל"
+      "note": "Composio ללא חיבור פעיל, לא נסרק"
     }
   },
   "needsAnswer": [
     {
-      "name": "Michelle Sims (JNF Atlanta)",
-      "why": "קנתה את The Dancer print באירוע, שואלת אם נשלח. יעד: NYC",
-      "channel": "Email",
+      "name": "Eric Siber",
+      "why": "שאל אם חתום או העתק לפני הזמנה ביום ראשון",
+      "channel": "email",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Stephen Glazer",
+      "why": "רוצה Tree of Life כחול בטקסטורה ופרינט לחתונה",
+      "channel": "email",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Judith Rubin",
+      "why": "הצעת קונסיגנציה",
+      "channel": "email/form",
       "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "Rochelle Cohen",
-      "why": "מבקשת להחזיר 2 פריטים מהזמנה 4438, ציפתה לשיחה שלא קרתה",
-      "channel": "Email",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Lisa Bendetowicz",
-      "why": "רוצה Tree of Life Colorful Life 48x32 קנבס ב-499$ ומבקשת לכבד מבצע בלאק פריידי 20%",
-      "channel": "Email",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Aaron Stulman",
-      "why": "קנה Tree of Life embellished לפני שבוע ומבקש עדכון סטטוס",
-      "channel": "Email",
-      "waitingDays": 1,
       "urgency": "medium"
     },
     {
-      "name": "Rachelle Weiss Crane (JCC Dallas)",
-      "why": "מחכה לאישור תאריכים 16-17.05.2027, פורמט ושכר",
-      "channel": "Email",
+      "name": "UPS Store",
+      "why": "מבקשת מייל נכון ותעודה מזהה (לא ליד)",
+      "channel": "SMS",
       "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "Bronna (Toronto, קולקטורית)",
-      "why": "שלחה תמונה ללא טקסט ב-Quo אחרי שאלברט ענה לה, קשורה להכרות עם הלקוח בטורונטו",
-      "channel": "Quo SMS",
-      "waitingDays": 0,
-      "urgency": "low"
+      "urgency": "medium"
     }
   ],
   "newYesterday": [
     {
-      "name": "Rochelle Cohen",
-      "source": "טופס אתר",
-      "detail": "מבקשת להחזיר מוצרים, איבדה עבודה"
+      "name": "Judith Rubin",
+      "source": "טופס אתר + Autocalls (תא קולי)",
+      "detail": "בעלת Rubin's Furniture במדיסון WI, מציעה קונסיגנציה 70/30. נשארה Unreachable במנדיי, מומלץ Conversation Active"
     }
   ],
   "replied": [
@@ -122,39 +108,21 @@
   },
   "draftsPrepared": [
     {
-      "name": "Beth Lehrer",
+      "name": "Eric Siber",
       "inbox": "business",
-      "gist": "הטיוטה במייל כבר לא נחוצה: אלברט ענה ב-Quo עם מוקאפ ב-17:38",
+      "gist": "שאל אם התוצר חתום או העתק. הטיוטה מסבירה שהמשובצים מועשרים אישית, מבקשת מידות והתמונה, שאלה על גודל",
       "needsInput": false
     },
     {
-      "name": "Rachelle Weiss Crane (JCC Dallas)",
+      "name": "Stephen Glazer",
       "inbox": "business",
-      "gist": "נוצרה בריצה זו: מאשר שבודק יומן ויחזור עם תאריכים, פורמט ושכר",
+      "gist": "רוצה Tree of Life כחול בטקסטורה ופרינט Dancer לחתונה באפריל. הטיוטה מציעה embellished או מקור ומבקשת תמונת קיר ומידות. טיוטה ישנה יותר מ-08.12 14:44 עדיין בשרשור, למחוק אותה",
       "needsInput": false
     },
     {
-      "name": "Rochelle Cohen",
+      "name": "Judith Rubin",
       "inbox": "business",
-      "gist": "טיוטה כבר מחכה",
-      "needsInput": false
-    },
-    {
-      "name": "Lisa Bendetowicz",
-      "inbox": "business",
-      "gist": "טיוטה כבר מחכה",
-      "needsInput": false
-    },
-    {
-      "name": "Aaron Stulman",
-      "inbox": "business",
-      "gist": "טיוטה כבר מחכה",
-      "needsInput": false
-    },
-    {
-      "name": "Michelle Sims",
-      "inbox": "business",
-      "gist": "נוצרה בריצה זו: אישור שבודק את ההזמנה ושולח מעקב כשיישלח",
+      "gist": "הצעת קונסיגנציה מחנות ריהוט במדיסון. הטיוטה מודה, מברכת על 65 שנות נישואין ויום הולדת 85, ומציעה שיחה קצרה. בלי תנאים",
       "needsInput": false
     }
   ],
@@ -163,14 +131,10 @@
     "updated": 1,
     "created": 0,
     "details": [
-      "Beth Lehrer: הערה, ערוץ QUO ותאריך קשר אחרון"
+      "Judith Rubin: הערה נוספה"
     ]
   },
   "faults": [
-    {
-      "what": "GREEN API פג תוקף, וואטסאפ לא נסרק",
-      "severity": "high"
-    },
     {
       "what": "Composio Gmail/Analytics/Ads ללא חיבור פעיל, גמייל פרטי, GA ו-Google Ads לא נסרקו",
       "severity": "high"
@@ -182,9 +146,25 @@
     {
       "what": "סווף 30 יום נפרד, מדדי לקוחות ו-CRM Tasks לא הורצו בריצה זו",
       "severity": "low"
+    },
+    {
+      "what": "GREEN API: מנוי הוואטסאפ פג, לא נסרק",
+      "severity": "high"
+    },
+    {
+      "what": "גמייל פרטי, GA ו-Google Ads דרך Composio ללא חיבור פעיל",
+      "severity": "high"
+    },
+    {
+      "what": "חיובי Stripe מ-07.10 עם עשרות חיובים ללא פרטי משלם, לא ניתן לשייך, אלברט צריך להכריע. Bruce Rubinberg 89$ לא נרשם",
+      "severity": "medium"
+    },
+    {
+      "what": "Shopify, Autocalls ו-Meta לא נסרקו בריצה הזו",
+      "severity": "low"
     }
   ],
-  "whatsappNote": "GREEN API: Instance account is expired. לא נסרק, דורש חידוש מנוי",
+  "whatsappNote": "GREEN API פג תוקף (09.12). לא נסרק",
   "meetings": [
     {
       "when": "06.12 02:00",
