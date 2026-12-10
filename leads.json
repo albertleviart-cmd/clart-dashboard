@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-09T23:30:00+02:00",
-  "scanDate": "2026-12-09",
+  "updatedAt": "2026-12-10T06:10:00+02:00",
+  "scanDate": "2026-12-10",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לידים מ-48 שעות: Judith Rubin (חדשה, טופס, הצעת קונסיגנציה), Pamela McCrossin, Rochelle Cohen, Connie. עודכנה רשומה אחת: Judith Rubin (Notes). CRM Tasks לא נשלפו, לכן לא נגעתי בתאריכי פעולה"
+      "note": "48 שעות: Linda (חדשה, תא קולי), Judith Rubin, Pamela McCrossin. עודכנה Lisa Bendetowicz. CRM Tasks לא נשלפו, לא נגעתי בתאריכי פעולה"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 22 שיחות, אין שיחה תלויה עם שאלה. Bronna: תמונה בלי טקסט 08.12"
+      "note": "נסרק 14 יום, 21 שיחות, אין שיחה תלויה עם שאלה. UPS Store מבקשת מייל ותעודה (לא ליד)"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 38 שרשורים נסרקו. נוצרו 2 טיוטות חדשות (Cara Herman, Jonathan Duker). כבר מחכות טיוטות: Michelle Frank, Stephen Glazer, Eric Siber, Judith Rubin, Rochelle Cohen, Aaron Stulman. סווף 30 יום נפרד לא הורץ"
+      "note": "in:inbox newer_than:2d, 42 שרשורים. נוצרו 7 טיוטות. סווף 30 יום נפרד לא הורץ"
     },
     "gmailPrivate": {
       "status": "error",
@@ -20,31 +20,31 @@
     },
     "shopify": {
       "status": "ok",
-      "note": "אין הזמנות חדשות מ-09.12 עד עכשיו"
+      "note": "הזמנה #4661 (Eric Rulison 194.65$) ב-10.12. לא נרשמה במנדיי"
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים נמשכו. מאז 05.12 רק חיוב אחד: 1,120 CAD ב-06.12 בלי פרטי משלם, ממתין לאלברט. אין חיובים חדשים לרישום"
+      "note": "100 חיובים. חדש: Lisa Bendetowicz 400$ ch_3UkxcZ37dfJIOq2B1lGfrGP9 נרשם. נשאר ממתין: 1,120 CAD ב-06.12 בלי משלם. החלון של 100 מגיע ל-22.11"
     },
     "autocalls": {
       "status": "ok",
-      "note": "3 שיחות מ-08.12: Judith Rubin 2 תאים קוליים, Pamela McCrossin שיחה אמיתית (104 שניות)"
+      "note": "Linda (+12182345426) תא קולי. אין שיחות אמיתיות חדשות"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "Composio ללא חיבור פעיל, לא נסרק"
+      "note": "Composio ללא חיבור פעיל. לא נסרק"
     },
     "googleAds": {
       "status": "error",
-      "note": "Composio ללא חיבור פעיל, לא נסרק"
+      "note": "Composio ללא חיבור פעיל. לא נסרק"
     },
     "metaAds": {
-      "status": "ok",
-      "note": "חשבון USD 08.12: הוצאה 709$, 19,358 חשיפות, 717 קליקים, 4 רכישות. חשבון ILS לא נבדק"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו"
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API HTTP 400: Instance account is expired. צריך לחדש מנוי. לא נסרק"
+      "note": "GREEN API: Instance account is expired (HTTP 400). לא נסרק"
     },
     "calendar": {
       "status": "ok",
@@ -57,60 +57,102 @@
   },
   "needsAnswer": [
     {
-      "name": "Eric Siber",
-      "why": "שאל אם חתום או העתק לפני הזמנה ביום ראשון",
-      "channel": "email",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Stephen Glazer",
-      "why": "רוצה Tree of Life כחול בטקסטורה ופרינט לחתונה",
-      "channel": "email",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Judith Rubin",
-      "why": "הצעת קונסיגנציה",
-      "channel": "email/form",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "UPS Store",
-      "why": "מבקשת מייל נכון ותעודה מזהה (לא ליד)",
-      "channel": "SMS",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Cara Herman",
-      "why": "הזמינה בבלאק פריידיי (#4554, Tree of Life 40x30), מבקשת לכבד את המבצע הנוכחי 15% + מתנה. טרם קיבלה את ההזמנה. החלטה שלך",
+      "name": "Marc Edelstein",
+      "why": "שאל אם צבע אחד חזק יותר, אוהב Hamsa מודרנית 40x40",
       "channel": "email",
       "waitingDays": 0,
       "urgency": "high"
     },
     {
-      "name": "Jonathan Duker (Muss High School Israel)",
-      "why": "מנהל חינוך, שמע אותך בכנס JNF, מציע ביקור בבית הספר: סיפור אישי וסדנה יצירתית לתלמידים",
+      "name": "Lisa Bendetowicz",
+      "why": "שילמה 400$, שלחה כתובת משלוח, מחכה לאישור",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Vickie Setliff",
+      "why": "קנתה הדפס Mirror Wings 30x20",
       "channel": "email",
       "waitingDays": 0,
       "urgency": "medium"
+    },
+    {
+      "name": "Laurie Hudson",
+      "why": "מעוניינת ב-Am Yisrael Chai Tree of Life 18x12",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Jay Sterman",
+      "why": "רוצה לקנות Tree of Life כחול לאשתו",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Heath Schecter",
+      "why": "מסדרון בקומה עליונה, התעניין ב-Tree of Life",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Susan Crawford",
+      "why": "ענתה 1, מחפשת הדפסים",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "low"
     }
   ],
   "newYesterday": [
     {
-      "name": "Judith Rubin",
-      "source": "טופס אתר + Autocalls (תא קולי)",
-      "detail": "בעלת Rubin's Furniture במדיסון WI, מציעה קונסיגנציה 70/30. נשארה Unreachable במנדיי, מומלץ Conversation Active"
+      "name": "Linda",
+      "source": "מנדיי",
+      "detail": "ליד חדש, תא קולי"
+    },
+    {
+      "name": "Eric Rulison",
+      "source": "שופיפיי #4661",
+      "detail": "194.65$"
     }
   ],
   "replied": [
     {
-      "name": "Aliza",
-      "channel": "SMS",
-      "said": "תודה, ביקור באולפן באפריל-מאי"
+      "name": "Marc Edelstein",
+      "channel": "email",
+      "said": "שאל על צבע ו-Hamsa 40x40"
+    },
+    {
+      "name": "Lisa Bendetowicz",
+      "channel": "email",
+      "said": "שילמה וכתובת"
+    },
+    {
+      "name": "Vickie Setliff",
+      "channel": "email",
+      "said": "קנתה Mirror Wings"
+    },
+    {
+      "name": "Laurie Hudson",
+      "channel": "email",
+      "said": "Tree of Life 18x12"
+    },
+    {
+      "name": "Jay Sterman",
+      "channel": "email",
+      "said": "Tree of Life כחול"
+    },
+    {
+      "name": "Heath Schecter",
+      "channel": "email",
+      "said": "מסדרון"
+    },
+    {
+      "name": "Susan Crawford",
+      "channel": "email",
+      "said": "1, הדפסים"
     }
   ],
   "revenue": {
@@ -122,33 +164,45 @@
   },
   "draftsPrepared": [
     {
-      "name": "Eric Siber",
+      "name": "Marc Edelstein",
       "inbox": "business",
-      "gist": "שאל אם התוצר חתום או העתק. הטיוטה מסבירה שהמשובצים מועשרים אישית, מבקשת מידות והתמונה, שאלה על גודל",
+      "gist": "תשובה על צבע ושאלה איזה צבע",
       "needsInput": false
     },
     {
-      "name": "Stephen Glazer",
+      "name": "Lisa Bendetowicz",
       "inbox": "business",
-      "gist": "רוצה Tree of Life כחול בטקסטורה ופרינט Dancer לחתונה באפריל. הטיוטה מציעה embellished או מקור ומבקשת תמונת קיר ומידות. טיוטה ישנה יותר מ-08.12 14:44 עדיין בשרשור, למחוק אותה",
+      "gist": "אישור תשלום וכתובת",
       "needsInput": false
     },
     {
-      "name": "Judith Rubin",
+      "name": "Vickie Setliff",
       "inbox": "business",
-      "gist": "הצעת קונסיגנציה מחנות ריהוט במדיסון. הטיוטה מודה, מברכת על 65 שנות נישואין ויום הולדת 85, ומציעה שיחה קצרה. בלי תנאים",
+      "gist": "ברכה על Mirror Wings",
       "needsInput": false
     },
     {
-      "name": "Cara Herman",
+      "name": "Laurie Hudson",
       "inbox": "business",
-      "gist": "תודה, שאלה הוגנת, אבדוק ואחזור עם תשובה. לא התחייבתי להנחה",
+      "gist": "קנבס או מושבח",
       "needsInput": false
     },
     {
-      "name": "Jonathan Duker",
+      "name": "Jay Sterman",
       "inbox": "business",
-      "gist": "תודה, הרעיון משמעותי, מציע שיחה קצרה בשבוע הבא",
+      "gist": "גודל וסוג",
+      "needsInput": false
+    },
+    {
+      "name": "Heath Schecter",
+      "inbox": "business",
+      "gist": "תמונת קיר",
+      "needsInput": false
+    },
+    {
+      "name": "Susan Crawford",
+      "inbox": "business",
+      "gist": "איזו יצירה",
       "needsInput": false
     }
   ],
@@ -157,44 +211,32 @@
     "updated": 1,
     "created": 0,
     "details": [
-      "Judith Rubin: הערה נוספה"
+      "Lisa Bendetowicz: Amount Paid 400, Deal Value 400, Close Date 10.12, סטטוס Conversation Active, סימון stripe"
     ]
   },
   "faults": [
     {
-      "what": "GREEN API: Instance account is expired. וואטסאפ לא נסרק. צריך לחדש מנוי",
+      "what": "GREEN API פג תוקף, וואטסאפ לא נסרק. נדרש חידוש מנוי",
       "severity": "high"
     },
     {
-      "what": "Composio: אין חיבור פעיל לגמייל פרטי, Google Analytics ו-Google Ads. לא נסרקו",
+      "what": "Composio אין חיבור ל-gmail פרטי, Google Analytics, Google Ads",
       "severity": "high"
     },
     {
-      "what": "Stripe: 100 חיובים מכסים רק עד 22.11, יותר מ-100 בחודש. Bruce Rubinberg 89$ ו-1,120 CAD וחיובים בלי משלם ממתינים לאלברט",
+      "what": "Stripe: חיוב 1,120 CAD מ-06.12 בלי פרטי משלם, ממתין לאלברט",
       "severity": "medium"
     },
     {
-      "what": "Judith Rubin עדיין Unreachable במנדיי. מומלץ Conversation Active",
-      "severity": "low"
-    },
-    {
-      "what": "לא הורצו: סווף 30 יום נפרד, CRM Tasks, customerMetrics",
+      "what": "Judith Rubin עדיין Unreachable למרות שיזמה פנייה, מומלץ Conversation Active",
       "severity": "low"
     }
   ],
-  "whatsappNote": "GREEN API: Instance account is expired (HTTP 400). וואטסאפ לא נסרק. נבדק שוב 09.12",
+  "whatsappNote": "לא נסרק: GREEN API Instance account is expired. נדרש חידוש",
   "meetings": [
     {
-      "when": "06.12 02:00",
-      "who": "Barry"
-    },
-    {
-      "when": "06.12 18:00",
-      "who": "Lanni Zinberg-Swartz"
-    },
-    {
-      "when": "07.12 19:15",
-      "who": "Rochelle Cohen"
+      "when": "14.12 18:30 ET",
+      "who": "Pamela McCrossin"
     }
   ],
   "customerMetrics": {
