@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:10:00+02:00",
+  "updatedAt": "2026-12-10T12:00:00+02:00",
   "scanDate": "2026-12-10",
   "sources": {
     "monday": {
@@ -8,11 +8,11 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 21 שיחות, אין שיחה תלויה עם שאלה. UPS Store מבקשת מייל ותעודה (לא ליד)"
+      "note": "נסרק 14 יום, 21 שיחות, אין שיחה תלויה חדשה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 42 שרשורים. נוצרו 7 טיוטות. סווף 30 יום נפרד לא הורץ"
+      "note": "ריצה נוספת: in:inbox newer_than:2d, 43 שרשורים. Muss ו-Cara Herman כבר נענו על ידי אלברט. אין שרשור חדש שמחכה לתשובה. 7 הטיוטות של הבוקר עדיין מחכות. סווף 30 יום נפרד לא הורץ"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,7 +24,7 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים. חדש: Lisa Bendetowicz 400$ ch_3UkxcZ37dfJIOq2B1lGfrGP9 נרשם. נשאר ממתין: 1,120 CAD ב-06.12 בלי משלם. החלון של 100 מגיע ל-22.11"
+      "note": "100 חיובים. אין חיוב חדש מאז הריצה הקודמת. נשאר ממתין: 1,120 CAD ב-06.12 בלי משלם"
     },
     "autocalls": {
       "status": "ok",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired (HTTP 400). לא נסרק"
+      "note": "GREEN API: Instance account is expired (HTTP 400). נדרש חידוש מנוי. לא נסרק"
     },
     "calendar": {
       "status": "ok",
@@ -232,7 +232,7 @@
       "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק: GREEN API Instance account is expired. נדרש חידוש",
+  "whatsappNote": "לא נסרק: GREEN API מנוי פג (HTTP 400). נדרש חידוש",
   "meetings": [
     {
       "when": "14.12 18:30 ET",
