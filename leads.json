@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-11T12:05:00+02:00",
+  "updatedAt": "2026-12-11T18:04:00+02:00",
   "scanDate": "2026-12-11",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "48 שעות: Debbie, Mindy, Allison, Maxene, Kim Cohen, Audra, Arlene, Gina, Linda. עודכנו Linda, Beth Lehrer, Audra. CRM Tasks לא נשלפו, לא נגעתי בתאריכי פעולה ולא בוטלו משימות"
+      "note": "48 שעות: 10 לידים, אין חדש מאז הריצה הקודמת. לא נכתב כלום. CRM Tasks לא נשלפו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 26 שיחות פתוחות. תלויות: Linda (SMS 11.12), Beth Lehrer (SMS 11.12, מבקשת מוקאפ AI). חדש: הודעת תמונה בלבד בקבוצה +14357648723/+19513640674 (11.12 07:53 UTC), לא ברור שייכות"
+      "note": "נסרק 14 יום, 26 שיחות פתוחות. תלויות: Linda (SMS 11.12), Beth Lehrer (SMS 11.12, מבקשת מוקאפ AI). תמונה בלבד בקבוצה +14357648723/+19513640674, לא ברור שייכות"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 50 שרשורים. אין שרשור חדש הדורש טיוטה מאז הריצה של הבוקר. Calendly: Debbie נקבעה 13.12 10:15"
+      "note": "in:inbox newer_than:2d, 48 שרשורים. אין שרשור חדש הדורש טיוטה. Larry Dubin: טיוטה כבר מחכה. Calendly: Debbie 13.12 10:15"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,11 +24,11 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים. החיובים עם משלם כבר מסומנים (Glenn 875$, Lisa 400$, Larry 2,625$). ממתינים לאלברט: 1,120 CAD ב-06.12 וחיובים בלי משלם מ-02 עד 04.12 (כולל 3,000$ ו-4,700$ ו-2,800$)"
+      "note": "100 חיובים. אין חיוב חדש עם משלם שלא נרשם. ממתינים לאלברט: 1,120 CAD ב-06.12 וחיובים בלי משלם מ-02 עד 04.12"
     },
     "autocalls": {
       "status": "ok",
-      "note": "17 שיחות מ-10.12. Debbie, Allison, Mindy, Kim, Audra, Linda: שיחות אמיתיות. Maxene, Arlene, Gina: תא קולי"
+      "note": "Mindy: שיחה אמיתית 60 שניות ב-11.12 17:00 UTC, סטטוס עדיין Unreachable. Maxene תא קולי"
     },
     "googleAnalytics": {
       "status": "error",
@@ -254,7 +254,7 @@
       "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק: GREEN API מנוי פג (HTTP 400). נדרש חידוש",
+  "whatsappNote": "GREEN API: Instance account is expired (HTTP 400). וואטסאפ לא נסרק",
   "meetings": [
     {
       "when": "13.12 10:15 ET",
