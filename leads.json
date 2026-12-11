@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T06:10:00+02:00",
-  "scanDate": "2026-12-10",
+  "updatedAt": "2026-12-11T12:05:00+02:00",
+  "scanDate": "2026-12-11",
   "sources": {
     "monday": {
       "status": "ok",
@@ -8,15 +8,15 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 25 שיחות. תלויות: Linda (SMS 11.12 03:56 UTC), Beth Lehrer (SMS 11.12 00:20 UTC, מבקשת מוקאפ AI במטבח)"
+      "note": "נסרק 14 יום, 26 שיחות פתוחות. תלויות: Linda (SMS 11.12), Beth Lehrer (SMS 11.12, מבקשת מוקאפ AI). חדש: הודעת תמונה בלבד בקבוצה +14357648723/+19513640674 (11.12 07:53 UTC), לא ברור שייכות"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 50 שרשורים נסרקו, נקראו כל השרשורים עם אדם אמיתי. 2 טיוטות חדשות. סווף 30 יום לא הורץ"
+      "note": "in:inbox newer_than:2d, 50 שרשורים. אין שרשור חדש הדורש טיוטה מאז הריצה של הבוקר. Calendly: Debbie נקבעה 13.12 10:15"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio GMAIL_FETCH_EMAILS: No account found matching gmail_encave-crib. נוסה, לא נסרק"
+      "note": "Composio GMAIL_FETCH_EMAILS: No account found matching gmail_encave-crib. נוסה שוב, לא נסרק"
     },
     "shopify": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים. אין חיוב חדש עם משלם שלא נרשם (Glenn, Lisa, Larry כבר מסומנים). ממתינים לאלברט: 1,120 CAD ב-06.12 וחיובים בלי משלם מ-02 עד 04.12"
+      "note": "100 חיובים. החיובים עם משלם כבר מסומנים (Glenn 875$, Lisa 400$, Larry 2,625$). ממתינים לאלברט: 1,120 CAD ב-06.12 וחיובים בלי משלם מ-02 עד 04.12 (כולל 3,000$ ו-4,700$ ו-2,800$)"
     },
     "autocalls": {
       "status": "ok",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired (HTTP 400). לא נסרק. נדרש חידוש מנוי"
+      "note": "GREEN API: Instance account is expired (HTTP 400). נדרש חידוש מנוי"
     },
     "calendar": {
       "status": "ok",
