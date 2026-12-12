@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-12T00:10:00+02:00",
-  "scanDate": "2026-12-11",
+  "updatedAt": "2026-12-12T06:10:00+02:00",
+  "scanDate": "2026-12-12",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "לא נכתב כלום בריצה זו (אין שינוי חדש). CRM Tasks לא נשלפו"
+      "note": "נשלפו 9 לידים שנוצרו ב-48 שעות, אין חדש. לא נכתב כלום. CRM Tasks לא נשלפו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 26 שיחות. Beth Lehrer: אלברט ענה 11.12 22:40 עם 2 מוקאפים, הכדור אצלה. תלויה: Linda (SMS 11.12)"
+      "note": "נסרק 14 יום, 26 שיחות. תלויה: Linda (SMS 11.12). Beth Lehrer כתבה Thank you אחרי המוקאפים, הכדור אצלה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 44 שרשורים (סריקה 00:05 ישראל). אין שרשור חדש הדורש טיוטה חדשה. Pieternel ו-Audra: אלברט כבר ענה. Barbara Stout: בקשה שנייה 11.12 21:29, טיוטה כבר מחכה. Larry: טיוטה כבר מחכה"
+      "note": "in:inbox newer_than:2d, 41 שרשורים. אין שרשור חדש הדורש טיוטה (Audra, Pieternel נענו, Barbara ו-Larry טיוטה כבר מחכה, השאר אוטומטי/ספאם/ספקים)"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,11 +24,11 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים, אין חיוב חדש עם משלם שלא נרשם. ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
+      "note": "100 חיובים, אין חיוב חדש שלא נרשם (Glenn 875$ ו-Lisa 400$ כבר מסומנים). ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
     },
     "autocalls": {
       "status": "ok",
-      "note": "Mindy: שיחה אמיתית 60 שניות ב-11.12 17:00 UTC, סטטוס עדיין Unreachable. Maxene תא קולי"
+      "note": "אין שיחה אמיתית חדשה מאז הריצה הקודמת. Mindy עדיין Unreachable אחרי שיחה של 60 שניות"
     },
     "googleAnalytics": {
       "status": "error",
