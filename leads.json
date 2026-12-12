@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-12T18:10:00+02:00",
+  "updatedAt": "2026-12-13T00:25:00+02:00",
   "scanDate": "2026-12-12",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "נשלפו 9 לידים שנוצרו ב-48 שעות, אין חדש. לא נכתב כלום. CRM Tasks לא נשלפו"
+      "note": "2 לידים חדשים ב-48 שעות: Susan (תא קולי, Unreachable) ו-Debbie (קיימת). לא נכתב כלום. CRM Tasks לא נשלפו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 26 שיחות. תלויה: Linda (SMS 11.12). Beth Lehrer כתבה Thank you אחרי המוקאפים, הכדור אצלה"
+      "note": "נסרק 14 יום, 26 שיחות. אין שיחה תלויה חדשה מאז 18:10. Linda עדיין מחכה (SMS), Gina נענתה בטיוטה, Beth Lehrer הכדור אצלה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 41 שרשורים. אין שרשור חדש הדורש טיוטה (Audra, Pieternel נענו, Barbara ו-Larry טיוטה כבר מחכה, השאר אוטומטי/ספאם/ספקים)"
+      "note": "in:inbox newer_than:2d, 32 שרשורים. חדשים: Carol Kreitman, Lisa Moore, David Wildman, Barbara Stout (תשובה). השאר אוטומטי/ספאם/ספקים/Calendly או שאלברט כבר ענה"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,7 +24,7 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים, אין חיוב חדש שלא נרשם (Glenn 875$ ו-Lisa 400$ כבר מסומנים). ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
+      "note": "100 חיובים, אין חיוב חדש מאז 10.12 (Glenn 875$ ו-Lisa 400$ כבר מסומנים). ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
     },
     "autocalls": {
       "status": "ok",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API: Instance account is expired (HTTP 400). נדרש חידוש מנוי"
+      "note": "GREEN API getStateInstance: HTTP 400 (מנוי פג). לא נסרק"
     },
     "calendar": {
       "status": "ok",
@@ -56,6 +56,34 @@
     }
   },
   "needsAnswer": [
+    {
+      "name": "Carol Kreitman",
+      "why": "הזמנה #4567 (שני פרינטים, 178$) נמסרה היום לפנסילבניה למרות שביקשה להחזיק עד אחרי 15.12 ואלברט אישר. כועסת, מחפשת מי יחזיק את החבילה עד 16.12",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "David Wildman",
+      "why": "עגלה נטושה (Tree Of Happiness Earth 89$). שואל זמני משלוח, עובר דירה שבוע אחרי חג המולד ורוצה לשלוח לכתובת החדשה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Barbara Stout",
+      "why": "אישרה שתהיה בבית ב-19.12, 'אם עוד לא נשלח זה בסדר'. הזמנה #4464 עדיין לא נשלחה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Lisa Moore",
+      "why": "ענתה לקמפיין 'quick question' בלי מספר, רק את כתובת המייל שלה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "low"
+    },
     {
       "name": "Donna Karmel",
       "why": "הזמנה #4562 (Tree of Life 48x32) סומנה כנמסרה אבל לא הגיעה אליה. UPS 1Z0V1W590322505162",
@@ -81,13 +109,6 @@
       "name": "Kim Cohen",
       "why": "שלחה כ-20 הודעות ותמונות של החלל, מחפשת יצירה מקורית",
       "channel": "Quo SMS",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Barbara Stout",
-      "why": "הזמנה #4464 (Tree of Life 48x32, 726.75$) עדיין לא נשלחה. מבקשת תאריך, נוסעת בשבוע הבא",
-      "channel": "email",
       "waitingDays": 1,
       "urgency": "high"
     },
@@ -187,15 +208,33 @@
   },
   "draftsPrepared": [
     {
-      "name": "Donna Karmel",
+      "name": "Carol Kreitman",
       "inbox": "business",
-      "gist": "טיוטה חדשה: מתנצל, בודק מול UPS היום, מבקש שתבדוק מול משרד הבניין",
+      "gist": "טיוטה חדשה: מתנצל, יבדוק מול UPS מחר אם אפשר להחזיק בנקודת UPS עד 16.12, שואל אם שכן או קרוב יכול להכניס פנימה",
+      "needsInput": false
+    },
+    {
+      "name": "David Wildman",
+      "inbox": "business",
+      "gist": "טיוטה חדשה: מברך על המעבר, בלי מספר ימים מומצא, שואל כתובת חדשה ותאריך יעד",
       "needsInput": false
     },
     {
       "name": "Barbara Stout",
       "inbox": "business",
-      "gist": "טיוטה חדשה: ההזמנה עדיין בהכנה, מעקב יישלח, שואלת על כתובת חלופית",
+      "gist": "טיוטה חדשה: תודה, מבטיח מעקב ברגע המשלוח",
+      "needsInput": false
+    },
+    {
+      "name": "Lisa Moore",
+      "inbox": "business",
+      "gist": "טיוטה חדשה: שואל איזו אפשרות מתאימה (פרינט, מקור או רק מסתכלת)",
+      "needsInput": false
+    },
+    {
+      "name": "Donna Karmel",
+      "inbox": "business",
+      "gist": "טיוטה חדשה: מתנצל, בודק מול UPS היום, מבקש שתבדוק מול משרד הבניין",
       "needsInput": false
     },
     {
