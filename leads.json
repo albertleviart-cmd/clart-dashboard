@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:10:00+02:00",
+  "updatedAt": "2026-12-12T18:10:00+02:00",
   "scanDate": "2026-12-12",
   "sources": {
     "monday": {
@@ -118,6 +118,20 @@
       "channel": "email",
       "waitingDays": 1,
       "urgency": "medium"
+    },
+    {
+      "name": "Gina",
+      "why": "ענתה ב-SMS עם מידות הקיר הקיים (53x43 כולל מסגרת). מחכה להצעת גדלים ומחיר",
+      "channel": "Quo SMS + מייל",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Joseph Tuso",
+      "why": "שואל שוב מתי תשלח הזמנה #4336 (Tree of Life 48x32)",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "high"
     }
   ],
   "newYesterday": [
@@ -225,6 +239,18 @@
       "inbox": "business",
       "gist": "אין טיוטה: השיחה ב-SMS, טיוטת מייל ישנה מ-08.12 מחכה",
       "needsInput": false
+    },
+    {
+      "name": "Joseph Tuso",
+      "inbox": "business",
+      "gist": "תודה על ההמתנה, הציור ראשון בתור, ישלח מעקב ברגע המשלוח, מאשר כתובת. הטיוטה הישנה מ-05.12 התיישנה",
+      "needsInput": false
+    },
+    {
+      "name": "Gina",
+      "inbox": "business",
+      "gist": "תודה על המידות, יכין אפשרויות גודל ומחיר למשלוח לפלורידה, שואל אם באותו מקום",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
@@ -271,7 +297,7 @@
       "severity": "high"
     }
   ],
-  "whatsappNote": "GREEN API: Instance account is expired (HTTP 400). וואטסאפ לא נסרק",
+  "whatsappNote": "לא נסרק: GREEN API מחזיר HTTP 400 (getStateInstance). סריקה ידנית אחרונה לא ידועה",
   "meetings": [
     {
       "when": "13.12 10:15 ET",
