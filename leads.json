@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:10:00+02:00",
+  "updatedAt": "2026-12-12T12:10:00+02:00",
   "scanDate": "2026-12-12",
   "sources": {
     "monday": {
@@ -40,7 +40,7 @@
     },
     "metaAds": {
       "status": "ok",
-      "note": "10.12: הוצאה 718.56$, 645 קליקים. חשבון השקלים לא נבדק"
+      "note": "אתמול 884.75$ הוצאה, 21,449 חשיפות, 916 קליקים (חשבון דולרי)"
     },
     "whatsapp": {
       "status": "error",
@@ -56,6 +56,13 @@
     }
   },
   "needsAnswer": [
+    {
+      "name": "Donna Karmel",
+      "why": "הזמנה #4562 (Tree of Life 48x32) סומנה כנמסרה אבל לא הגיעה אליה. UPS 1Z0V1W590322505162",
+      "channel": "email",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
     {
       "name": "Linda",
       "why": "SMS: לא בטוחה מה תוכל להרשות לעצמה, כנראה אחד הקטנים, בסלון. חייבת תשובה עם גודל ומחיר",
@@ -166,6 +173,12 @@
   },
   "draftsPrepared": [
     {
+      "name": "Donna Karmel",
+      "inbox": "business",
+      "gist": "טיוטה חדשה: מתנצל, בודק מול UPS היום, מבקש שתבדוק מול משרד הבניין",
+      "needsInput": false
+    },
+    {
       "name": "Barbara Stout",
       "inbox": "business",
       "gist": "טיוטה חדשה: ההזמנה עדיין בהכנה, מעקב יישלח, שואלת על כתובת חלופית",
@@ -252,6 +265,10 @@
     {
       "what": "Judith Rubin, Maxene, Arlene, Gina ב-Unreachable אף שיש שיחה או הצעה",
       "severity": "low"
+    },
+    {
+      "what": "Donna Karmel: UPS סימן נמסר ב-11.12 והחבילה לא הגיעה. עוד משלוחי UPS תקועים",
+      "severity": "high"
     }
   ],
   "whatsappNote": "GREEN API: Instance account is expired (HTTP 400). וואטסאפ לא נסרק",
