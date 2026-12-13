@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-13T12:15:00+02:00",
+  "updatedAt": "2026-12-13T18:10:00+02:00",
   "scanDate": "2026-12-13",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "ריצת צהריים: 3 לידים ב-48 שעות (Stephanie, Susan, Debbie), כולם כבר מטופלים. לא נכתב כלום"
+      "note": "3 לידים ב-48 שעות (Stephanie, Susan, Debbie), כולם מטופלים. לא נכתב כלום בריצה הזו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 22 שיחות פעילות. אין הודעה נכנסת חדשה מאז 12.12 17:39 (Gina). Linda ממשיכה לחכות (SMS)"
+      "note": "14 יום, 22 שיחות פעילות. אין הודעה נכנסת חדשה מאז 12.12. Linda ו-Gina ממשיכות לחכות"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 27 שרשורים. אין שרשור לקוח חדש מאז ריצת הבוקר. טיוטות קיימות מחכות"
+      "note": "in:inbox newer_than:2d, 31 שרשורים. אין שרשור לקוח חדש מאז ריצת הצהריים. אלברט ענה בעצמו ל-Carol Kreitman (17:57) ול-Joseph Tuso (18:03)"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: No account found matching gmail_encave-crib. נוסה שוב, לא נסרק"
+      "note": "Composio: No account found matching gmail_encave-crib. נוסה שוב בריצת הערב, לא נסרק"
     },
     "shopify": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים. אין חיוב חדש מאז Stephanie Blockston 850$. כל החיובים עם משלם מזוהה מסומנים. תקלה: החיוב ה-100 ישן מ-22.11, כלומר יותר מ-100 חיובים בחודש, והחלון לא מכסה 30 יום. חיובים בלי משלם (דצמבר 02 עד 04) וה-1,120 CAD ממתינים לאלברט"
+      "note": "100 חיובים. אין חיוב חדש מאז Stephanie Blockston 850$ (מסומן). Glenn 875$ ו-Lisa Bendetowicz 400$ מסומנים. החיוב ה-100 ישן מ-22.11, כלומר יותר מ-100 חיובים בחודש, החלון לא מכסה 30 יום"
     },
     "autocalls": {
       "status": "ok",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API getStateInstance HTTP 400, Instance account is expired. צריך לחדש מנוי. לא נסרק"
+      "note": "GREEN API: HTTP 400 \"Instance account is expired. Renew your instance from personal area\". לא נסרק. נדרש חידוש המופע ע\"י אלברט"
     },
     "calendar": {
       "status": "ok",
@@ -56,13 +56,6 @@
     }
   },
   "needsAnswer": [
-    {
-      "name": "Carol Kreitman",
-      "why": "הזמנה #4567 (שני פרינטים, 178$) נמסרה היום לפנסילבניה למרות שביקשה להחזיק עד אחרי 15.12 ואלברט אישר. כועסת, מחפשת מי יחזיק את החבילה עד 16.12",
-      "channel": "Gmail עסקי",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
     {
       "name": "David Wildman",
       "why": "עגלה נטושה (Tree Of Happiness Earth 89$). שואל זמני משלוח, עובר דירה שבוע אחרי חג המולד ורוצה לשלוח לכתובת החדשה",
@@ -137,13 +130,6 @@
       "name": "Gina",
       "why": "ענתה ב-SMS עם מידות הקיר הקיים (53x43 כולל מסגרת). מחכה להצעת גדלים ומחיר",
       "channel": "Quo SMS + מייל",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "Joseph Tuso",
-      "why": "שואל שוב מתי תשלח הזמנה #4336 (Tree of Life 48x32)",
-      "channel": "Gmail עסקי",
       "waitingDays": 0,
       "urgency": "high"
     }
@@ -335,7 +321,7 @@
       "severity": "medium"
     }
   ],
-  "whatsappNote": "לא נסרק: GREEN API מחזיר HTTP 400, Instance account is expired. נדרש חידוש מנוי. סריקה אחרונה מוצלחת: לא ידוע",
+  "whatsappNote": "לא נסרק ב-13.12: GREEN API החזיר שהמופע פג תוקף. נדרש חידוש בחשבון GREEN API",
   "meetings": [
     {
       "when": "13.12 10:15 ET",
