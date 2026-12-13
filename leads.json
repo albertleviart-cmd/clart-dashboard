@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-13T00:25:00+02:00",
-  "scanDate": "2026-12-12",
+  "updatedAt": "2026-12-13T06:10:00+02:00",
+  "scanDate": "2026-12-13",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "2 לידים חדשים ב-48 שעות: Susan (תא קולי, Unreachable) ו-Debbie (קיימת). לא נכתב כלום. CRM Tasks לא נשלפו"
+      "note": "2 לידים ב-48 שעות: Susan (תא קולי) ו-Debbie (קיימת). נוצרה רשומה Stephanie Blockston מתשלום Stripe. CRM Tasks לא נשלפו"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 26 שיחות. אין שיחה תלויה חדשה מאז 18:10. Linda עדיין מחכה (SMS), Gina נענתה בטיוטה, Beth Lehrer הכדור אצלה"
+      "note": "נסרק 14 יום, 22 שיחות פעילות. אין שיחה תלויה חדשה מאז 00:25. Linda עדיין מחכה (SMS), Gina נענתה בטיוטה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 32 שרשורים. חדשים: Carol Kreitman, Lisa Moore, David Wildman, Barbara Stout (תשובה). השאר אוטומטי/ספאם/ספקים/Calendly או שאלברט כבר ענה"
+      "note": "in:inbox newer_than:2d, 28 שרשורים. חדש: Donna Karmel כתבה שהחבילה הגיעה (אין צורך בטיוטה). השאר אוטומטי/ספאם/ספקים או שיש טיוטה/נענו"
     },
     "gmailPrivate": {
       "status": "error",
@@ -24,11 +24,11 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים, אין חיוב חדש מאז 10.12 (Glenn 875$ ו-Lisa 400$ כבר מסומנים). ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
+      "note": "100 חיובים. חיוב חדש: Stephanie Blockston 850$ (13.12), נוצרה רשומה Active Sales, Amount Paid 850, Deal Value ו-Close Date ריקים (850 הוא 25% מ-3,400, לא מוכח). ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
     },
     "autocalls": {
       "status": "ok",
-      "note": "אין שיחה אמיתית חדשה מאז הריצה הקודמת. Mindy עדיין Unreachable אחרי שיחה של 60 שניות"
+      "note": "אין שיחה אמיתית חדשה עם ליד. Susan (+17864234025) תא קולי פעמיים, נשארת Unreachable"
     },
     "googleAnalytics": {
       "status": "error",
@@ -83,13 +83,6 @@
       "channel": "Gmail עסקי",
       "waitingDays": 0,
       "urgency": "low"
-    },
-    {
-      "name": "Donna Karmel",
-      "why": "הזמנה #4562 (Tree of Life 48x32) סומנה כנמסרה אבל לא הגיעה אליה. UPS 1Z0V1W590322505162",
-      "channel": "email",
-      "waitingDays": 0,
-      "urgency": "high"
     },
     {
       "name": "Linda",
@@ -294,19 +287,13 @@
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 3,
-    "created": 0,
+    "updated": 0,
+    "created": 1,
     "details": [
-      "Linda: Conversation Active, ערוץ QUO",
-      "Beth Lehrer: הערה",
-      "Audra: Conversation Active, ערוץ Email"
+      "נוצר Stephanie Blockston (3433275918) מתשלום Stripe 850$, Conversation Active, פולואפ 14.12"
     ]
   },
   "faults": [
-    {
-      "what": "GREEN API פג תוקף (HTTP 400), וואטסאפ לא נסרק. נדרש חידוש מנוי",
-      "severity": "high"
-    },
     {
       "what": "Composio: אין חיבור לגמייל פרטי (gmail_encave-crib), Google Analytics ו-Google Ads",
       "severity": "high"
@@ -334,9 +321,17 @@
     {
       "what": "Donna Karmel: UPS סימן נמסר ב-11.12 והחבילה לא הגיעה. עוד משלוחי UPS תקועים",
       "severity": "high"
+    },
+    {
+      "what": "GREEN API פג תוקף (HTTP 400), וואטסאפ לא נסרק",
+      "severity": "high"
+    },
+    {
+      "what": "Stripe: Stephanie Blockston 850$ נרשם ללא Deal Value/Close Date, אלברט לאשר אם מקדמה על 3,400",
+      "severity": "medium"
     }
   ],
-  "whatsappNote": "לא נסרק: GREEN API מחזיר HTTP 400 (getStateInstance). סריקה ידנית אחרונה לא ידועה",
+  "whatsappNote": "לא נסרק: GREEN API מחזיר HTTP 400, Instance account is expired. נדרש חידוש מנוי. סריקה אחרונה מוצלחת: לא ידוע",
   "meetings": [
     {
       "when": "13.12 10:15 ET",
