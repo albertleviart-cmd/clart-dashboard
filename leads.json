@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-13T18:10:00+02:00",
-  "scanDate": "2026-12-13",
+  "updatedAt": "2026-12-14T00:20:00+02:00",
+  "scanDate": "2026-12-14",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "3 לידים ב-48 שעות (Stephanie, Susan, Debbie), כולם מטופלים. לא נכתב כלום בריצה הזו"
+      "note": "48 שעות: Test x2 (בדיקות), Josh, Stephanie, Susan. עודכנו 3, נוצרה 1"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 22 שיחות פעילות. אין הודעה נכנסת חדשה מאז 12.12. Linda ו-Gina ממשיכות לחכות"
+      "note": "14 יום, 28 שיחות פעילות. אין הודעה נכנסת חדשה של לקוח מאז 12.12. הודעות הפתיחה האוטומטיות ל-Josh, Susan, Mindy, Allison נשלחו ב-23:37 עד 23:50 שעון ישראל"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 31 שרשורים. אין שרשור לקוח חדש מאז ריצת הצהריים. אלברט ענה בעצמו ל-Carol Kreitman (17:57) ול-Joseph Tuso (18:03)"
+      "note": "in:inbox newer_than:2d, 40 שרשורים (עמוד ראשון 33). חדשים: Beth Glaser (קיבלה פרינט כפול, טיוטה נוצרה), Sonya Meyers (טיוטה נוצרה). השאר אוטומטי/ספק/נענה/טיוטה קיימת"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: No account found matching gmail_encave-crib. נוסה שוב בריצת הערב, לא נסרק"
+      "note": "Composio: No account found matching gmail_encave-crib. לא נסרק"
     },
     "shopify": {
       "status": "ok",
-      "note": "נבדקה הזמנה #4464 Barbara Stout: UNFULFILLED, אין מעקב. לא נסרקו הזמנות נוספות"
+      "note": "12 הזמנות ב-13.12 בסך 2,924.73$, כולן PAID. הגדולה #4681 Allen Weiss 887.28$"
     },
     "stripe": {
-      "status": "ok",
-      "note": "100 חיובים. אין חיוב חדש מאז Stephanie Blockston 850$ (מסומן). Glenn 875$ ו-Lisa Bendetowicz 400$ מסומנים. החיוב ה-100 ישן מ-22.11, כלומר יותר מ-100 חיובים בחודש, החלון לא מכסה 30 יום"
+      "status": "error",
+      "note": "כלי Stripe MCP דורש אימות מחדש בסביבה הזו, לא נסרק. הריצה הבאה תשלים לפי סימון"
     },
     "autocalls": {
       "status": "ok",
@@ -40,11 +40,11 @@
     },
     "metaAds": {
       "status": "ok",
-      "note": "אתמול 884.75$ הוצאה, 21,449 חשיפות, 916 קליקים (חשבון דולרי)"
+      "note": "יום שישי 13.12 לפי yesterday: 703.50$ הוצאה, 20,104 חשיפות, 917 קליקים (חשבון דולרי)"
     },
     "whatsapp": {
-      "status": "error",
-      "note": "GREEN API: HTTP 400 \"Instance account is expired. Renew your instance from personal area\". לא נסרק. נדרש חידוש המופע ע\"י אלברט"
+      "status": "ok",
+      "note": "GREEN API חזר לפעול אחרי חידוש (receipt 19:32). 36 צ'אטים עם הודעות נכנסות ב-5 ימים, נקראה היסטוריה לכולם. lastOutgoingMessages החזיר ריק וההיסטוריה מכילה רק הודעות נכנסות, ולכן אי אפשר לדעת על מי כבר ענית. נכתב רק במקרים חד משמעיים"
     },
     "calendar": {
       "status": "ok",
@@ -57,125 +57,145 @@
   },
   "needsAnswer": [
     {
-      "name": "David Wildman",
-      "why": "עגלה נטושה (Tree Of Happiness Earth 89$). שואל זמני משלוח, עובר דירה שבוע אחרי חג המולד ורוצה לשלוח לכתובת החדשה",
+      "name": "Beth Glaser",
+      "why": "קיבלה פרינט Hamsa הזמנה #4508 פעמיים ושילמה על אחד, שואלת איך מחזירים. טיוטה מחכה",
       "channel": "Gmail עסקי",
       "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "+14165055550 (טורונטו)",
+      "why": "שואלת איזה גודל מתאים לפיסה בראש מדרגות, עד 20:05 היום. שיחה פעילה",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "+15514044000",
+      "why": "רוצה We Will Dance Again, הצעה 3,600$ ל-48x36 בלי מסגרת. שואלת על לק UV והבדל בין hand embellished למקור",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "+14074174994",
+      "why": "רוצה תמונה עם ASL בהול 48x32 במסדרון, שואלת כמה עולה",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "+16472336886",
+      "why": "Tree of Life ברוחב 108 עד 120 אינץ ובגובה 48 עד 60, עם מסגרת שחורה. שואלת מחיר",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Fred Epstein (+14348257795)",
+      "why": "ביקש הצעת מחיר לציור מתנת חתונה מ-02.12, שלח תמונה, ב-13.12 שאל אם קראת. היה Unreachable, עודכן ל-Conversation Active",
+      "channel": "וואטסאפ",
+      "waitingDays": 11,
+      "urgency": "high"
+    },
+    {
+      "name": "+18164191169",
+      "why": "כתב ב-13.12 06:06 שרוצה לדבר על ציור. נוצרה רשומה במנדיי, בלי שם",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Robert Goldman (+19257883562)",
+      "why": "פגש אותך בסן דייגו, קנה כמה ציורים, שואל על הסטטוס של הציור האחרון. סקוטסדייל AZ",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "+12487870042",
+      "why": "הזמנה #4641, שואל זמן משלוח ומבקש לשלוח לאחיו Allen Leider, Reston VA",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "+13212776168 (Robin)",
+      "why": "שואלת אם הפריטים מהזמנה מ-27.11 בדרך",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "+14075806490 (Sadie)",
+      "why": "שואלת מתי יישלח ציור הסוס שנרכש באירוע",
+      "channel": "וואטסאפ",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "David Wildman",
+      "why": "שואל זמני משלוח, טיוטה מחכה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 1,
       "urgency": "medium"
     },
     {
       "name": "Barbara Stout",
-      "why": "אישרה שתהיה בבית ב-19.12, 'אם עוד לא נשלח זה בסדר'. הזמנה #4464 עדיין לא נשלחה",
+      "why": "הזמנה #4464 לא נשלחה, בבית ב-19.12. טיוטה מחכה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 1,
+      "urgency": "medium"
+    },
+    {
+      "name": "Sonya Meyers",
+      "why": "הגיבה בחום ובבדיחה, עדיין לא בחרה פרינט. טיוטה נוצרה",
       "channel": "Gmail עסקי",
       "waitingDays": 0,
+      "urgency": "low"
+    },
+    {
+      "name": "Linda",
+      "why": "SMS: אחד הקטנים, בסלון. אין מייל, אין טיוטה",
+      "channel": "Quo SMS",
+      "waitingDays": 3,
       "urgency": "medium"
     },
     {
       "name": "Lisa Moore",
-      "why": "ענתה לקמפיין 'quick question' בלי מספר, רק את כתובת המייל שלה",
+      "why": "ענתה לקמפיין בלי מספר. טיוטה מחכה",
       "channel": "Gmail עסקי",
-      "waitingDays": 0,
+      "waitingDays": 1,
       "urgency": "low"
-    },
-    {
-      "name": "Linda",
-      "why": "SMS: לא בטוחה מה תוכל להרשות לעצמה, כנראה אחד הקטנים, בסלון. חייבת תשובה עם גודל ומחיר",
-      "channel": "Quo SMS",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "Beth Lehrer",
-      "why": "אלברט ענה 11.12 22:40 עם 2 מוקאפים. הכדור אצלה, לא דורש פעולה",
-      "channel": "Quo SMS",
-      "waitingDays": 0,
-      "urgency": "low"
-    },
-    {
-      "name": "Kim Cohen",
-      "why": "שלחה כ-20 הודעות ותמונות של החלל, מחפשת יצירה מקורית",
-      "channel": "Quo SMS",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
-      "name": "Larry Dubin",
-      "why": "מבקש מספר מעקב. UPS בלי עדכון כמה ימים",
-      "channel": "email",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Marc Edelstein",
-      "why": "שאל אם צבע אחד חזק יותר, אוהב Hamsa מודרנית 40x40",
-      "channel": "email",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Jay Sterman",
-      "why": "שאל כמה זמן המשלוח (הזמנה #4625)",
-      "channel": "email",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Susan Crawford",
-      "why": "ענתה כחול, מחפשת הדפס",
-      "channel": "email",
-      "waitingDays": 1,
-      "urgency": "medium"
-    },
-    {
-      "name": "Gina",
-      "why": "ענתה ב-SMS עם מידות הקיר הקיים (53x43 כולל מסגרת). מחכה להצעת גדלים ומחיר",
-      "channel": "Quo SMS + מייל",
-      "waitingDays": 0,
-      "urgency": "high"
     }
   ],
   "newYesterday": [
     {
-      "name": "Debbie",
-      "source": "מנדיי/Autocalls",
-      "detail": "ייעוץ Calendly 13.12 10:15"
+      "name": "+18164191169",
+      "source": "וואטסאפ",
+      "detail": "I'd like to talk about a painting, 06:06"
     },
     {
-      "name": "Allison",
-      "source": "Autocalls",
-      "detail": "שאלה על מחירי מקור"
-    },
-    {
-      "name": "Mindy",
-      "source": "Autocalls",
-      "detail": "מקור, גודל ומחיר, ביקשה שיחה חוזרת"
-    },
-    {
-      "name": "Audra Glauser",
-      "source": "מייל",
-      "detail": "Hamsa לחדר אוכל, אלברט ענה"
+      "name": "Josh, Susan, Mindy, Allison",
+      "source": "Quo/מנדיי",
+      "detail": "נשלחו להם הודעות פתיחה ב-Quo, עדיין לא ענו"
     }
   ],
   "replied": [
     {
-      "name": "Linda",
-      "channel": "Quo",
-      "said": "לא בטוחה מה תוכל להרשות לעצמה"
+      "name": "Debbie",
+      "channel": "וואטסאפ",
+      "said": "בעלה לא מעוניין כרגע, תמשיך לעקוב אחרי הפוסטים"
     },
     {
-      "name": "Beth Lehrer",
-      "channel": "Quo",
-      "said": "רוצה מוקאפ AI במטבח"
+      "name": "Sonya Meyers",
+      "channel": "Gmail עסקי",
+      "said": "תודה, בדיחה על חתונה"
     },
     {
-      "name": "Glenn Pavey",
-      "channel": "Quo",
-      "said": "מקדמה בוצעה"
-    },
-    {
-      "name": "Vickie Setliff",
-      "channel": "email",
-      "said": "קנתה Mirror Wings 30x20, אלברט ענה"
+      "name": "Beth Glaser",
+      "channel": "Gmail עסקי",
+      "said": "קיבלה פרינט כפול"
     }
   ],
   "revenue": {
@@ -183,9 +203,21 @@
     "cashNotTurnover": 875,
     "openBalances": 2700,
     "currency": "USD",
-    "note": "11.12: אין חיוב Stripe חדש. המחזור לדצמבר מחושב ברמת הדשבורד"
+    "note": "Stripe לא נסרק בריצה הזו. מחזור הדשבורד מחושב ברמת הדשבורד"
   },
   "draftsPrepared": [
+    {
+      "name": "Beth Glaser",
+      "inbox": "business",
+      "gist": "מתנצל על המשלוח הכפול, מבקש שתשמור את שניהם, יחזור עם הצעד הבא",
+      "needsInput": false
+    },
+    {
+      "name": "Sonya Meyers",
+      "inbox": "business",
+      "gist": "תגובה חמה, לינק לפרינטים, שואל איזה מדבר אליה",
+      "needsInput": false
+    },
     {
       "name": "Carol Kreitman",
       "inbox": "business",
@@ -233,103 +265,57 @@
       "inbox": "business",
       "gist": "טיוטה כבר מחכה",
       "needsInput": false
-    },
-    {
-      "name": "Jay Sterman",
-      "inbox": "business",
-      "gist": "טיוטה כבר מחכה",
-      "needsInput": false
-    },
-    {
-      "name": "Susan Crawford",
-      "inbox": "business",
-      "gist": "טיוטה כבר מחכה",
-      "needsInput": false
-    },
-    {
-      "name": "Linda",
-      "inbox": "business",
-      "gist": "אין טיוטה: השיחה ב-SMS, יש מייל אך אין שרשור. תשובה ב-SMS",
-      "needsInput": false
-    },
-    {
-      "name": "Beth Lehrer",
-      "inbox": "business",
-      "gist": "אין טיוטה: השיחה ב-SMS, טיוטת מייל ישנה מ-08.12 מחכה",
-      "needsInput": false
-    },
-    {
-      "name": "Joseph Tuso",
-      "inbox": "business",
-      "gist": "תודה על ההמתנה, הציור ראשון בתור, ישלח מעקב ברגע המשלוח, מאשר כתובת. הטיוטה הישנה מ-05.12 התיישנה",
-      "needsInput": false
-    },
-    {
-      "name": "Gina",
-      "inbox": "business",
-      "gist": "תודה על המידות, יכין אפשרויות גודל ומחיר למשלוח לפלורידה, שואל אם באותו מקום",
-      "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 0,
+    "updated": 2,
     "created": 1,
     "details": [
-      "נוצר Stephanie Blockston (3433275918) מתשלום Stripe 850$, Conversation Active, פולואפ 14.12"
+      "Fred Epstein (3395650557): Unreachable ל-Conversation Active, ערוץ WhatsApp, הערה",
+      "Debbie (3429722494): הערה על וואטסאפ, בלי שינוי סטטוס",
+      "נוצר WhatsApp +18164191169 (3434325357), Conversation Active, פולואפ 14.12"
     ]
   },
   "faults": [
     {
-      "what": "Composio: אין חיבור לגמייל פרטי (gmail_encave-crib), Google Analytics ו-Google Ads",
+      "what": "Stripe MCP דורש אימות מחדש, לא נסרק. חיובים חדשים יסומנו בריצה הבאה",
       "severity": "high"
     },
     {
-      "what": "הזמנה #4464 Barbara Stout עדיין לא נשלחה מאז 26.11. בקשה שנייה 11.12 (\"second request !!!!!!\"). טיוטה מחכה, אין תאריך משלוח לכתוב",
+      "what": "גמייל פרטי, GA ו-Google Ads: Composio ללא חיבור פעיל",
       "severity": "high"
     },
     {
-      "what": "חבילות UPS בלי עדכון (Larry Dubin ועוד כ-10 משלוחים)",
+      "what": "וואטסאפ: אין הודעות יוצאות בנתוני GREEN API (lastOutgoing ריק, ההיסטוריה רק נכנסת), לכן לא ידוע על מי ענית. רוב ההודעות מסומנות 19:32 עד 19:34, כנראה הגיעו בבת אחת אחרי החידוש. דורש בדיקה שלך ב-14165055550, 15514044000, 14074174994, 16472336886",
+      "severity": "high"
+    },
+    {
+      "what": "הזמנה #4464 Barbara Stout עדיין לא נשלחה",
+      "severity": "high"
+    },
+    {
+      "what": "Make: הסנריו leads from shop into flashy monday and manychat נעצר, החיוב נכשל",
       "severity": "medium"
     },
     {
-      "what": "Stripe: חיוב 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12 ממתינים לאלברט",
-      "severity": "medium"
-    },
-    {
-      "what": "Glenn Pavey: חסר Deal Value ו-Close Date. אלברט משלים",
-      "severity": "medium"
-    },
-    {
-      "what": "Judith Rubin, Maxene, Arlene, Gina ב-Unreachable אף שיש שיחה או הצעה",
+      "what": "שני ליד Test (3434009926, 3433989599) במנדיי מ-13.12 18:19, בדיקות, טלפון 83837373738",
       "severity": "low"
     },
     {
-      "what": "Donna Karmel: UPS סימן נמסר ב-11.12 והחבילה לא הגיעה. עוד משלוחי UPS תקועים",
-      "severity": "high"
-    },
-    {
-      "what": "GREEN API פג תוקף (HTTP 400), וואטסאפ לא נסרק",
-      "severity": "high"
-    },
-    {
-      "what": "Stripe: Stephanie Blockston 850$ נרשם ללא Deal Value/Close Date, אלברט לאשר אם מקדמה על 3,400",
-      "severity": "medium"
-    },
-    {
-      "what": "Stripe: מעל 100 חיובים ב-30 יום, החלון של limit 100 לא מכסה את כל החודש (החיוב ה-100 מ-22.11). חיובים ישנים בלי משלם נשארים בלי שיוך",
-      "severity": "medium"
+      "what": "Josh (+16179355307, 3433986666) עדיין New Lead בקבוצת New Leads אף שנשלחה לו הודעת פתיחה. Susan Unreachable אף שנשלחה לה הודעה",
+      "severity": "low"
     }
   ],
-  "whatsappNote": "לא נסרק ב-13.12: GREEN API החזיר שהמופע פג תוקף. נדרש חידוש בחשבון GREEN API",
+  "whatsappNote": "נסרק 14.12 00:00: 36 צ'אטים פעילים ב-5 ימים. אין נתוני הודעות יוצאות, ראה faults",
   "meetings": [
-    {
-      "when": "13.12 10:15 ET",
-      "who": "Debbie"
-    },
     {
       "when": "14.12 18:30 ET",
       "who": "Pamela McCrossin"
+    },
+    {
+      "when": "שני 16.12 11:30",
+      "who": "עו\"ד שירה קליין, ויזה O1 (לא ליד)"
     }
   ],
   "customerMetrics": {
