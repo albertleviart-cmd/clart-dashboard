@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-13T06:10:00+02:00",
+  "updatedAt": "2026-12-13T12:15:00+02:00",
   "scanDate": "2026-12-13",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "2 לידים ב-48 שעות: Susan (תא קולי) ו-Debbie (קיימת). נוצרה רשומה Stephanie Blockston מתשלום Stripe. CRM Tasks לא נשלפו"
+      "note": "ריצת צהריים: 3 לידים ב-48 שעות (Stephanie, Susan, Debbie), כולם כבר מטופלים. לא נכתב כלום"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "נסרק 14 יום, 22 שיחות פעילות. אין שיחה תלויה חדשה מאז 00:25. Linda עדיין מחכה (SMS), Gina נענתה בטיוטה"
+      "note": "14 יום, 22 שיחות פעילות. אין הודעה נכנסת חדשה מאז 12.12 17:39 (Gina). Linda ממשיכה לחכות (SMS)"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 28 שרשורים. חדש: Donna Karmel כתבה שהחבילה הגיעה (אין צורך בטיוטה). השאר אוטומטי/ספאם/ספקים או שיש טיוטה/נענו"
+      "note": "in:inbox newer_than:2d, 27 שרשורים. אין שרשור לקוח חדש מאז ריצת הבוקר. טיוטות קיימות מחכות"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio GMAIL_FETCH_EMAILS: No account found matching gmail_encave-crib. נוסה שוב, לא נסרק"
+      "note": "Composio: No account found matching gmail_encave-crib. נוסה שוב, לא נסרק"
     },
     "shopify": {
       "status": "ok",
@@ -24,11 +24,11 @@
     },
     "stripe": {
       "status": "ok",
-      "note": "100 חיובים. חיוב חדש: Stephanie Blockston 850$ (13.12), נוצרה רשומה Active Sales, Amount Paid 850, Deal Value ו-Close Date ריקים (850 הוא 25% מ-3,400, לא מוכח). ממתינים לאלברט: 1,120 CAD מ-06.12 וחיובים בלי משלם מ-02 עד 04.12"
+      "note": "100 חיובים. אין חיוב חדש מאז Stephanie Blockston 850$. כל החיובים עם משלם מזוהה מסומנים. תקלה: החיוב ה-100 ישן מ-22.11, כלומר יותר מ-100 חיובים בחודש, והחלון לא מכסה 30 יום. חיובים בלי משלם (דצמבר 02 עד 04) וה-1,120 CAD ממתינים לאלברט"
     },
     "autocalls": {
       "status": "ok",
-      "note": "אין שיחה אמיתית חדשה עם ליד. Susan (+17864234025) תא קולי פעמיים, נשארת Unreachable"
+      "note": "אין שיחות היום"
     },
     "googleAnalytics": {
       "status": "error",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "error",
-      "note": "GREEN API getStateInstance: HTTP 400 (מנוי פג). לא נסרק"
+      "note": "GREEN API getStateInstance HTTP 400, Instance account is expired. צריך לחדש מנוי. לא נסרק"
     },
     "calendar": {
       "status": "ok",
@@ -328,6 +328,10 @@
     },
     {
       "what": "Stripe: Stephanie Blockston 850$ נרשם ללא Deal Value/Close Date, אלברט לאשר אם מקדמה על 3,400",
+      "severity": "medium"
+    },
+    {
+      "what": "Stripe: מעל 100 חיובים ב-30 יום, החלון של limit 100 לא מכסה את כל החודש (החיוב ה-100 מ-22.11). חיובים ישנים בלי משלם נשארים בלי שיוך",
       "severity": "medium"
     }
   ],
