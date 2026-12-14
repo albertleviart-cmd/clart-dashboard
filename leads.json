@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:05:00+02:00",
+  "updatedAt": "2026-12-14T18:10:00+02:00",
   "scanDate": "2026-12-14",
   "sources": {
     "monday": {
@@ -8,19 +8,19 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 28 שיחות פעילות. אין הודעה נכנסת חדשה מאז הבוקר. Judi Rubin עדיין מחכה לתשובה על מינימום הזמנה"
+      "note": "14 יום, 27 שיחות פעילות"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 47 שרשורים, עמוד ראשון. אין שרשור לקוח חדש מאז הבוקר. Eric Siber נענה 14.12 07:58 UTC, Larry Dubin טיוטה מחכה. השאר אוטומטי/ספק/עו\"ד (לא ליד)/נענה"
+      "note": "נסרקו 49 שרשורים ב-2 ימים"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: No account found matching \"gmail_encave-crib\". לא נסרק"
+      "note": "Composio: No account found matching gmail_encave-crib"
     },
     "shopify": {
       "status": "ok",
-      "note": "אין הזמנות חדשות ב-14.12 עד הריצה. מיילי payout: 758.93$ ו-245.33$"
+      "note": "הזמנה #4684 ב-14.12 (89.72$)"
     },
     "stripe": {
       "status": "error",
@@ -44,7 +44,7 @@
     },
     "whatsapp": {
       "status": "ok",
-      "note": "GREEN API: 138 הודעות נכנסות, 40 צ'אטים ב-5 ימים. lastOutgoing ריק"
+      "note": "lastIncoming 139 הודעות, 40 צ'אטים, lastOutgoing ריק; לא נעשתה קריאת getChatHistory"
     },
     "calendar": {
       "status": "ok",
@@ -57,57 +57,64 @@
   },
   "needsAnswer": [
     {
-      "name": "Eric Siber",
-      "why": "אוהב Tree of Life, צריך 60x40 עם מסגרת, 800$, מבקש הנחה נוספת מעבר ל-15%. אתה מחליט על המחיר, טיוטה מחכה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
       "name": "Larry Dubin",
-      "why": "מחכה לעדכון על משלוח UPS שלא זז, נוסע בעוד 5 ימים ולא רוצה שיושאר בחוץ. טיוטה מחכה",
+      "why": "ביקש שליחה חוזרת של מספר מעקב UPS. המספר החדש 1Z8WX4420343614185 הגיע מ-Julia ב-Quo. טיוטה מחכה",
       "channel": "Gmail עסקי",
       "waitingDays": 0,
       "urgency": "high"
     },
     {
-      "name": "Judi Rubin (Rubin's Furniture)",
-      "why": "13.12 כתבה ב-SMS שמעוניינים בקונסיגנציה של הדפסי קנבס, שואלת אם יש מינימום הזמנה. אין טיוטה, המייל שלה dryenta@gmail.com ויש שם טיוטה ישנה מ-09.12 שלא כוללת את התשובה הנוכחית",
-      "channel": "Quo SMS",
-      "waitingDays": 1,
+      "name": "Eric Siber",
+      "why": "אישר הנחה 20% וביקש קוד, וגם שתחתום על היצירה. אתה צריך לשלוח קוד. טיוטה מחכה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
       "urgency": "high"
+    },
+    {
+      "name": "Audra Glauser",
+      "why": "שואלת מה מומלץ, מסגור או מתיחה על blind frame, כי היצירה נשלחת מגולגלת. טיוטה מחכה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Susan Farber",
+      "why": "ביקורת 5 כוכבים ושאלה איך לשמור על קנבס נקי. טיוטה מחכה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "low"
     },
     {
       "name": "Beth Glaser",
-      "why": "פרינט כפול #4508, טיוטה מחכה",
+      "why": "קיבלה פרינט כפול #4508, טיוטה מחכה",
       "channel": "Gmail עסקי",
       "waitingDays": 1,
       "urgency": "high"
     },
     {
       "name": "Sonya Meyers",
-      "why": "תגובה חמה, טיוטה מחכה",
+      "why": "טיוטה מחכה",
       "channel": "Gmail עסקי",
       "waitingDays": 1,
       "urgency": "medium"
     },
     {
-      "name": "+14165055550 (טורונטו) ושאר צ'אטי הוואטסאפ מהלילה",
-      "why": "ראה דוח 14.12 לילה, רשימת וואטסאפ דורש בדיקה",
-      "channel": "וואטסאפ",
-      "waitingDays": 1,
+      "name": "David Wildman",
+      "why": "שאל זמני משלוח, טיוטה מחכה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 2,
       "urgency": "medium"
     },
     {
-      "name": "Linda",
-      "why": "SMS, אחד הקטנים בסלון, אין מייל",
+      "name": "Linda (+12182345426)",
+      "why": "SMS 11.12, לא בטוחה מה תוכל להרשות, אחד הקטנים בסלון. אין מייל",
       "channel": "Quo",
       "waitingDays": 3,
       "urgency": "medium"
     },
     {
       "name": "Robyn Brody (+13015188916)",
-      "why": "לקוחה מאירוע Bethesda, רוצה לחבר אותך לחברה מ-Jewish Connection Network בבולטימור לאירוע במרץ ושואלת איך לחבר בוואטסאפ. אינה במנדיי",
+      "why": "הפניה לאירוע בבולטימור, ראה דוח, לא נפתחה רשומה",
       "channel": "WhatsApp",
       "waitingDays": 0,
       "urgency": "medium"
@@ -156,62 +163,55 @@
   },
   "draftsPrepared": [
     {
-      "name": "Eric Siber",
-      "inbox": "business",
-      "gist": "שמח שאוהבים, 60x40 מתאים, יבדוק מה אפשר לעשות במחיר ויחזור עם מספר, שואל אם נשארים עם מסגרת לבנה",
-      "needsInput": false
-    },
-    {
       "name": "Larry Dubin",
       "inbox": "business",
-      "gist": "מתנצל שהמשלוח לא זז, מטפל מול UPS ויעדכן, שואל אם מישהו יהיה בבית לפני הנסיעה",
+      "gist": "מספר מעקב חדש 1Z8WX4420343614185, צפוי להגיע היום, מבקש אישור קבלה",
       "needsInput": false
     },
     {
-      "name": "Beth Glaser",
+      "name": "Eric Siber",
       "inbox": "business",
-      "gist": "טיוטה קיימת מ-13.12",
+      "gist": "יחתום, קוד 20% יישלח במייל נפרד. הקוד עצמו עליך",
       "needsInput": false
     },
     {
-      "name": "Sonya Meyers",
+      "name": "Audra Glauser",
       "inbox": "business",
-      "gist": "טיוטה קיימת מ-13.12",
+      "gist": "מסגור או מתיחה, שואל מה הם מעדיפים",
+      "needsInput": false
+    },
+    {
+      "name": "Susan Farber",
+      "inbox": "business",
+      "gist": "תודה על הביקורת, ניקוי יבש עדין",
       "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 1,
-    "created": 1,
-    "details": [
-      "נוצר Eric Siber (3434585849), Active Sales, Conversation Active, פולואפ 14.12",
-      "Judith Rubin (3422511192): Unreachable ל-Conversation Active, ערוץ QUO, הערה על SMS מ-13.12"
-    ]
+    "updated": 0,
+    "created": 0,
+    "details": []
   },
   "faults": [
     {
-      "what": "Stripe MCP לא זמין, חיובים חדשים לא נסרקו, הריצה הבאה תשלים לפי סימון",
+      "what": "Stripe MCP מנותק (דורש אימות), חיובים חדשים לא נסרקו, הריצה הבאה תשלים לפי סימון",
       "severity": "high"
     },
     {
-      "what": "גמייל פרטי, GA, Google Ads: Composio ללא חיבור (gmail_encave-crib, google_analytics, googleads)",
+      "what": "גמייל פרטי: Composio מחזיר שאין חשבון gmail_encave-crib. GA, Google Ads, Meta לא נסרקו",
       "severity": "high"
     },
     {
-      "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור, שגיאות 12 ו-13.12",
+      "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור (12-13.12)",
       "severity": "medium"
     },
     {
-      "what": "customerMetrics לא עודכנו בריצה הזו",
+      "what": "customerMetrics לא עודכנו",
       "severity": "low"
-    },
-    {
-      "what": "וואטסאפ: GREEN API לא מחזיר הודעות יוצאות, לא ידוע על מי כבר ענית",
-      "severity": "medium"
     }
   ],
-  "whatsappNote": "נסרק 14.12 12:05: 40 צ'אטים ב-5 ימים (lastOutgoing ריק). חדש מאז הבוקר: Robyn Brody (הפניה לאירוע), Debbie Zeger כבר מסומנת. לא נכתב דבר במנדיי",
+  "whatsappNote": "נסרק 14.12 18:10: 40 צ'אטים ב-5 ימים (lastOutgoing ריק). מאז הריצה הקודמת רק Elysa T (אירוע ,\"Thank you for the info\"), הכדור אצלה. לא נכתב דבר במנדיי",
   "meetings": [
     {
       "when": "14.12 18:30 ET",
