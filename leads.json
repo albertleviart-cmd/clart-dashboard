@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:10:00+02:00",
+  "updatedAt": "2026-12-14T12:05:00+02:00",
   "scanDate": "2026-12-14",
   "sources": {
     "monday": {
@@ -8,43 +8,43 @@
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 28 שיחות פעילות. חדש: Judi Rubin (SMS 13.12 22:52 UTC) מעוניינת בקונסיגנציה. Kim ו-Beth Lehrer, הכדור אצלן"
+      "note": "14 יום, 28 שיחות פעילות. אין הודעה נכנסת חדשה מאז הבוקר. Judi Rubin עדיין מחכה לתשובה על מינימום הזמנה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "in:inbox newer_than:2d, 41 שרשורים, עמוד ראשון. חדשים: Larry Dubin (טיוטה נוצרה), Eric Siber (טיוטה נוצרה). השאר אוטומטי/ספק/משרדי עו\"ד (לא ליד)/נענה/טיוטה קיימת"
+      "note": "in:inbox newer_than:2d, 47 שרשורים, עמוד ראשון. אין שרשור לקוח חדש מאז הבוקר. Eric Siber נענה 14.12 07:58 UTC, Larry Dubin טיוטה מחכה. השאר אוטומטי/ספק/עו\"ד (לא ליד)/נענה"
     },
     "gmailPrivate": {
       "status": "error",
-      "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק"
+      "note": "Composio: No account found matching \"gmail_encave-crib\". לא נסרק"
     },
     "shopify": {
       "status": "ok",
-      "note": "12 הזמנות ב-13.12 מ-05:28 UTC, כולן PAID, הגדולה #4681 Allen Weiss 887.28$"
+      "note": "אין הזמנות חדשות ב-14.12 עד הריצה. מיילי payout: 758.93$ ו-245.33$"
     },
     "stripe": {
       "status": "error",
-      "note": "כלי Stripe MCP לא זמין (דורש אימות מחדש). לא נסרק, הריצה הבאה תשלים לפי סימון"
+      "note": "כלי Stripe MCP דורש אימות מחדש. לא נסרק, הריצה הבאה תשלים לפי סימון"
     },
     "autocalls": {
       "status": "ok",
-      "note": "אין שיחות מ-13.12. Mitchell חדש, ישוחזר חיוג אוטומטי"
+      "note": "אין שיחות מ-13.12"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק"
+      "note": "Composio: אין חיבור פעיל ל-google_analytics"
     },
     "googleAds": {
       "status": "error",
-      "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק"
+      "note": "לא נסרק, Composio ללא חיבור"
     },
     "metaAds": {
-      "status": "ok",
-      "note": "אתמול 13.12: 703.55$ הוצאה, 20,108 חשיפות, 917 קליקים"
+      "status": "error",
+      "note": "לא נסרק בריצה הזו"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "lastIncomingMessages ב-5 ימים: 133 הודעות מ-38 צ'אטים. lastOutgoing ריק, ולכן לא ידוע על מי כבר ענית. בריצה הזו לא נכתב דבר חדש בוואטסאפ, ההיסטוריה זהה לסריקת 00:05"
+      "note": "GREEN API: 138 הודעות נכנסות, 40 צ'אטים ב-5 ימים. lastOutgoing ריק"
     },
     "calendar": {
       "status": "ok",
@@ -103,6 +103,13 @@
       "why": "SMS, אחד הקטנים בסלון, אין מייל",
       "channel": "Quo",
       "waitingDays": 3,
+      "urgency": "medium"
+    },
+    {
+      "name": "Robyn Brody (+13015188916)",
+      "why": "לקוחה מאירוע Bethesda, רוצה לחבר אותך לחברה מ-Jewish Connection Network בבולטימור לאירוע במרץ ושואלת איך לחבר בוואטסאפ. אינה במנדיי",
+      "channel": "WhatsApp",
+      "waitingDays": 0,
       "urgency": "medium"
     }
   ],
@@ -192,19 +199,19 @@
       "severity": "high"
     },
     {
-      "what": "וואטסאפ: GREEN API לא מחזיר הודעות יוצאות, לא ידוע על מי כבר ענית",
-      "severity": "medium"
-    },
-    {
       "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור, שגיאות 12 ו-13.12",
       "severity": "medium"
     },
     {
       "what": "customerMetrics לא עודכנו בריצה הזו",
       "severity": "low"
+    },
+    {
+      "what": "וואטסאפ: GREEN API לא מחזיר הודעות יוצאות, לא ידוע על מי כבר ענית",
+      "severity": "medium"
     }
   ],
-  "whatsappNote": "נסרק 14.12 06:10: 38 צ'אטים עם הודעות נכנסות ב-5 ימים (lastOutgoing ריק). לא נכתב דבר חדש, ראה דוח 14.12 לילה",
+  "whatsappNote": "נסרק 14.12 12:05: 40 צ'אטים ב-5 ימים (lastOutgoing ריק). חדש מאז הבוקר: Robyn Brody (הפניה לאירוע), Debbie Zeger כבר מסומנת. לא נכתב דבר במנדיי",
   "meetings": [
     {
       "when": "14.12 18:30 ET",
