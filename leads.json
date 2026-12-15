@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:10:00+02:00",
+  "updatedAt": "2026-12-15T12:05:00+02:00",
   "scanDate": "2026-12-15",
   "sources": {
     "monday": {
@@ -16,7 +16,7 @@
     },
     "gmailPrivate": {
       "status": "ok",
-      "note": "Composio חזר לעבוד תחת חשבון gmail_cliff-calker (לא gmail_encave-crib). נסרקו 60 הודעות. Nathan Disenhouse (Following up from Toronto, 13.12) דורש בדיקה, לא נקרא גוף ההודעה"
+      "note": "ריצה 12:05: 36 הודעות דרך gmail_cliff-calker, אין לקוח חדש. Composio חזר לעבוד תחת חשבון gmail_cliff-calker (לא gmail_encave-crib). נסרקו 60 הודעות. Nathan Disenhouse (Following up from Toronto, 13.12) דורש בדיקה, לא נקרא גוף ההודעה"
     },
     "shopify": {
       "status": "ok",
