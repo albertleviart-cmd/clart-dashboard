@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-15T00:10:00+02:00",
-  "scanDate": "2026-12-14",
+  "updatedAt": "2026-12-15T06:10:00+02:00",
+  "scanDate": "2026-12-15",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "48 שעות: 9 רשומות, חדשה מאז הריצה הקודמת: Karen Samuels (טופס, נכנסה 19:45 UTC). עודכנו 2 הערות (Karen, Eric), נוצרו 0"
+      "note": "48 שעות: 9 רשומות, אין חדשה מאז הריצה הקודמת. עודכנה Beth Glaser (Conversation Active, WhatsApp, הערה)"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "14 יום, 31 שיחות פעילות. Eric Siber ענה על מחיר 783$, Wendy קיבלה לינק יתרה, אין שיחה תלויה חדשה"
+      "note": "חלון 14 יום (נמשך מ-01.12), 31 שיחות פעילות. אין שיחה תלויה חדשה מאז 00:10. Linda (SMS 11.12) עדיין מחכה"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "נסרקו 48 שרשורים ב-2 ימים. חדשים: David Robinov, Michelle Sims (טיוטות), Audra ו-Susan נענו על ידי אלברט, Joseph Tuso תודה"
+      "note": "נסרקו 48 שרשורים ב-2 ימים. חדש: Carol Kreitman (תלונה על גימור, טיוטה חדשה). השאר טיוטות קיימות, נענו, ספאם או התראות"
     },
     "gmailPrivate": {
-      "status": "error",
-      "note": "לא נסרק: Composio ללא חשבון gmail_encave-crib (נכשל גם בריצות קודמות)"
+      "status": "ok",
+      "note": "Composio חזר לעבוד תחת חשבון gmail_cliff-calker (לא gmail_encave-crib). נסרקו 60 הודעות. Nathan Disenhouse (Following up from Toronto, 13.12) דורש בדיקה, לא נקרא גוף ההודעה"
     },
     "shopify": {
       "status": "ok",
-      "note": "14.12: #4684 89.72$, #4685 532.95$ (Rubin Kesner), #4686 288.15$ (Cassia Souza)"
+      "note": "15.12: #4687 50.15$ (Sydney Pappas)"
     },
     "stripe": {
       "status": "error",
@@ -28,23 +28,23 @@
     },
     "autocalls": {
       "status": "ok",
-      "note": "אין שיחות מ-13.12"
+      "note": "אין שיחות מ-14.12"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "לא נסרק, Composio ללא חיבור (נכשל בריצות קודמות)"
+      "note": "Composio: אין חיבור פעיל ל-google_analytics (נבדק 15.12)"
     },
     "googleAds": {
-      "status": "error",
-      "note": "לא נסרק, Composio ללא חיבור"
+      "status": "ok",
+      "note": "אתמול 17.58 שקל (כ-5.86$)"
     },
     "metaAds": {
-      "status": "error",
-      "note": "לא נסרק בריצה הזו"
+      "status": "ok",
+      "note": "אתמול 723.54$, 1,093 קליקים. חשבון השקלים לא נבדק"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "lastIncoming 147 הודעות, 42 צ'אטים, lastOutgoing ריק. חדש מאז 18:10: Rob Rothman (נענה), Lauretta Skigen (קיבלה, אוהבים), Howard Steiman (יחשוב על מידות, בקוטג' בינואר). לא נכתב דבר חדש במנדיי מוואטסאפ"
+      "note": "lastIncoming 148 הודעות, 43 צ'אטים, lastOutgoing ריק. חדש מאז 00:10: Beth Glaser (תתרום את הפרינט הכפול). לא נכתב במנדיי חוץ מ-Beth"
     },
     "calendar": {
       "status": "ok",
@@ -57,52 +57,45 @@
   },
   "needsAnswer": [
     {
+      "name": "Carol Kreitman",
+      "why": "הזמנה #4567: קנבס עם גימור מחוספס, פינות לבנות פגומות בשחור, קולב עקום. 'מקווה לפתרון'. טיוטה חדשה מחכה (מחליפה ישנה)",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
       "name": "David Robinov",
-      "why": "רוצה We Will Dance Again לחדר שינה (מחליף 24x36), יסגור מסגרת לבד, שואל על Hand Embellishment מתחת ל-40x30. מחירים ואפשרויות עליך. טיוטה מחכה",
+      "why": "We Will Dance Again לחדר שינה, שואל על Hand Embellishment. טיוטה מחכה, מחירים עליך",
       "channel": "Gmail עסקי",
       "waitingDays": 0,
       "urgency": "high"
     },
     {
       "name": "Michelle Sims",
-      "why": "קנתה את The Dancer באטלנטה, שואלת מאיפה הפרינט נשלח. טיוטה מחכה",
+      "why": "שואלת מאיפה הפרינט נשלח. טיוטה מחכה",
       "channel": "Gmail עסקי",
       "waitingDays": 0,
       "urgency": "medium"
     },
     {
       "name": "Eric Siber",
-      "why": "המחיר הסופי 783$ נמסר ב-Quo, שלח כתובת משלוח. נשאר לשלוח לינק תשלום ולארגן משלוח",
+      "why": "783$ סוכם, נשאר לשלוח לינק תשלום ולארגן משלוח (כתובת ב-Quo)",
       "channel": "Quo",
       "waitingDays": 0,
       "urgency": "high"
-    },
-    {
-      "name": "Wendy (+14109054421)",
-      "why": "קיבלה את הציור, אלברט שלח לינק ליתרה. מעקב אחר תשלום",
-      "channel": "Quo",
-      "waitingDays": 0,
-      "urgency": "low"
-    },
-    {
-      "name": "Larry Dubin",
-      "why": "מספר מעקב חדש נשלח ב-Quo, אישר. ממתין לקבלה",
-      "channel": "Quo",
-      "waitingDays": 0,
-      "urgency": "low"
     },
     {
       "name": "Beth Glaser",
-      "why": "קיבלה פרינט כפול #4508, טיוטה מחכה",
+      "why": "פרינט כפול #4508, תתרום אחד. טיוטה מחכה",
       "channel": "Gmail עסקי",
       "waitingDays": 2,
-      "urgency": "high"
+      "urgency": "medium"
     },
     {
       "name": "Sonya Meyers",
       "why": "טיוטה מחכה",
       "channel": "Gmail עסקי",
-      "waitingDays": 2,
+      "waitingDays": 3,
       "urgency": "medium"
     },
     {
@@ -114,49 +107,35 @@
     },
     {
       "name": "Linda (+12182345426)",
-      "why": "SMS 11.12, אחד הקטנים בסלון. אין מייל",
+      "why": "SMS 11.12: לא בטוחה מה תוכל להרשות, אחד הקטנים בסלון. אין מייל",
       "channel": "Quo",
-      "waitingDays": 3,
+      "waitingDays": 4,
+      "urgency": "medium"
+    },
+    {
+      "name": "Nathan Disenhouse",
+      "why": "ענה במייל פרטי 13.12 על Following Up from Toronto. לא נקרא, דורש בדיקה",
+      "channel": "Gmail פרטי",
+      "waitingDays": 2,
       "urgency": "medium"
     }
   ],
-  "newYesterday": [
-    {
-      "name": "Karen Samuels / Rob Rothman",
-      "source": "טופס + WhatsApp",
-      "detail": "ציור 120$ מגאלה Temple Beth-El, רוצה עד חג המולד בפלורידה. אלברט ענה ב-WhatsApp"
-    },
-    {
-      "name": "Rubin Kesner",
-      "source": "שופיפיי",
-      "detail": "#4685 532.95$"
-    },
-    {
-      "name": "Cassia Souza",
-      "source": "שופיפיי",
-      "detail": "#4686 288.15$"
-    }
-  ],
+  "newYesterday": [],
   "replied": [
     {
-      "name": "Judi Rubin",
-      "channel": "Quo SMS",
-      "said": "מעוניינת בקונסיגנציה על הדפסי קנבס, שואלת על מינימום הזמנה"
+      "name": "Beth Glaser",
+      "channel": "WhatsApp",
+      "said": "תחשוב איפה לתרום את הפרינט הכפול ותעדכן"
     },
     {
-      "name": "Eric Siber",
+      "name": "Julie (+17035680403)",
+      "channel": "WhatsApp",
+      "said": "קיבלה את הציור מגולגל ומקומט, נמתח, המקבלים התלהבו"
+    },
+    {
+      "name": "Carol Kreitman",
       "channel": "Gmail עסקי",
-      "said": "60x40 ב-800$, מבקש הנחה נוספת"
-    },
-    {
-      "name": "Larry Dubin",
-      "channel": "Gmail עסקי",
-      "said": "מבקש עדכון על UPS"
-    },
-    {
-      "name": "Kim",
-      "channel": "Quo",
-      "said": "בעלה חולה, תראה לו את האמנות כשיבריא"
+      "said": "תלונה על גימור הקנבסים והקולב"
     }
   ],
   "revenue": {
@@ -168,60 +147,63 @@
   },
   "draftsPrepared": [
     {
+      "name": "Carol Kreitman",
+      "inbox": "business",
+      "gist": "התנצלות, מבקש תמונות של הגימור, הפינות והקולב כדי לטפל. החליפה טיוטה ישנה מ-12.12",
+      "needsInput": false
+    },
+    {
       "name": "David Robinov",
       "inbox": "business",
-      "gist": "תודה, שמח שסוכם על המסגרת, בודק אפשרויות Hand Embellishment ויחזור, שואל אנכי או אופקי",
-      "needsInput": true
+      "gist": "טיוטה כבר מחכה",
+      "needsInput": false
     },
     {
       "name": "Michelle Sims",
       "inbox": "business",
-      "gist": "נשלח מהסטודיו אחרי חתימה, מעקב ברגע שיוצא. הערה: לא ידוע אם הפרינט נשלח מישראל או מהמחסן, הנוסח לא נוקב",
-      "needsInput": true
-    },
-    {
-      "name": "Larry Dubin",
-      "inbox": "business",
-      "gist": "טיוטה ישנה מחכה (נענה כבר ב-Quo)",
+      "gist": "טיוטה כבר מחכה",
       "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 2,
+    "updated": 1,
     "created": 0,
     "details": [
-      "Karen Samuels: הערה",
-      "Eric Siber: הערה על מחיר 783$"
+      "Beth Glaser: Conversation Active, ערוץ WhatsApp, הערה"
     ]
   },
   "faults": [
     {
-      "what": "Stripe MCP מנותק (דורש אימות), חיובים חדשים לא נסרקו, הריצה הבאה תשלים לפי סימון",
+      "what": "Stripe MCP מנותק (דורש אימות), חיובים חדשים לא נסרקו",
       "severity": "high"
     },
     {
-      "what": "גמייל פרטי: Composio מחזיר שאין חשבון gmail_encave-crib. GA, Google Ads, Meta לא נסרקו",
+      "what": "Google Analytics: אין חיבור פעיל ב-Composio",
       "severity": "high"
     },
     {
-      "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור (12-13.12)",
+      "what": "Composio gmail פרטי עובד כעת תחת gmail_cliff-calker, לא gmail_encave-crib: לעדכן ב-INSTRUCTIONS",
       "severity": "medium"
     },
     {
-      "what": "Karen Samuels (New Lead) ו-Mitchell, Josh כבר טופלו ב-WhatsApp/Quo אבל הסטטוס New Lead",
+      "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור (13.12)",
+      "severity": "medium"
+    },
+    {
+      "what": "מייל Facebook Ads: חיוב 2,000$ על כרטיס Mercury ב-15.12 (preauth), לידיעה",
       "severity": "low"
     }
   ],
-  "whatsappNote": "נסרק 14.12 ~00:00 ישראל: 42 צ'אטים ב-5 ימים (lastOutgoing ריק). מאז 18:10: Rob Rothman, Lauretta Skigen, Howard Steiman. לא נכתב דבר במנדיי",
+  "whatsappNote": "נסרק 15.12 04:00 UTC: 43 צ'אטים ב-5 ימים, 148 הודעות נכנסות, lastOutgoing ריק",
   "meetings": [
-    {
-      "when": "14.12 18:30 ET",
-      "who": "Pamela McCrossin"
-    },
     {
       "when": "שני 16.12 11:30",
       "who": "עו\"ד שירה קליין, ויזה O1 (לא ליד)"
+    },
+    {
+      "when": "22.12 15:00",
+      "who": "עמית מנצור, היכרות (Google Meet)"
     }
   ],
   "customerMetrics": {
@@ -267,7 +249,12 @@
       "spend": 87.51,
       "date": "2026-11-18",
       "clicks": 38
-    }
+    },
+    "metaYesterdayUSD": 723.54,
+    "metaYesterdayClicks": 1093,
+    "googleYesterdayILS": 17.58,
+    "googleYesterdayUSD": 5.86,
+    "asOf": "2026-12-14"
   },
   "analytics": {
     "status": "ok",
