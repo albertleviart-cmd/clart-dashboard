@@ -1,30 +1,30 @@
 {
- "updatedAt": "2026-12-16T12:10:00+02:00",
+ "updatedAt": "2026-12-16T18:25:00+02:00",
  "scanDate": "2026-12-16",
  "sources": {
   "monday": {
    "status": "ok",
-   "note": "48 שעות: 5 רשומות. Susan Farber (לקוחה קיימת) עודכנה בהערה"
+   "note": "ריצה 18:03: 48 שעות, חדשים: Rochelle Ruttenberg + Rochelle (כפילות, 17:17Z, בלי הקשר). עודכנו Fred Epstein ו-Michele Bernstein בהערות"
   },
   "quoMessages": {
    "status": "ok",
-   "note": "ריצה 12:03: 33 שיחות ב-14 יום, אין שיחה תלויה חדשה. Linda, Gina, Eric Siber, Wendy: אלברט כתב אחרון"
+   "note": "ריצה 18:03: 34 שיחות ב-14 יום, אין שיחה תלויה. Larry כתב 14:16Z שלוקח לממסגר, לא דורש מענה"
   },
   "gmailBusiness": {
    "status": "ok",
-   "note": "ריצה 12:03: 40 שרשורים ב-2 ימים. חדש: Carol Kreitman 09:09Z (תמונות, טיוטה נוצרה). שאר השרשורים כבר מטופלים או אוטומטיים"
+   "note": "ריצה 18:03: 22 שרשורים ביום האחרון. חדש: Rachelle Weiss Crane (JCC Dallas) 14:37Z, טיוטה נוצרה. Eric Siber ענה לניוזלטר בלי שאלה. השאר אוטומטי/נשלח/אי-נוכחות"
   },
   "gmailPrivate": {
    "status": "ok",
-   "note": "ריצה 12:03: דרך gmail_cliff-calker, 10 הודעות ב-24 שעות, אין לקוח חדש. Stripe payout 3,682.10$"
+   "note": "ריצה 18:03: gmail_cliff-calker, 36 הודעות. Kristen Dunlap (Jewish Federation Palm Beach) 13:56Z שואלת מתי תדע בוודאות, בלי טיוטה. Mercury: Stripe 3,682.10$ ו-Shopify 3,731.40$"
   },
   "shopify": {
    "status": "ok",
-   "note": "15.12: #4687 50.15$, #4688 219.00$. אין הזמנה חדשה מאז"
+   "note": "ריצה 18:03: אין הזמנה חדשה מאז #4688 (15.12, 219.00$)"
   },
   "stripe": {
    "status": "error",
-   "note": "MCP של Stripe לא מחובר (proxy 403 / דורש אימות). חיובים לא נסרקו, הריצה הבאה תשלים לפי סימון (לא נבדק מחדש בריצה 12:03)"
+   "note": "MCP של Stripe דורש אימות, חיובים לא נסרקו, הריצה הבאה תשלים לפי סימון"
   },
   "autocalls": {
    "status": "ok",
@@ -146,6 +146,34 @@
    "channel": "Gmail פרטי",
    "waitingDays": 2,
    "urgency": "medium"
+  },
+  {
+   "name": "Rachelle Weiss Crane (JCC Dallas)",
+   "why": "שואלת שוב אם 16-17.05.2027 מתאים ומבקשת מחיר. מייל 14:37Z. טיוטה נוצרה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "Michele Bernstein",
+   "why": "וואטסאפ 15:53Z: שואלת לוח זמנים לציור. שילמה מקדמה 700$ מתוך 2,800$, יתרה 2,100$. אין טיוטה, שיחה בוואטסאפ",
+   "channel": "WhatsApp",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "Fred Epstein",
+   "why": "וואטסאפ 13:16Z: שלח תמונה עם הביטוי למתנת חתונה ומבקש הצעת גודל ומחיר, מחכה מ-02.12. אין טיוטה, שיחה בוואטסאפ",
+   "channel": "WhatsApp",
+   "waitingDays": 14,
+   "urgency": "high"
+  },
+  {
+   "name": "Kristen Dunlap (Jewish Federation Palm Beach)",
+   "why": "שואלת מתי תדע בוודאות לגבי האירוע. מייל 13:56Z בתיבה הפרטית. אין טיוטה: חסר הקשר",
+   "channel": "Gmail פרטי",
+   "waitingDays": 0,
+   "urgency": "medium"
   }
  ],
  "newYesterday": [
@@ -229,15 +257,22 @@
    "inbox": "business",
    "gist": "מספר מעקב יישלח ביציאה",
    "needsInput": false
+  },
+  {
+   "name": "Rachelle Weiss Crane",
+   "inbox": "business",
+   "gist": "מתנצל על ההמתנה, מבטיח פורמט ומחיר לשני הימים השבוע, שואל עד מתי צריך לנעול לוח",
+   "needsInput": false
   }
  ],
  "quoTasks": [],
  "mondayUpdated": {
-  "updated": 1,
+  "updated": 3,
   "created": 1,
   "details": [
    "Susan Farber: הערה וערוץ Email",
-   "ריצה 06:03: נוצרה Elizabeth J Woods (WhatsApp, Conversation Active, Active Sales)"
+   "ריצה 06:03: נוצרה Elizabeth J Woods (WhatsApp, Conversation Active, Active Sales)",
+   "ריצה 18:03: הערות עודכנו ל-Fred Epstein ול-Michele Bernstein"
   ]
  },
  "faults": [
@@ -266,15 +301,19 @@
    "severity": "high"
   },
   {
-   "what": "לידים חדשים במנדיי בלי הקשר, לא נבדקו מול ערוצים נוספים: Randi (ranlee40@gmail.com, 04:56Z), Robin Wagner (robwags0401@gmail.com, 04:16Z), Mitchell (14.12). New Lead עם טלפון עלול להפעיל חיוג Autocalls",
+   "what": "טיוטה ישנה ל-Carol Kreitman מ-15.12 04:06Z (id r5597809197878793656) כבר לא רלוונטית, אלברט ענה ידנית. מומלץ למחוק כדי שלא תישלח בטעות",
    "severity": "low"
   },
   {
-   "what": "טיוטה ישנה ל-Carol Kreitman מ-15.12 04:06Z (id r5597809197878793656) כבר לא רלוונטית, אלברט ענה ידנית. מומלץ למחוק כדי שלא תישלח בטעות",
+   "what": "כפילות במנדיי: Rochelle Ruttenberg (rockieruttenberg@aol.conm, שגיאת כתיבה) ו-Rochelle (rockieruttenberg@aol.com), אותו טלפון 5612899290, נוצרו 17:17Z. New Lead עם טלפון עלול להפעיל חיוג Autocalls. לא נמחק",
+   "severity": "medium"
+  },
+  {
+   "what": "Randi, Robin Wagner, Mitchell: New Lead בלי הקשר בשום ערוץ, לא שונו",
    "severity": "low"
   }
  ],
- "whatsappNote": "נסרק 16.12 06:03: 45 צ'אטים ב-5 ימים, 155 נכנסות, lastOutgoing ריק. חדש: Elizabeth J Woods",
+ "whatsappNote": "נסרק 16.12 18:03: 158 הודעות נכנסות ב-5 ימים. חדש מאז 12:03: Michele Bernstein (15:53Z), Fred Epstein (13:16Z)",
  "meetings": [
   {
    "when": "שני 16.12 11:30",
@@ -329,11 +368,11 @@
    "date": "2026-11-18",
    "clicks": 38
   },
-  "metaYesterdayUSD": 723.54,
-  "metaYesterdayClicks": 1093,
+  "metaYesterdayUSD": 292.36,
+  "metaYesterdayClicks": 438,
   "googleYesterdayILS": 17.58,
   "googleYesterdayUSD": 5.86,
-  "asOf": "2026-12-14"
+  "asOf": "2026-12-15"
  },
  "analytics": {
   "status": "ok",
