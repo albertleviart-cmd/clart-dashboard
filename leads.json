@@ -1,289 +1,320 @@
 {
-  "updatedAt": "2026-12-16T00:10:00+02:00",
-  "scanDate": "2026-12-16",
-  "sources": {
-    "monday": {
-      "status": "ok",
-      "note": "48 שעות: 5 רשומות. Susan Farber (לקוחה קיימת) עודכנה בהערה"
-    },
-    "quoMessages": {
-      "status": "ok",
-      "note": "ריצה 00:03: 33 שיחות, אין שיחה תלויה חדשה. +19175606044 שלח לינק Eye of Protection ב-20:47Z בלי טקסט"
-    },
-    "gmailBusiness": {
-      "status": "ok",
-      "note": "ריצה 00:03: 43 שרשורים ב-2 ימים. הודעות חדשות: Mike Larks, David Robinov, Michelle Sims (נוצרו טיוטות). Miriam Engel (יקר מדי) ו-Susan Block (לא כרגע) לא דורשות טיוטה"
-    },
-    "gmailPrivate": {
-      "status": "ok",
-      "note": "ריצה 00:03: 60 הודעות דרך gmail_cliff-calker, אין לקוח חדש. Etsy מ-Adam Zausmer 21:50Z, מענה דרך Etsy"
-    },
-    "shopify": {
-      "status": "ok",
-      "note": "15.12: #4687 50.15$, #4688 219.00$. אין הזמנה חדשה מאז"
-    },
-    "stripe": {
-      "status": "error",
-      "note": "שרת Stripe MCP נחסם/דורש התחברות מחדש. לא נסרק, הריצה הבאה תשלים לפי סימון"
-    },
-    "autocalls": {
-      "status": "ok",
-      "note": "אין שיחות חדשות מאז 12.12"
-    },
-    "googleAnalytics": {
-      "status": "error",
-      "note": "Composio: אין חיבור פעיל ל-google_analytics (נבדק 15.12)"
-    },
-    "googleAds": {
-      "status": "ok",
-      "note": "אתמול 17.58 שקל (כ-5.86$)"
-    },
-    "metaAds": {
-      "status": "ok",
-      "note": "אתמול 345.44$, 857 קליקים (ערך מתוקן מהריצה הקודמת). חשבון השקלים לא נבדק"
-    },
-    "whatsapp": {
-      "status": "ok",
-      "note": "ריצה 18:03: lastIncoming 149, 43 צ'אטים, lastOutgoing ריק. חדש מאז 12:05: הודעה בלי טקסט מ-+19098786696 (15:38Z), Sadie/+14075806490 ענתה בבוקר. לא נכתב במנדיי"
-    },
-    "calendar": {
-      "status": "ok",
-      "note": "ייעוצים: 06.12 02:00 Barry, 06.12 18:00 Lanni Zinberg-Swartz, 07.12 19:15 Rochelle Cohen. טיסת גל IAD-TLV 07.12"
-    },
-    "ga": {
-      "status": "error",
-      "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק"
-    }
+ "updatedAt": "2026-12-16T06:30:00+02:00",
+ "scanDate": "2026-12-16",
+ "sources": {
+  "monday": {
+   "status": "ok",
+   "note": "48 שעות: 5 רשומות. Susan Farber (לקוחה קיימת) עודכנה בהערה"
   },
-  "needsAnswer": [
-    {
-      "name": "Mike Larks",
-      "why": "מבקש מידע כספי על אירוע ציור בנורת'ברוק לפני שיציג לקהילה. טיוטה נוצרה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "David Robinov",
-      "why": "We Will Dance Again 30x24 קנבס לא ממוסגר, שואל על Hand Embellishment. טיוטה חדשה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "Michelle Sims",
-      "why": "שואלת כמה זמן משלוח The Dancer לניו יורק. טיוטה חדשה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Jeffrey Lazar (+18472123636)",
-      "why": "הזמנה #4501 Fiery Elegance מוטבע ידנית מ-27.11, יוצאים 20-29.01, שואל מתי יגיע. WhatsApp, אין מייל ידוע",
-      "channel": "WhatsApp",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Eric Siber",
-      "why": "783$ סוכם, נשאר לשלוח לינק תשלום ולארגן משלוח (כתובת ב-Quo)",
-      "channel": "Quo",
-      "waitingDays": 0,
-      "urgency": "high"
-    },
-    {
-      "name": "Beth Glaser",
-      "why": "פרינט כפול #4508, תתרום אחד. טיוטה מחכה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 2,
-      "urgency": "medium"
-    },
-    {
-      "name": "Sonya Meyers",
-      "why": "טיוטה מחכה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 3,
-      "urgency": "medium"
-    },
-    {
-      "name": "David Wildman",
-      "why": "שאל זמני משלוח, טיוטה מחכה",
-      "channel": "Gmail עסקי",
-      "waitingDays": 3,
-      "urgency": "medium"
-    },
-    {
-      "name": "Linda (+12182345426)",
-      "why": "SMS 11.12: לא בטוחה מה תוכל להרשות, אחד הקטנים בסלון. אין מייל",
-      "channel": "Quo",
-      "waitingDays": 4,
-      "urgency": "medium"
-    },
-    {
-      "name": "Nathan Disenhouse",
-      "why": "ענה במייל פרטי 13.12 על Following Up from Toronto. לא נקרא, דורש בדיקה",
-      "channel": "Gmail פרטי",
-      "waitingDays": 2,
-      "urgency": "medium"
-    }
-  ],
-  "newYesterday": [],
-  "replied": [
-    {
-      "name": "Mike Larks",
-      "channel": "Gmail עסקי",
-      "said": "רוצה מידע כספי לפני שיציג את האירוע לקהילה"
-    },
-    {
-      "name": "David Robinov",
-      "channel": "Gmail עסקי",
-      "said": "24x36 בחדר שינה, מוכן 30x24 לא ממוסגר"
-    },
-    {
-      "name": "Michelle Sims",
-      "channel": "Gmail עסקי",
-      "said": "כמה זמן משלוח לניו יורק"
-    },
-    {
-      "name": "Miriam Engel",
-      "channel": "Gmail עסקי",
-      "said": "אירוע JLIC יקר מדי כרגע"
-    },
-    {
-      "name": "Susan Block",
-      "channel": "Gmail עסקי",
-      "said": "לא כרגע, העבודה יפה"
-    },
-    {
-      "name": "Julie",
-      "channel": "WhatsApp",
-      "said": "הציור הגיע, יפהפה, מחפשת מסגרת"
-    }
-  ],
-  "revenue": {
-    "monthToDate": null,
-    "cashNotTurnover": 875,
-    "openBalances": 2700,
-    "currency": "USD",
-    "note": "Stripe לא נסרק. מחזור הדשבורד מחושב ברמת הדשבורד"
+  "quoMessages": {
+   "status": "ok",
+   "note": "ריצה 00:03: 33 שיחות, אין שיחה תלויה חדשה. +19175606044 שלח לינק Eye of Protection ב-20:47Z בלי טקסט"
   },
-  "draftsPrepared": [
-    {
-      "name": "Mike Larks",
-      "inbox": "business",
-      "gist": "תנאי האירוע מ-09.11 (3,500$ + הוצאות), הצעת שיחה קצרה",
-      "needsInput": false
-    },
-    {
-      "name": "David Robinov",
-      "inbox": "business",
-      "gist": "30x24 מתאים, בודק אמבלישמנט, שאלה על מסגרת",
-      "needsInput": false
-    },
-    {
-      "name": "Michelle Sims",
-      "inbox": "business",
-      "gist": "מספר מעקב יישלח ביציאה",
-      "needsInput": false
-    }
-  ],
-  "quoTasks": [],
-  "mondayUpdated": {
-    "updated": 1,
-    "created": 0,
-    "details": [
-      "Susan Farber: הערה וערוץ Email"
-    ]
+  "gmailBusiness": {
+   "status": "ok",
+   "note": "ריצה 00:03: 43 שרשורים ב-2 ימים. הודעות חדשות: Mike Larks, David Robinov, Michelle Sims (נוצרו טיוטות). Miriam Engel (יקר מדי) ו-Susan Block (לא כרגע) לא דורשות טיוטה"
   },
-  "faults": [
-    {
-      "what": "Google Analytics: אין חיבור פעיל ב-Composio",
-      "severity": "high"
-    },
-    {
-      "what": "Composio gmail פרטי עובד כעת תחת gmail_cliff-calker, לא gmail_encave-crib: לעדכן ב-INSTRUCTIONS",
-      "severity": "medium"
-    },
-    {
-      "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור (13.12)",
-      "severity": "medium"
-    },
-    {
-      "what": "מייל Facebook Ads: חיוב 2,000$ על כרטיס Mercury ב-15.12 (preauth), לידיעה",
-      "severity": "low"
-    },
-    {
-      "what": "Stripe MCP לא מחובר (נדרש אימות מחדש), חיובים חדשים לא נסרקו. Mercury הראה 1,237.42$ מ-Stripe ב-14.12",
-      "severity": "high"
-    },
-    {
-      "what": "Susan Farber (לקוחה קיימת) נכנסה כ-New Lead עם טלפון, יכולה להפעיל חיוג Autocalls",
-      "severity": "low"
-    }
-  ],
-  "whatsappNote": "נסרק 16.12 00:03: 44 צ'אטים ב-5 ימים, 154 נכנסות, lastOutgoing ריק",
-  "meetings": [
-    {
-      "when": "שני 16.12 11:30",
-      "who": "עו\"ד שירה קליין, ויזה O1 (לא ליד)"
-    },
-    {
-      "when": "22.12 15:00",
-      "who": "עמית מנצור, היכרות (Google Meet)"
-    }
-  ],
-  "customerMetrics": {
-    "ltv": 268.58,
-    "avgDaysBetweenPurchases": 77.0,
-    "purchaserCount": 2925,
-    "repeatCustomerCount": 304,
-    "computedAt": "2026-10-26T07:35:00+03:00"
+  "gmailPrivate": {
+   "status": "ok",
+   "note": "ריצה 00:03: 60 הודעות דרך gmail_cliff-calker, אין לקוח חדש. Etsy מ-Adam Zausmer 21:50Z, מענה דרך Etsy"
   },
-  "nonLeadPayers": [
-    {
-      "name": "Georgi Miller (17862088500, georgimiller@aol.com)",
-      "detail": "1,600 דולר ב-Stripe, 04.10, יתרה על עסקה קיימת (לא מחזור חדש). מסרה כתובת משלוח 100 Lincoln Road apt 1247, Miami Beach. אינה בלוח לפי מייל וטלפון, לא נוצרה רשומה"
-    },
-    {
-      "name": "Marci Reiter (m2reiter24@gmail.com)",
-      "detail": "הזמנת שופיפיי #4327, 339.15 דולר, We Shall Dance Again, 07.10. אינה בלוח לפי מייל"
-    },
-    {
-      "name": "Scott Diamond",
-      "detail": "הזמנה #4316 ב-02.10, 855.95 דולר, אינו בלוח. דווח בעבר"
-    }
-  ],
-  "traffic": {
-    "note": "GA לא נסרק, ערכים ישנים",
-    "date": "2026-11-17",
-    "sessions": 629,
-    "avg7": 370,
-    "metaSpendUSD": 718.56,
-    "googleSpendUSD": 87.51,
-    "organicSearch": 22,
-    "unassignedPct": 17,
-    "metaSpendDate": "2026-12-10",
-    "googleSpendDate": "2026-11-18"
+  "shopify": {
+   "status": "ok",
+   "note": "15.12: #4687 50.15$, #4688 219.00$. אין הזמנה חדשה מאז"
   },
-  "ads": {
-    "meta": {
-      "spend": 718.56,
-      "date": "2026-12-10",
-      "clicks": 645
-    },
-    "google": {
-      "spend": 87.51,
-      "date": "2026-11-18",
-      "clicks": 38
-    },
-    "metaYesterdayUSD": 723.54,
-    "metaYesterdayClicks": 1093,
-    "googleYesterdayILS": 17.58,
-    "googleYesterdayUSD": 5.86,
-    "asOf": "2026-12-14"
+  "stripe": {
+   "status": "error",
+   "note": "MCP של Stripe לא מחובר (proxy 403 / דורש אימות). חיובים לא נסרקו, הריצה הבאה תשלים לפי סימון"
   },
-  "analytics": {
-    "status": "ok",
-    "note": "סשנים 17.11: 629 מול ממוצע 370 (עלייה 70%), Direct 205, Email 142, Unassigned 109, Organic Social 100, Paid Search 46, Organic Search 22"
+  "autocalls": {
+   "status": "ok",
+   "note": "אין שיחות חדשות מאז 12.12"
+  },
+  "googleAnalytics": {
+   "status": "error",
+   "note": "Composio: אין חיבור google_analytics פעיל"
+  },
+  "googleAds": {
+   "status": "error",
+   "note": "Composio: אין חשבון googleads_stower-chinny בסשן"
+  },
+  "metaAds": {
+   "status": "ok",
+   "note": "אתמול 345.90$"
+  },
+  "whatsapp": {
+   "status": "ok",
+   "note": "ריצה 18:03: lastIncoming 149, 43 צ'אטים, lastOutgoing ריק. חדש מאז 12:05: הודעה בלי טקסט מ-+19098786696 (15:38Z), Sadie/+14075806490 ענתה בבוקר. לא נכתב במנדיי"
+  },
+  "calendar": {
+   "status": "ok",
+   "note": "ייעוצים: 06.12 02:00 Barry, 06.12 18:00 Lanni Zinberg-Swartz, 07.12 19:15 Rochelle Cohen. טיסת גל IAD-TLV 07.12"
+  },
+  "ga": {
+   "status": "error",
+   "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק"
   }
+ },
+ "needsAnswer": [
+  {
+   "name": "Jane Rosenthal",
+   "why": "הזמינה בכנס JNF את We Will Dance Again (Hand Embellished) ו-HOPE Dove of Peace, שילמה, שואלת מתי יגיעו. מייל 15.12 22:09Z. אין אצלה רשומה במנדיי ולא בשופיפיי. טיוטה נוצרה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "Elizabeth J Woods (+19898182693)",
+   "why": "וואטסאפ 16.12 00:44Z: 'I'd like to talk about a painting'. ליד חדש, אין מענה, אין מייל",
+   "channel": "WhatsApp",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "Mike Larks",
+   "why": "מבקש מידע כספי על אירוע ציור בנורת'ברוק לפני שיציג לקהילה. טיוטה נוצרה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "David Robinov",
+   "why": "We Will Dance Again 30x24 קנבס לא ממוסגר, שואל על Hand Embellishment. טיוטה חדשה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "Michelle Sims",
+   "why": "שואלת כמה זמן משלוח The Dancer לניו יורק. טיוטה חדשה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 0,
+   "urgency": "medium"
+  },
+  {
+   "name": "Jeffrey Lazar (+18472123636)",
+   "why": "הזמנה #4501 Fiery Elegance מוטבע ידנית מ-27.11, יוצאים 20-29.01, שואל מתי יגיע. WhatsApp, אין מייל ידוע",
+   "channel": "WhatsApp",
+   "waitingDays": 0,
+   "urgency": "medium"
+  },
+  {
+   "name": "Eric Siber",
+   "why": "783$ סוכם, נשאר לשלוח לינק תשלום ולארגן משלוח (כתובת ב-Quo)",
+   "channel": "Quo",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
+  {
+   "name": "Beth Glaser",
+   "why": "פרינט כפול #4508, תתרום אחד. טיוטה מחכה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 2,
+   "urgency": "medium"
+  },
+  {
+   "name": "Sonya Meyers",
+   "why": "טיוטה מחכה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 3,
+   "urgency": "medium"
+  },
+  {
+   "name": "David Wildman",
+   "why": "שאל זמני משלוח, טיוטה מחכה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 3,
+   "urgency": "medium"
+  },
+  {
+   "name": "Linda (+12182345426)",
+   "why": "SMS 11.12: לא בטוחה מה תוכל להרשות, אחד הקטנים בסלון. אין מייל",
+   "channel": "Quo",
+   "waitingDays": 4,
+   "urgency": "medium"
+  },
+  {
+   "name": "Nathan Disenhouse",
+   "why": "ענה במייל פרטי 13.12 על Following Up from Toronto. לא נקרא, דורש בדיקה",
+   "channel": "Gmail פרטי",
+   "waitingDays": 2,
+   "urgency": "medium"
+  }
+ ],
+ "newYesterday": [
+  {
+   "name": "Elizabeth J Woods",
+   "source": "WhatsApp",
+   "detail": "רוצה לדבר על ציור. נוצרה רשומה במנדיי"
+  }
+ ],
+ "replied": [
+  {
+   "name": "Mike Larks",
+   "channel": "Gmail עסקי",
+   "said": "רוצה מידע כספי לפני שיציג את האירוע לקהילה"
+  },
+  {
+   "name": "David Robinov",
+   "channel": "Gmail עסקי",
+   "said": "24x36 בחדר שינה, מוכן 30x24 לא ממוסגר"
+  },
+  {
+   "name": "Michelle Sims",
+   "channel": "Gmail עסקי",
+   "said": "כמה זמן משלוח לניו יורק"
+  },
+  {
+   "name": "Miriam Engel",
+   "channel": "Gmail עסקי",
+   "said": "אירוע JLIC יקר מדי כרגע"
+  },
+  {
+   "name": "Susan Block",
+   "channel": "Gmail עסקי",
+   "said": "לא כרגע, העבודה יפה"
+  },
+  {
+   "name": "Julie",
+   "channel": "WhatsApp",
+   "said": "הציור הגיע, יפהפה, מחפשת מסגרת"
+  }
+ ],
+ "revenue": {
+  "monthToDate": null,
+  "cashNotTurnover": 875,
+  "openBalances": 2700,
+  "currency": "USD",
+  "note": "Stripe לא נסרק. מחזור הדשבורד מחושב ברמת הדשבורד"
+ },
+ "draftsPrepared": [
+  {
+   "name": "Jane Rosenthal",
+   "inbox": "business",
+   "gist": "מתנצלת על ההמתנה, בודק איפה שתי היצירות ויחזור עם מעקב, שואל אם כתובת Springfield נכונה",
+   "needsInput": false
+  },
+  {
+   "name": "Mike Larks",
+   "inbox": "business",
+   "gist": "תנאי האירוע מ-09.11 (3,500$ + הוצאות), הצעת שיחה קצרה",
+   "needsInput": false
+  },
+  {
+   "name": "David Robinov",
+   "inbox": "business",
+   "gist": "30x24 מתאים, בודק אמבלישמנט, שאלה על מסגרת",
+   "needsInput": false
+  },
+  {
+   "name": "Michelle Sims",
+   "inbox": "business",
+   "gist": "מספר מעקב יישלח ביציאה",
+   "needsInput": false
+  }
+ ],
+ "quoTasks": [],
+ "mondayUpdated": {
+  "updated": 1,
+  "created": 1,
+  "details": [
+   "Susan Farber: הערה וערוץ Email",
+   "ריצה 06:03: נוצרה Elizabeth J Woods (WhatsApp, Conversation Active, Active Sales)"
+  ]
+ },
+ "faults": [
+  {
+   "what": "Composio gmail פרטי עובד כעת תחת gmail_cliff-calker, לא gmail_encave-crib: לעדכן ב-INSTRUCTIONS",
+   "severity": "medium"
+  },
+  {
+   "what": "Make: הסנריו leads from shop into flashy monday and manychat עצור (13.12)",
+   "severity": "medium"
+  },
+  {
+   "what": "מייל Facebook Ads: חיוב 2,000$ על כרטיס Mercury ב-15.12 (preauth), לידיעה",
+   "severity": "low"
+  },
+  {
+   "what": "Stripe MCP לא מחובר (נדרש אימות מחדש), חיובים חדשים לא נסרקו. Mercury הראה 1,237.42$ מ-Stripe ב-14.12",
+   "severity": "high"
+  },
+  {
+   "what": "Susan Farber (לקוחה קיימת) נכנסה כ-New Lead עם טלפון, יכולה להפעיל חיוג Autocalls",
+   "severity": "low"
+  },
+  {
+   "what": "Google Ads ו-GA לא נסרקו: חשבונות Composio לא נמצאו בסשן. Stripe MCP מנותק",
+   "severity": "high"
+  },
+  {
+   "what": "לידים חדשים במנדיי בלי הקשר, לא נבדקו מול ערוצים נוספים: Randi (ranlee40@gmail.com, 04:56Z), Robin Wagner (robwags0401@gmail.com, 04:16Z), Mitchell (14.12). New Lead עם טלפון עלול להפעיל חיוג Autocalls",
+   "severity": "low"
+  }
+ ],
+ "whatsappNote": "נסרק 16.12 06:03: 45 צ'אטים ב-5 ימים, 155 נכנסות, lastOutgoing ריק. חדש: Elizabeth J Woods",
+ "meetings": [
+  {
+   "when": "שני 16.12 11:30",
+   "who": "עו\"ד שירה קליין, ויזה O1 (לא ליד)"
+  },
+  {
+   "when": "22.12 15:00",
+   "who": "עמית מנצור, היכרות (Google Meet)"
+  }
+ ],
+ "customerMetrics": {
+  "ltv": 268.58,
+  "avgDaysBetweenPurchases": 77.0,
+  "purchaserCount": 2925,
+  "repeatCustomerCount": 304,
+  "computedAt": "2026-10-26T07:35:00+03:00"
+ },
+ "nonLeadPayers": [
+  {
+   "name": "Georgi Miller (17862088500, georgimiller@aol.com)",
+   "detail": "1,600 דולר ב-Stripe, 04.10, יתרה על עסקה קיימת (לא מחזור חדש). מסרה כתובת משלוח 100 Lincoln Road apt 1247, Miami Beach. אינה בלוח לפי מייל וטלפון, לא נוצרה רשומה"
+  },
+  {
+   "name": "Marci Reiter (m2reiter24@gmail.com)",
+   "detail": "הזמנת שופיפיי #4327, 339.15 דולר, We Shall Dance Again, 07.10. אינה בלוח לפי מייל"
+  },
+  {
+   "name": "Scott Diamond",
+   "detail": "הזמנה #4316 ב-02.10, 855.95 דולר, אינו בלוח. דווח בעבר"
+  }
+ ],
+ "traffic": {
+  "note": "GA לא נסרק, ערכים ישנים",
+  "date": "2026-11-17",
+  "sessions": 629,
+  "avg7": 370,
+  "metaSpendUSD": 718.56,
+  "googleSpendUSD": 87.51,
+  "organicSearch": 22,
+  "unassignedPct": 17,
+  "metaSpendDate": "2026-12-10",
+  "googleSpendDate": "2026-11-18"
+ },
+ "ads": {
+  "meta": {
+   "spend": 718.56,
+   "date": "2026-12-10",
+   "clicks": 645
+  },
+  "google": {
+   "spend": 87.51,
+   "date": "2026-11-18",
+   "clicks": 38
+  },
+  "metaYesterdayUSD": 723.54,
+  "metaYesterdayClicks": 1093,
+  "googleYesterdayILS": 17.58,
+  "googleYesterdayUSD": 5.86,
+  "asOf": "2026-12-14"
+ },
+ "analytics": {
+  "status": "ok",
+  "note": "סשנים 17.11: 629 מול ממוצע 370 (עלייה 70%), Direct 205, Email 142, Unassigned 109, Organic Social 100, Paid Search 46, Organic Search 22"
+ }
 }
