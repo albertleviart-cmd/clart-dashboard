@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T06:30:00+02:00",
+ "updatedAt": "2026-12-16T12:10:00+02:00",
  "scanDate": "2026-12-16",
  "sources": {
   "monday": {
@@ -8,15 +8,15 @@
   },
   "quoMessages": {
    "status": "ok",
-   "note": "ריצה 00:03: 33 שיחות, אין שיחה תלויה חדשה. +19175606044 שלח לינק Eye of Protection ב-20:47Z בלי טקסט"
+   "note": "ריצה 12:03: 33 שיחות ב-14 יום, אין שיחה תלויה חדשה. Linda, Gina, Eric Siber, Wendy: אלברט כתב אחרון"
   },
   "gmailBusiness": {
    "status": "ok",
-   "note": "ריצה 00:03: 43 שרשורים ב-2 ימים. הודעות חדשות: Mike Larks, David Robinov, Michelle Sims (נוצרו טיוטות). Miriam Engel (יקר מדי) ו-Susan Block (לא כרגע) לא דורשות טיוטה"
+   "note": "ריצה 12:03: 40 שרשורים ב-2 ימים. חדש: Carol Kreitman 09:09Z (תמונות, טיוטה נוצרה). שאר השרשורים כבר מטופלים או אוטומטיים"
   },
   "gmailPrivate": {
    "status": "ok",
-   "note": "ריצה 00:03: 60 הודעות דרך gmail_cliff-calker, אין לקוח חדש. Etsy מ-Adam Zausmer 21:50Z, מענה דרך Etsy"
+   "note": "ריצה 12:03: דרך gmail_cliff-calker, 10 הודעות ב-24 שעות, אין לקוח חדש. Stripe payout 3,682.10$"
   },
   "shopify": {
    "status": "ok",
@@ -24,19 +24,19 @@
   },
   "stripe": {
    "status": "error",
-   "note": "MCP של Stripe לא מחובר (proxy 403 / דורש אימות). חיובים לא נסרקו, הריצה הבאה תשלים לפי סימון"
+   "note": "MCP של Stripe לא מחובר (proxy 403 / דורש אימות). חיובים לא נסרקו, הריצה הבאה תשלים לפי סימון (לא נבדק מחדש בריצה 12:03)"
   },
   "autocalls": {
    "status": "ok",
-   "note": "אין שיחות חדשות מאז 12.12"
+   "note": "אין שיחות מאז 14.12"
   },
   "googleAnalytics": {
    "status": "error",
-   "note": "Composio: אין חיבור google_analytics פעיל"
+   "note": "Composio: אין חיבור google_analytics פעיל (לא נבדק מחדש בריצה 12:03)"
   },
   "googleAds": {
    "status": "error",
-   "note": "Composio: אין חשבון googleads_stower-chinny בסשן"
+   "note": "Composio: אין חשבון googleads_stower-chinny בסשן (לא נבדק מחדש בריצה 12:03)"
   },
   "metaAds": {
    "status": "ok",
@@ -44,7 +44,7 @@
   },
   "whatsapp": {
    "status": "ok",
-   "note": "ריצה 18:03: lastIncoming 149, 43 צ'אטים, lastOutgoing ריק. חדש מאז 12:05: הודעה בלי טקסט מ-+19098786696 (15:38Z), Sadie/+14075806490 ענתה בבוקר. לא נכתב במנדיי"
+   "note": "ריצה 12:03: lastIncoming 155, 45 צ'אטים, lastOutgoing ריק. אין הודעה חדשה מאז 06:03 (האחרונה Jeffrey Lazar 15.12, Elizabeth Woods 00:44Z). לא נכתב במנדיי"
   },
   "calendar": {
    "status": "ok",
@@ -52,10 +52,17 @@
   },
   "ga": {
    "status": "error",
-   "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק"
+   "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק (לא נבדק מחדש בריצה 12:03)"
   }
  },
  "needsAnswer": [
+  {
+   "name": "Carol Kreitman",
+   "why": "שלחה תמונות של פגמי גימור בקנבסים (הזמנה #4567: פינות שבורות, סרט לבן ב-Nova, קולב עקום). מחכה לפתרון. טיוטה נוצרה",
+   "channel": "Gmail עסקי",
+   "waitingDays": 0,
+   "urgency": "high"
+  },
   {
    "name": "Jane Rosenthal",
    "why": "הזמינה בכנס JNF את We Will Dance Again (Hand Embellished) ו-HOPE Dove of Peace, שילמה, שואלת מתי יגיעו. מייל 15.12 22:09Z. אין אצלה רשומה במנדיי ולא בשופיפיי. טיוטה נוצרה",
@@ -150,6 +157,11 @@
  ],
  "replied": [
   {
+   "name": "Carol Kreitman",
+   "channel": "Gmail עסקי",
+   "said": "שלחה תמונות לפי בקשתך, הפגמים לא חמורים אך נראים לעין"
+  },
+  {
    "name": "Mike Larks",
    "channel": "Gmail עסקי",
    "said": "רוצה מידע כספי לפני שיציג את האירוע לקהילה"
@@ -188,6 +200,12 @@
   "note": "Stripe לא נסרק. מחזור הדשבורד מחושב ברמת הדשבורד"
  },
  "draftsPrepared": [
+  {
+   "name": "Carol Kreitman",
+   "inbox": "business",
+   "gist": "מתנצל, מאשר שראה את התמונות, מתחייב לתקן על חשבונו ושואל אם לייצר מחדש את הקנבסים הפגומים",
+   "needsInput": false
+  },
   {
    "name": "Jane Rosenthal",
    "inbox": "business",
@@ -249,6 +267,10 @@
   },
   {
    "what": "לידים חדשים במנדיי בלי הקשר, לא נבדקו מול ערוצים נוספים: Randi (ranlee40@gmail.com, 04:56Z), Robin Wagner (robwags0401@gmail.com, 04:16Z), Mitchell (14.12). New Lead עם טלפון עלול להפעיל חיוג Autocalls",
+   "severity": "low"
+  },
+  {
+   "what": "טיוטה ישנה ל-Carol Kreitman מ-15.12 04:06Z (id r5597809197878793656) כבר לא רלוונטית, אלברט ענה ידנית. מומלץ למחוק כדי שלא תישלח בטעות",
    "severity": "low"
   }
  ],
