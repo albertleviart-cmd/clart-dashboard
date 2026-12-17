@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-17T00:12:00+02:00",
+  "updatedAt": "2026-12-17T06:30:00+02:00",
   "scanDate": "2026-12-17",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "ריצה 00:03: 48 שעות, חדשים: Arthur Fredman (19:47Z, טופס, אירוע בבית כנסת במילבורן). עודכנו Robin Wagner ו-Arthur Fredman"
+      "note": "ריצה 06:03: 48 שעות, 8 רשומות, אין חדשים מאז 00:03. עודכנה Robin Wagner"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "ריצה 00:03: 37 שיחות ב-14 יום. חדש: Robin Wagner ענתה 18:58Z שזה לא הציור שבו התעניינה. Judi Rubin 16:37Z (Rubin's Furniture) כתבה שתחזור אחרי יום ההולדת, לא דורש מענה"
+      "note": "ריצה 06:03: 36 שיחות ב-14 יום. חדש: Robin Wagner אישרה שזה Silent Flight ושואלת על 30x30 מותאם (23:29Z), Mark +19175606044 ענה yes but not 100% certain (23:04Z), Judi Rubin 00:32Z (לא דורש מענה)"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "ריצה 00:03: 3 שרשורים חדשים עם טיוטות: Gloria Cohen (#4530 משלוח כפול), Steve Gerson (#4409 לא נשלח), Barbara Budd (#4645 לא נשלח). Carol Kreitman רק כתבה TU, Lissa Sweeney ברכה, June Siegel ביקשה הסרה מהרשימה"
+      "note": "ריצה 06:03: 47 שרשורים ב-2 ימים נסרקו, אין לקוח חדש מאז 00:03. רק Shopify, ניוזלטרים ומענים אוטומטיים. אין טיוטות חדשות"
     },
     "gmailPrivate": {
       "status": "ok",
-      "note": "ריצה 00:03: gmail_cliff-calker, 45 הודעות ביום. אין לקוח חדש. קיימת טיוטה ריקה (חתימה בלבד) ל-robwags0401@gmail.com מ-18:42Z"
+      "note": "ריצה 06:03: gmail_cliff-calker, 59 הודעות ב-2 ימים. אין לקוח חדש (עורכי דין ויזה O-1, Etsy, Search Console). gmail_encave-crib לא קיים"
     },
     "shopify": {
       "status": "ok",
-      "note": "ריצה 00:03: לא נבדקו הזמנות חדשות. נבדקו #4530 (נשלח 02.12 Amazon Logistics), #4409 ו-#4645 (לא נשלחו)"
+      "note": "ריצה 06:03: 2 הזמנות חדשות מאז 16.12: #4690 Janet nogier 99$, #4689 Dana Lowery 837.25$. אינן לידים במנדיי, לא נוצרה רשומה"
     },
     "stripe": {
       "status": "error",
-      "note": "ריצה 00:03: ה-MCP של Stripe לא מחובר (ERR_PROXY_TUNNEL), חיובים לא נסרקו, הריצה הבאה תשלים לפי סימון"
+      "note": "ריצה 06:03: Stripe MCP דורש אימות מחדש, חיובים לא נסרקו"
     },
     "autocalls": {
       "status": "ok",
-      "note": "ריצה 00:03: 3 שיחות מבחן של Albert (+19296422750, +12133548401), לא לקוחות"
+      "note": "ריצה 06:03: 4 שיחות מבחן של Albert (+19296422750, +12133548401), לא לקוחות"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "ריצה 00:03: לא נסרק, אין חיבור Composio"
+      "note": "ריצה 06:03: Composio google_analytics ללא חיבור פעיל בסשן, לא נסרק"
     },
     "googleAds": {
       "status": "error",
-      "note": "ריצה 00:03: לא נסרק, אין חיבור Composio"
+      "note": "ריצה 06:03: Composio googleads_stower-chinny לא נמצא, לא נסרק"
     },
     "metaAds": {
       "status": "error",
-      "note": "ריצה 00:03: לא נסרק בריצה זו, הערך הקודם: אתמול 345.90$"
+      "note": "ריצה 06:03: לא נסרק בריצה זו, נשמר הערך הקודם"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "ריצה 00:03: 160 נכנסות ב-5 ימים, 47 צ'אטים. חדש מאז 18:03: Elizabeth Woods 18:52Z (הבינה לא נכון, חשבה על שיעורי אמנות), Georgi 19:06Z תמונה של הציור על קיר אמה. לא נכתב במנדיי"
+      "note": "ריצה 06:03: GREEN API תקין, 161 נכנסות ב-5 ימים. חדש מאז 00:03: Jeffrey Lazar 22:05Z (תודה, לא דורש מענה). lastOutgoing החזיר 0, לבדוק"
     },
     "calendar": {
       "status": "ok",
@@ -52,10 +52,24 @@
     },
     "ga": {
       "status": "error",
-      "note": "Composio: No account found matching, ללא חיבור פעיל. לא נסרק (לא נבדק מחדש בריצה 12:03)"
+      "note": "ריצה 06:03: Composio google_analytics ללא חיבור פעיל בסשן, לא נסרק"
     }
   },
   "needsAnswer": [
+    {
+      "name": "Robin Wagner (+15083805096)",
+      "why": "SMS: אישרה ש-Silent Flight הוא הציור, שואלת אם אפשר גרסה מותאמת בערך 30x30 לחדר המשפחה. אין טיוטת מייל כי השיחה ב-SMS",
+      "channel": "Quo",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Mark (+19175606044)",
+      "why": "SMS: ענה yes, but not 100% certain על התמונה של Eye of Protection. מחכה להבהרה. אין מייל",
+      "channel": "Quo",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
     {
       "name": "Carol Kreitman",
       "why": "שלחה תמונות של פגמי גימור בקנבסים (הזמנה #4567: פינות שבורות, סרט לבן ב-Nova, קולב עקום). מחכה לפתרון. טיוטה נוצרה",
@@ -195,13 +209,6 @@
       "channel": "Gmail עסקי",
       "waitingDays": 0,
       "urgency": "medium"
-    },
-    {
-      "name": "Robin Wagner",
-      "why": "Quo SMS 18:58Z: 'This was not the painting that I inquired about.' אלברט שלח לה Am Yisrael Chai. טיוטת מייל נוצרה",
-      "channel": "Quo",
-      "waitingDays": 0,
-      "urgency": "high"
     },
     {
       "name": "Arthur Fredman",
@@ -357,13 +364,14 @@
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 5,
+    "updated": 6,
     "created": 1,
     "details": [
       "Susan Farber: הערה וערוץ Email",
       "ריצה 06:03: נוצרה Elizabeth J Woods (WhatsApp, Conversation Active, Active Sales)",
       "ריצה 18:03: הערות עודכנו ל-Fred Epstein ול-Michele Bernstein",
-      "ריצה 00:03: Robin Wagner (Conversation Active, QUO, הערה) ו-Arthur Fredman (הערה, פולואפ 17.12)"
+      "ריצה 00:03: Robin Wagner (Conversation Active, QUO, הערה) ו-Arthur Fredman (הערה, פולואפ 17.12)",
+      "ריצה 06:03: Robin Wagner הערה (30x24 לא, 30x30 מותאם)"
     ]
   },
   "faults": [
@@ -386,10 +394,6 @@
     {
       "what": "Susan Farber (לקוחה קיימת) נכנסה כ-New Lead עם טלפון, יכולה להפעיל חיוג Autocalls",
       "severity": "low"
-    },
-    {
-      "what": "Google Ads ו-GA לא נסרקו: חשבונות Composio לא נמצאו בסשן. Stripe MCP מנותק",
-      "severity": "high"
     },
     {
       "what": "טיוטה ישנה ל-Carol Kreitman מ-15.12 04:06Z (id r5597809197878793656) כבר לא רלוונטית, אלברט ענה ידנית. מומלץ למחוק כדי שלא תישלח בטעות",
@@ -416,11 +420,11 @@
       "severity": "low"
     },
     {
-      "what": "Stripe MCP, Google Ads, GA ו-Meta לא נסרקו בריצה 00:03",
+      "what": "ריצה 06:03: Stripe MCP, GA, Google Ads ו-Meta לא נסרקו (חיבורים חסרים)",
       "severity": "high"
     }
   ],
-  "whatsappNote": "נסרק 17.12 00:03: 160 נכנסות ב-5 ימים, 47 צ'אטים. חדש: Elizabeth Woods 18:52Z (טעות, חשבה על שיעורים), Georgi 19:06Z (תמונה)",
+  "whatsappNote": "נסרק 17.12 06:03 דרך GREEN API: 161 נכנסות ב-5 ימים, חדש רק Jeffrey Lazar (תודה)",
   "meetings": [
     {
       "when": "שני 16.12 11:30",
