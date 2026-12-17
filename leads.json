@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-17T06:30:00+02:00",
+  "updatedAt": "2026-12-17T12:30:00+02:00",
   "scanDate": "2026-12-17",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "ריצה 06:03: 48 שעות, 8 רשומות, אין חדשים מאז 00:03. עודכנה Robin Wagner"
+      "note": "ריצה 12:03: 48 שעות, 8 רשומות, אין חדשים מאז 06:03. עודכנה Pamela Fish (הערה)"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "ריצה 06:03: 36 שיחות ב-14 יום. חדש: Robin Wagner אישרה שזה Silent Flight ושואלת על 30x30 מותאם (23:29Z), Mark +19175606044 ענה yes but not 100% certain (23:04Z), Judi Rubin 00:32Z (לא דורש מענה)"
+      "note": "ריצה 12:03: 36 שיחות ב-14 יום, אין הודעה נכנסת חדשה מאז 06:03 (האחרונה Judi Rubin 00:32Z)"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "ריצה 06:03: 47 שרשורים ב-2 ימים נסרקו, אין לקוח חדש מאז 00:03. רק Shopify, ניוזלטרים ומענים אוטומטיים. אין טיוטות חדשות"
+      "note": "ריצה 12:03: 45 שרשורים ב-2 ימים נסרקו. חדש מאז 06:03 רק Flashy, OCU, ChatGPT, Facebook, Amazon. Jane Rosenthal אישרה כתובת, אלברט כבר ענה, אין צורך בטיוטה"
     },
     "gmailPrivate": {
       "status": "ok",
-      "note": "ריצה 06:03: gmail_cliff-calker, 59 הודעות ב-2 ימים. אין לקוח חדש (עורכי דין ויזה O-1, Etsy, Search Console). gmail_encave-crib לא קיים"
+      "note": "ריצה 12:03: gmail_cliff-calker, 60 הודעות. אין לקוח חדש (UPS Israel, עורכי דין O-1, Mercury, Etsy)"
     },
     "shopify": {
       "status": "ok",
-      "note": "ריצה 06:03: 2 הזמנות חדשות מאז 16.12: #4690 Janet nogier 99$, #4689 Dana Lowery 837.25$. אינן לידים במנדיי, לא נוצרה רשומה"
+      "note": "ריצה 12:03: אין הזמנה חדשה מאז #4690"
     },
     "stripe": {
       "status": "error",
-      "note": "ריצה 06:03: Stripe MCP דורש אימות מחדש, חיובים לא נסרקו"
+      "note": "ריצה 12:03: Stripe MCP דורש אימות מחדש (נדחה), חיובים לא נסרקו"
     },
     "autocalls": {
       "status": "ok",
-      "note": "ריצה 06:03: 4 שיחות מבחן של Albert (+19296422750, +12133548401), לא לקוחות"
+      "note": "ריצה 12:03: רק שיחות מבחן של Albert (+19296422750, +12133548401)"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "ריצה 06:03: Composio google_analytics ללא חיבור פעיל בסשן, לא נסרק"
+      "note": "ריצה 12:03: Composio google_analytics ללא חיבור פעיל"
     },
     "googleAds": {
       "status": "error",
-      "note": "ריצה 06:03: Composio googleads_stower-chinny לא נמצא, לא נסרק"
+      "note": "ריצה 12:03: Composio googleads_stower-chinny לא נמצא"
     },
     "metaAds": {
-      "status": "error",
-      "note": "ריצה 06:03: לא נסרק בריצה זו, נשמר הערך הקודם"
+      "status": "ok",
+      "note": "ריצה 12:03: 16.12 חשבון USD 400319919198934: הוצאה 300.86$, 6,267 חשיפות, 429 קליקים, רכישה אחת 99$. חשבון ILS 2111326855852065 בלי הוצאה"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "ריצה 06:03: GREEN API תקין, 161 נכנסות ב-5 ימים. חדש מאז 00:03: Jeffrey Lazar 22:05Z (תודה, לא דורש מענה). lastOutgoing החזיר 0, לבדוק"
+      "note": "ריצה 12:03: GREEN API תקין. חדש מאז 06:03: Rocio Espinoza (5 סרטונים בלי טקסט, 07:51Z) ו-Pamela Fish (הפרינט הגיע). lastOutgoing החזיר 0 בריצה הקודמת, 429 ברגע הראשון, נפתר אחרי המתנה"
     },
     "calendar": {
       "status": "ok",
@@ -52,7 +52,7 @@
     },
     "ga": {
       "status": "error",
-      "note": "ריצה 06:03: Composio google_analytics ללא חיבור פעיל בסשן, לא נסרק"
+      "note": "ריצה 12:03: Composio google_analytics ללא חיבור פעיל"
     }
   },
   "needsAnswer": [
@@ -216,6 +216,13 @@
       "channel": "טופס אתר",
       "waitingDays": 0,
       "urgency": "high"
+    },
+    {
+      "name": "Rocio Espinoza (+19137106013)",
+      "why": "וואטסאפ 17.12 07:51Z: שלחה 5 סרטונים בלי טקסט. אין רשומה במנדיי, לא ברור מי זו ומה רוצה. לא נפתחה רשומה (אין כוונה מפורשת)",
+      "channel": "WhatsApp",
+      "waitingDays": 0,
+      "urgency": "medium"
     }
   ],
   "newYesterday": [
@@ -364,14 +371,10 @@
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 6,
-    "created": 1,
+    "updated": 1,
+    "created": 0,
     "details": [
-      "Susan Farber: הערה וערוץ Email",
-      "ריצה 06:03: נוצרה Elizabeth J Woods (WhatsApp, Conversation Active, Active Sales)",
-      "ריצה 18:03: הערות עודכנו ל-Fred Epstein ול-Michele Bernstein",
-      "ריצה 00:03: Robin Wagner (Conversation Active, QUO, הערה) ו-Arthur Fredman (הערה, פולואפ 17.12)",
-      "ריצה 06:03: Robin Wagner הערה (30x24 לא, 30x30 מותאם)"
+      "Pamela Fish: הערה על קבלת הפרינט (יצירה שלישית)"
     ]
   },
   "faults": [
@@ -422,9 +425,17 @@
     {
       "what": "ריצה 06:03: Stripe MCP, GA, Google Ads ו-Meta לא נסרקו (חיבורים חסרים)",
       "severity": "high"
+    },
+    {
+      "what": "Meta ו-Stripe: Meta חזר לעבוד בריצה זו. Stripe, GA, Google Ads עדיין מנותקים",
+      "severity": "high"
+    },
+    {
+      "what": "טיוטה ישנה ל-Jane Rosenthal (r8533638454241642986) כבר לא רלוונטית, אלברט ענה ידנית ב-16.12. מומלץ למחוק",
+      "severity": "low"
     }
   ],
-  "whatsappNote": "נסרק 17.12 06:03 דרך GREEN API: 161 נכנסות ב-5 ימים, חדש רק Jeffrey Lazar (תודה)",
+  "whatsappNote": "נסרק 17.12 12:03 דרך GREEN API: 21 נכנסות ב-48 שעות, חדש: Rocio Espinoza (סרטונים), Pamela Fish (תודה)",
   "meetings": [
     {
       "when": "שני 16.12 11:30",
