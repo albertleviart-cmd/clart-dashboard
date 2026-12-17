@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-17T12:30:00+02:00",
+  "updatedAt": "2026-12-17T18:15:00+02:00",
   "scanDate": "2026-12-17",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "ריצה 12:03: 48 שעות, 8 רשומות, אין חדשים מאז 06:03. עודכנה Pamela Fish (הערה)"
+      "note": "ריצה 18:03: 48 שעות, 9 רשומות. עודכנו Peter J (ליד חדש מוואטסאפ) ו-Elizabeth Woods (הערה). Rochelle/Rochelle Ruttenberg כפילות (אותו טלפון, מייל עם טעות .conm)"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "ריצה 12:03: 36 שיחות ב-14 יום, אין הודעה נכנסת חדשה מאז 06:03 (האחרונה Judi Rubin 00:32Z)"
+      "note": "ריצה 18:03: חלון 14 יום, 37 שיחות. Robin Wagner: אלברט ענה ב-18:00 ומבטיח הצעה מפורטת היום. Mark (+19175606044) מחכה למענה. אין שיחה תלויה חדשה אחרת"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "ריצה 12:03: 45 שרשורים ב-2 ימים נסרקו. חדש מאז 06:03 רק Flashy, OCU, ChatGPT, Facebook, Amazon. Jane Rosenthal אישרה כתובת, אלברט כבר ענה, אין צורך בטיוטה"
+      "note": "ריצה 18:03: 50 שרשורים ב-2 ימים. 2 טיוטות חדשות (Robin Roude, Susan Farber). השאר: ספאם, אוטומטי, עורכי דין (O-1), נענו או שכבר יש טיוטה"
     },
     "gmailPrivate": {
       "status": "ok",
-      "note": "ריצה 12:03: gmail_cliff-calker, 60 הודעות. אין לקוח חדש (UPS Israel, עורכי דין O-1, Mercury, Etsy)"
+      "note": "ריצה 18:03: 60 הודעות דרך gmail_cliff-calker. Etsy: Jonathan Harooni כתב על הזמנה 4269314160 (17.12 16:01Z), דורש בדיקה שלך"
     },
     "shopify": {
       "status": "ok",
-      "note": "ריצה 12:03: אין הזמנה חדשה מאז #4690"
+      "note": "16 עד 17.12: #4689 837.25$ (Dana Lowery), #4690 99$, #4691 80.10$, #4692 269.00$"
     },
     "stripe": {
       "status": "error",
-      "note": "ריצה 12:03: Stripe MCP דורש אימות מחדש (נדחה), חיובים לא נסרקו"
+      "note": "כלי Stripe לא זמין בריצה (שרת MCP נחסם בפרוקסי). לא נסרק, הריצה הבאה תשלים לפי סימון"
     },
     "autocalls": {
       "status": "ok",
-      "note": "ריצה 12:03: רק שיחות מבחן של Albert (+19296422750, +12133548401)"
+      "note": "17.12 18:04 חייג ל-Peter J (+15148083822), תא קולי. שאר השיחות בדיקות פנימיות לטלפון של אלברט"
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "ריצה 12:03: Composio google_analytics ללא חיבור פעיל"
+      "note": "אין חיבור google_analytics ב-Composio בסשן הזה"
     },
     "googleAds": {
       "status": "error",
-      "note": "ריצה 12:03: Composio googleads_stower-chinny לא נמצא"
+      "note": "ריצה 18:03: Composio googleads_stower-chinny לא נמצא"
     },
     "metaAds": {
       "status": "ok",
-      "note": "ריצה 12:03: 16.12 חשבון USD 400319919198934: הוצאה 300.86$, 6,267 חשיפות, 429 קליקים, רכישה אחת 99$. חשבון ILS 2111326855852065 בלי הוצאה"
+      "note": "אתמול 302.67$"
     },
     "whatsapp": {
       "status": "ok",
-      "note": "ריצה 12:03: GREEN API תקין. חדש מאז 06:03: Rocio Espinoza (5 סרטונים בלי טקסט, 07:51Z) ו-Pamela Fish (הפרינט הגיע). lastOutgoing החזיר 0 בריצה הקודמת, 429 ברגע הראשון, נפתר אחרי המתנה"
+      "note": "ריצה 18:03 דרך GREEN API: 171 הודעות נכנסות ב-5 ימים, 51 צ׳אטים. lastOutgoingMessages החזיר רשימה ריקה ו-getChatHistory מחזיר רק נכנסות, לכן אי אפשר לאמת מה אלברט ענה"
     },
     "calendar": {
       "status": "ok",
@@ -56,6 +56,41 @@
     }
   },
   "needsAnswer": [
+    {
+      "name": "Peter J (+15148083822)",
+      "why": "וואטסאפ 17.12: רוצה ציור feelgood על התפילה בכותל ב-1974 וחוויית קיבוץ אלומות. ליד חדש ממנדיי, אין מענה",
+      "channel": "WhatsApp",
+      "waitingDays": 0,
+      "urgency": "high"
+    },
+    {
+      "name": "Fred Epstein (+14348257795)",
+      "why": "וואטסאפ 16.12: שלח את הביטויים לציור מתנת חתונה ומבקש הצעת גודל. מחכה מאז 02.12",
+      "channel": "WhatsApp",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Michele Bernstein (+19143556553)",
+      "why": "וואטסאפ 16.12: שואלת על לוח זמנים לציור. יתרה פתוחה 2,100$",
+      "channel": "WhatsApp",
+      "waitingDays": 1,
+      "urgency": "high"
+    },
+    {
+      "name": "Robin Roude",
+      "why": "גמייל 17.12: קנתה את הבלרינה ב-2023, גזברית Hadassah בבוינטון ביץ' פלורידה, מבקשת פרטים לאירוע 2027 עד 2028. טיוטה נוצרה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Susan Farber",
+      "why": "גמייל 17.12: איך מנקים אבק מהקנבס. טיוטה נוצרה",
+      "channel": "Gmail עסקי",
+      "waitingDays": 0,
+      "urgency": "low"
+    },
     {
       "name": "Robin Wagner (+15083805096)",
       "why": "SMS: אישרה ש-Silent Flight הוא הציור, שואלת אם אפשר גרסה מותאמת בערך 30x30 לחדר המשפחה. אין טיוטת מייל כי השיחה ב-SMS",
@@ -227,6 +262,11 @@
   ],
   "newYesterday": [
     {
+      "name": "Peter J",
+      "source": "WhatsApp/מנדיי",
+      "detail": "רוצה ציור feelgood על התפילה בכותל. סטטוס שונה ל-Conversation Active"
+    },
+    {
       "name": "Elizabeth J Woods",
       "source": "WhatsApp",
       "detail": "רוצה לדבר על ציור. נוצרה רשומה במנדיי"
@@ -367,14 +407,27 @@
       "inbox": "business",
       "gist": "מתנצל על הציור הלא נכון ומבקש לדעת באיזה ציור התעניינה (מייל חדש)",
       "needsInput": false
+    },
+    {
+      "name": "Robin Roude",
+      "inbox": "business",
+      "gist": "שמח על הבלרינה, מוכן לאירוע Hadassah, שואל איזה חודש מתאים",
+      "needsInput": false
+    },
+    {
+      "name": "Susan Farber",
+      "inbox": "business",
+      "gist": "לנקות במטלית יבשה רכה או מברשת רכה, בלי מים וחומרי ניקוי, שואל איך נהנית מהציור",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 1,
+    "updated": 2,
     "created": 0,
     "details": [
-      "Pamela Fish: הערה על קבלת הפרינט (יצירה שלישית)"
+      "Peter J: Conversation Active, WhatsApp, הערה, פולואפ 18.12",
+      "Elizabeth J Woods: הערה (חשבה שאלו שיעורי ציור, כנראה לא קונה)"
     ]
   },
   "faults": [
@@ -433,9 +486,21 @@
     {
       "what": "טיוטה ישנה ל-Jane Rosenthal (r8533638454241642986) כבר לא רלוונטית, אלברט ענה ידנית ב-16.12. מומלץ למחוק",
       "severity": "low"
+    },
+    {
+      "what": "Etsy (גמייל פרטי): Jonathan Harooni כתב על הזמנה 4269314160, לא נקרא",
+      "severity": "medium"
+    },
+    {
+      "what": "Autocalls חייג ל-Peter J (New Lead) לפני שאלברט ענה לו בוואטסאפ. שונה ל-Conversation Active",
+      "severity": "low"
+    },
+    {
+      "what": "כפילות במנדיי: Rochelle ו-Rochelle Ruttenberg (טלפון 5612899290), באחת מייל עם טעות aol.conm. לא נמחק",
+      "severity": "low"
     }
   ],
-  "whatsappNote": "נסרק 17.12 12:03 דרך GREEN API: 21 נכנסות ב-48 שעות, חדש: Rocio Espinoza (סרטונים), Pamela Fish (תודה)",
+  "whatsappNote": "נסרק 17.12 18:03 דרך GREEN API: 51 צ'אטים פעילים ב-5 ימים, 171 נכנסות. חדש: Peter J, Pamela (תודה), Rocio Espinoza (סרטונים)",
   "meetings": [
     {
       "when": "שני 16.12 11:30",
@@ -490,11 +555,11 @@
       "date": "2026-11-18",
       "clicks": 38
     },
-    "metaYesterdayUSD": 292.36,
+    "metaYesterdayUSD": 302.67,
     "metaYesterdayClicks": 438,
     "googleYesterdayILS": 17.58,
     "googleYesterdayUSD": 5.86,
-    "asOf": "2026-12-15"
+    "asOf": "2026-12-17"
   },
   "analytics": {
     "status": "ok",
