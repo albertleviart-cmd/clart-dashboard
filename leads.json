@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:15:00+02:00",
+  "updatedAt": "2026-12-18T18:15:00+02:00",
   "scanDate": "2026-12-18",
   "sources": {
     "monday": {
@@ -58,23 +58,9 @@
   },
   "needsAnswer": [
     {
-      "name": "Fred Epstein (+14348257795)",
-      "why": "וואטסאפ 17.12: שלח 25x25 אינץ' לכניסה ליד המדרגות, מחכה להצעת גודל ומחיר (מחכה מ-02.12)",
-      "channel": "WhatsApp",
-      "waitingDays": 1,
-      "urgency": "high"
-    },
-    {
       "name": "Russel Ostroff",
       "why": "מייל 18.12 00:46Z: 'I don't need help with wall size or print size. I'm deciding what I want'. טיוטה נוצרה",
       "channel": "Email",
-      "waitingDays": 0,
-      "urgency": "medium"
-    },
-    {
-      "name": "Robin Wagner",
-      "why": "SMS: Silent Flight, גרסה מותאמת בערך 30x30 לחדר משפחה. אלברט שלח קובץ הצעה ב-23:20Z, מחכה לתגובתה",
-      "channel": "QUO",
       "waitingDays": 0,
       "urgency": "medium"
     },
@@ -132,6 +118,20 @@
       "why": "מייל 12.12 ענתה על קמפיין: טיוטה כבר מחכה",
       "channel": "Email",
       "waitingDays": 6,
+      "urgency": "low"
+    },
+    {
+      "name": "Arthur Fredman",
+      "why": "שאל אם אלברט פנוי להופיע בבית הכנסת שלו במילבורן NJ. טיוטה נוצרה (עסקית)",
+      "channel": "Email",
+      "waitingDays": 0,
+      "urgency": "medium"
+    },
+    {
+      "name": "Robin Wagner",
+      "why": "ביקשה הנחה וקנבס מתוח עם חוט תלייה. שוחחתם בטלפון ב-15:59Z, אמרה 'I will contact you soon'. הכדור אצלה",
+      "channel": "SMS",
+      "waitingDays": 0,
       "urgency": "low"
     }
   ],
@@ -202,6 +202,11 @@
       "name": "Robin Wagner",
       "channel": "Quo",
       "said": "לא הציור שבו התעניינה"
+    },
+    {
+      "name": "Fred Epstein",
+      "channel": "WhatsApp",
+      "said": "אישר את ההצעה 35x25, יחזיר טופס חתום תוך יום-יומיים"
     }
   ],
   "revenue": {
@@ -217,14 +222,21 @@
       "inbox": "business",
       "gist": "מבין, אין לחץ, קוד CART15 בתוקף, אפשר לשאול על משלוח או מסגור",
       "needsInput": false
+    },
+    {
+      "name": "Arthur Fredman",
+      "inbox": "business",
+      "gist": "תודה, שמח להופיע בבית הכנסת, שאלה אחת: עונה/תאריך וכמה משתתפים",
+      "needsInput": false
     }
   ],
   "quoTasks": [],
   "mondayUpdated": {
-    "updated": 1,
+    "updated": 2,
     "created": 0,
     "details": [
-      "Fred Epstein: הערה 18.12 מוואטסאפ"
+      "Fred Epstein: הערה 18.12 מוואטסאפ",
+      "ריצה 16:03: Fred Epstein הערה, אישר הצעה, ממתין לטופס חתום"
     ]
   },
   "faults": [
@@ -294,6 +306,10 @@
     },
     {
       "what": "Stripe, Google Ads, GA, Meta ו-Gmail פרטי לא נסרקו בריצה הזו",
+      "severity": "medium"
+    },
+    {
+      "what": "ריצה 16:03: Stripe MCP דורש אימות, GA ו-Google Ads לא נסרקו (לא נוחשו נתונים). ליד בדיקה פנימית 'Albert' (3449013963) נוצר במנדיי, לא לקוח אמיתי. list_drafts נכשל בשגיאה, כפילות טיוטה נבדקה לפי הריצות הקודמות.",
       "severity": "medium"
     }
   ],
