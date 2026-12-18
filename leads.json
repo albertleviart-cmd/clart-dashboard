@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-18T07:15:00+02:00",
+  "updatedAt": "2026-12-18T12:15:00+02:00",
   "scanDate": "2026-12-18",
   "sources": {
     "monday": {
       "status": "ok",
-      "note": "ריצה 07:03 (18.12): 48 שעות, 12 רשומות. כפילויות: Peter J x5 (3446757148 + 4 New Lead), Rochelle Ruttenberg x2. לא נמחק. עודכנה Fred Epstein"
+      "note": "ריצה 07:03 (18.12): 48 שעות, 12 רשומות. כפילויות: Peter J x5 (3446757148 + 4 New Lead), Rochelle Ruttenberg x2. לא נמחק. עודכנה Fred Epstein || ריצה 12:03: 12 רשומות ב-48 שעות, אין חדשות מאז 07:03"
     },
     "quoMessages": {
       "status": "ok",
-      "note": "חלון 14 יום, 37 שיחות. שיחה תלויה: Robin Wagner (30x30, מחכה לתשובה ב-SMS), Mark +19175606044 (yes, not 100% certain). אלברט שלח לה קובץ PDF ב-23:20Z, בכדור שלה"
+      "note": "חלון 14 יום, 37 שיחות. שיחה תלויה: Robin Wagner (30x30, מחכה לתשובה ב-SMS), Mark +19175606044 (yes, not 100% certain). אלברט שלח לה קובץ PDF ב-23:20Z, בכדור שלה || ריצה 12:03: אין הודעות חדשות מאז 23:20Z ב-17.12"
     },
     "gmailBusiness": {
       "status": "ok",
-      "note": "48 שרשורים ב-2 ימים, סוופ 30 יום (201). טיוטה חדשה: Russel Ostroff. כבר יש טיוטה מחכה: Gloria Cohen, JCC Dallas, Lisa Moore, David Wildman, Beth Glaser, Robin Wagner, Arthur Fredman. השאר ספאם, אוטומטי, ספקים, עורכי דין, הודעות שנשלחו מאלברט או כבר נענו"
+      "note": "48 שרשורים ב-2 ימים, סוופ 30 יום (201). טיוטה חדשה: Russel Ostroff. כבר יש טיוטה מחכה: Gloria Cohen, JCC Dallas, Lisa Moore, David Wildman, Beth Glaser, Robin Wagner, Arthur Fredman. השאר ספאם, אוטומטי, ספקים, עורכי דין, הודעות שנשלחו מאלברט או כבר נענו || ריצה 12:03: אין שרשור חדש של לקוח מאז 07:03"
     },
     "gmailPrivate": {
       "status": "ok",
@@ -24,7 +24,7 @@
     },
     "stripe": {
       "status": "error",
-      "note": "שרת Stripe MCP דורש אימות מחדש, לא נסרק. הריצה הבאה תשלים לפי סימון"
+      "note": "ריצה 12:03: Stripe MCP לא מחובר (דורש אימות מחדש). לא נסרק"
     },
     "autocalls": {
       "status": "ok",
@@ -36,7 +36,7 @@
     },
     "googleAds": {
       "status": "error",
-      "note": "Composio: לא נמצא חשבון googleads_stower-chinny"
+      "note": "ריצה 12:03: Composio: חשבון googleads_stower-chinny לא נמצא"
     },
     "metaAds": {
       "status": "ok",
@@ -53,7 +53,8 @@
     "ga": {
       "status": "error",
       "note": "ריצה 12:03: Composio google_analytics ללא חיבור פעיל"
-    }
+    },
+    "analytics": null
   },
   "needsAnswer": [
     {
