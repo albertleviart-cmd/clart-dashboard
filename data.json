@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:12:14+02:00",
+  "updatedAt": "2026-12-19T20:10:00+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -45,8 +45,8 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 5.55,
-        "google": 17.68
+        "meta": 78.26,
+        "google": 33.62
       },
       "analytics": {
         "sessions": 149,
@@ -59,7 +59,7 @@
         "checkout": 0,
         "purchases": 1
       },
-      "spend": 23.23
+      "spend": 111.88
     },
     "yesterday": {
       "site": {
@@ -93,7 +93,7 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 182.6,
+        "meta": 183.94,
         "google": 53.04
       },
       "analytics": {
@@ -107,7 +107,7 @@
         "checkout": 16,
         "purchases": 15
       },
-      "spend": 235.64
+      "spend": 236.98
     },
     "last3d": {
       "site": {
@@ -151,8 +151,8 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 751.71,
-        "google": 117.7
+        "meta": 753.05,
+        "google": 133.65
       },
       "analytics": {
         "sessions": 4511,
@@ -165,7 +165,7 @@
         "checkout": 78,
         "purchases": 61
       },
-      "spend": 869.41
+      "spend": 886.7
     },
     "last7d": {
       "site": {
@@ -259,7 +259,7 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 2818.24,
+        "meta": 2819.58,
         "google": 210.2
       },
       "analytics": {
@@ -273,7 +273,7 @@
         "checkout": 107,
         "purchases": 91
       },
-      "spend": 3028.44
+      "spend": 3029.78
     },
     "last30d": {
       "site": {
@@ -467,7 +467,7 @@
         "count": 6
       },
       "spendBreakdown": {
-        "meta": 31609.67,
+        "meta": 31611.01,
         "google": 600.48
       },
       "analytics": {
@@ -481,7 +481,7 @@
         "checkout": 213,
         "purchases": 160
       },
-      "spend": 32210.15
+      "spend": 32211.49
     },
     "monthToDate": {
       "site": {
@@ -635,8 +635,8 @@
         "count": 2
       },
       "spendBreakdown": {
-        "meta": 10593.49,
-        "google": 401.39
+        "meta": 10667.54,
+        "google": 417.34
       },
       "analytics": {
         "sessions": 17677,
@@ -649,7 +649,7 @@
         "checkout": 199,
         "purchases": 159
       },
-      "spend": 10994.88
+      "spend": 11084.88
     }
   },
   "leadVelocity": {
@@ -962,7 +962,7 @@
         "date": "2026-12-19",
         "siteRevenue": 0.0,
         "closedDealsRevenue": 0,
-        "spend": 23.23,
+        "spend": 111.88,
         "roasSite": 0.0,
         "roasTotal": 0.0
       }
