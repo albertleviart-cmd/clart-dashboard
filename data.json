@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:05:28+02:00",
+  "updatedAt": "2026-12-22T20:15:00+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "חיבור google_analytics ב-Composio עדיין ללא חיבור פעיל בסשן הזה (No Active connection). periods.*.analytics ו-funnel נשארו מהריצה הקודמת."
+      "note": "חיבור google_analytics ב-Composio עדיין במצב initiated, לא Active (No Active connection). periods.*.analytics ו-funnel נשארו מהריצה הקודמת."
     }
   },
   "metaAccountNote": "חשבון ה-ILS (2111326855852065) ללא הוצאה, רק החשבון הראשי בדולרים פעיל.",
@@ -45,8 +45,8 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 5.94,
-        "google": 25.12
+        "meta": 59.92,
+        "google": 40.47
       },
       "analytics": {
         "sessions": 149,
@@ -59,7 +59,7 @@
         "checkout": 0,
         "purchases": 1
       },
-      "spend": 31.06
+      "spend": 100.39
     },
     "yesterday": {
       "site": {
@@ -83,7 +83,7 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 157.03,
+        "meta": 157.57,
         "google": 44.93
       },
       "analytics": {
@@ -97,7 +97,7 @@
         "checkout": 16,
         "purchases": 15
       },
-      "spend": 201.96
+      "spend": 202.5
     },
     "last3d": {
       "site": {
@@ -121,8 +121,8 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 523.75,
-        "google": 101.05
+        "meta": 524.29,
+        "google": 116.41
       },
       "analytics": {
         "sessions": 4511,
@@ -135,7 +135,7 @@
         "checkout": 78,
         "purchases": 61
       },
-      "spend": 624.8
+      "spend": 640.7
     },
     "last7d": {
       "site": {
@@ -189,7 +189,7 @@
         "count": 0
       },
       "spendBreakdown": {
-        "meta": 1570.38,
+        "meta": 1570.92,
         "google": 272.41
       },
       "analytics": {
@@ -203,7 +203,7 @@
         "checkout": 107,
         "purchases": 91
       },
-      "spend": 1842.79
+      "spend": 1843.33
     },
     "last30d": {
       "site": {
@@ -397,7 +397,7 @@
         "count": 5
       },
       "spendBreakdown": {
-        "meta": 29375.68,
+        "meta": 29376.22,
         "google": 683.59
       },
       "analytics": {
@@ -411,7 +411,7 @@
         "checkout": 213,
         "purchases": 160
       },
-      "spend": 30059.27
+      "spend": 30059.81
     },
     "monthToDate": {
       "site": {
@@ -565,8 +565,8 @@
         "count": 2
       },
       "spendBreakdown": {
-        "meta": 11119.08,
-        "google": 522.02
+        "meta": 11173.6,
+        "google": 537.37
       },
       "analytics": {
         "sessions": 17677,
@@ -579,7 +579,7 @@
         "checkout": 199,
         "purchases": 159
       },
-      "spend": 11641.1
+      "spend": 11710.97
     }
   },
   "leadVelocity": {
@@ -892,7 +892,7 @@
         "date": "2026-12-22",
         "siteRevenue": 0.0,
         "closedDealsRevenue": 0,
-        "spend": 31.06,
+        "spend": 100.39,
         "roasSite": 0.0,
         "roasTotal": 0.0
       }
