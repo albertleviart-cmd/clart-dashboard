@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:12:20+02:00",
+  "updatedAt": "2026-12-26T08:12:30+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "חיבור google_analytics ב-Composio עדיין ללא חיבור פעיל (No active connection found for toolkit). periods.*.analytics ו-funnel נשארו מהריצה הקודמת."
+      "note": "חיבור google_analytics ב-Composio עדיין ללא חיבור פעיל (סטטוס initiated, לא active). periods.*.analytics ו-funnel נשארו מהריצה הקודמת."
     }
   },
   "metaAccountNote": "חשבון ה-ILS (2111326855852065) ללא הוצאה, רק החשבון הראשי בדולרים פעיל.",
@@ -45,10 +45,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 47.3,
-        "google": 19.3
+        "meta": 3.51,
+        "google": 0.42
       },
-      "spend": 66.6,
+      "spend": 3.93,
       "analytics": {
         "sessions": 149,
         "transactions": 1
@@ -63,30 +63,30 @@
     },
     "yesterday": {
       "site": {
-        "revenue": 50.15,
+        "revenue": 305.15,
         "orders": 1
       },
       "byState": [
         {
-          "state": "IL",
-          "revenue": 50.15,
+          "state": "MD",
+          "revenue": 305.15,
           "orders": 1
         }
       ],
       "repeatCustomers": {
-        "count": 0,
+        "count": 1,
         "totalCustomers": 1,
-        "percent": 0.0
+        "percent": 100.0
       },
       "closedDeals": {
         "count": 0,
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 116.53,
-        "google": 35.71
+        "meta": 98.03,
+        "google": 20.69
       },
-      "spend": 152.24,
+      "spend": 118.72,
       "analytics": {
         "sessions": 940,
         "transactions": 15
@@ -101,13 +101,13 @@
     },
     "last3d": {
       "site": {
-        "revenue": 179.15,
+        "revenue": 355.3,
         "orders": 2
       },
       "byState": [
         {
           "state": "MD",
-          "revenue": 129.0,
+          "revenue": 305.15,
           "orders": 1
         },
         {
@@ -126,10 +126,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 331.47,
-        "google": 89.85
+        "meta": 306.52,
+        "google": 56.83
       },
-      "spend": 421.32,
+      "spend": 363.35,
       "analytics": {
         "sessions": 4511,
         "transactions": 61
@@ -144,35 +144,35 @@
     },
     "last7d": {
       "site": {
-        "revenue": 295.25,
-        "orders": 3
+        "revenue": 600.4,
+        "orders": 4
       },
       "byState": [
+        {
+          "state": "MD",
+          "revenue": 434.15,
+          "orders": 2
+        },
         {
           "state": "IL",
           "revenue": 166.25,
           "orders": 2
-        },
-        {
-          "state": "MD",
-          "revenue": 129.0,
-          "orders": 1
         }
       ],
       "repeatCustomers": {
-        "count": 1,
-        "totalCustomers": 3,
-        "percent": 33.3
+        "count": 2,
+        "totalCustomers": 4,
+        "percent": 50.0
       },
       "closedDeals": {
         "count": 0,
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 1039.85,
-        "google": 280.44
+        "meta": 953.83,
+        "google": 248.09
       },
-      "spend": 1320.29,
+      "spend": 1201.92,
       "analytics": {
         "sessions": 8713,
         "transactions": 91
@@ -187,8 +187,8 @@
     },
     "last30d": {
       "site": {
-        "revenue": 56062.49,
-        "orders": 242
+        "revenue": 56367.64,
+        "orders": 243
       },
       "byState": [
         {
@@ -247,14 +247,14 @@
           "orders": 4
         },
         {
+          "state": "MD",
+          "revenue": 1362.35,
+          "orders": 9
+        },
+        {
           "state": "DE",
           "revenue": 1173.15,
           "orders": 2
-        },
-        {
-          "state": "MD",
-          "revenue": 1057.2,
-          "orders": 8
         },
         {
           "state": "NC",
@@ -353,19 +353,19 @@
         }
       ],
       "repeatCustomers": {
-        "count": 17,
+        "count": 18,
         "totalCustomers": 235,
-        "percent": 7.2
+        "percent": 7.7
       },
       "closedDeals": {
         "count": 5,
         "revenue": 6362.05
       },
       "spendBreakdown": {
-        "meta": 25386.7,
-        "google": 727.71
+        "meta": 23885.42,
+        "google": 741.28
       },
-      "spend": 26114.41,
+      "spend": 24626.7,
       "analytics": {
         "sessions": 18414,
         "transactions": 160
@@ -380,8 +380,8 @@
     },
     "monthToDate": {
       "site": {
-        "revenue": 27981.47,
-        "orders": 144
+        "revenue": 28286.62,
+        "orders": 145
       },
       "byState": [
         {
@@ -410,14 +410,14 @@
           "orders": 6
         },
         {
+          "state": "MD",
+          "revenue": 1362.35,
+          "orders": 9
+        },
+        {
           "state": "CA",
           "revenue": 1057.2,
           "orders": 4
-        },
-        {
-          "state": "MD",
-          "revenue": 1057.2,
-          "orders": 8
         },
         {
           "state": "NC",
@@ -521,19 +521,19 @@
         }
       ],
       "repeatCustomers": {
-        "count": 16,
+        "count": 17,
         "totalCustomers": 141,
-        "percent": 11.3
+        "percent": 12.1
       },
       "closedDeals": {
         "count": 2,
         "revenue": 4000
       },
       "spendBreakdown": {
-        "meta": 11492.49,
-        "google": 630.41
+        "meta": 11546.73,
+        "google": 632.22
       },
-      "spend": 12122.9,
+      "spend": 12178.95,
       "analytics": {
         "sessions": 17677,
         "transactions": 159
@@ -550,9 +550,9 @@
   "leadVelocity": {
     "today": 0,
     "yesterday": 0,
-    "last7d": 1,
-    "last14d": 25,
-    "last30d": 75
+    "last7d": 0,
+    "last14d": 24,
+    "last30d": 72
   },
   "leadSources": {
     "today": {
@@ -566,19 +566,19 @@
       "other": 0
     },
     "last7d": {
-      "total": 1,
-      "form": 1,
+      "total": 0,
+      "form": 0,
       "other": 0
     },
     "last14d": {
-      "total": 25,
+      "total": 24,
       "form": 9,
-      "other": 16
+      "other": 15
     },
     "last30d": {
-      "total": 75,
-      "form": 36,
-      "other": 39
+      "total": 72,
+      "form": 34,
+      "other": 38
     }
   },
   "funnel": [
@@ -621,14 +621,6 @@
   "totalLeads": 1951,
   "history": {
     "days": [
-      {
-        "date": "2026-11-26",
-        "siteRevenue": 1529.2,
-        "closedDealsRevenue": 0,
-        "spend": 2495.63,
-        "roasSite": 0.61,
-        "roasTotal": 0.61
-      },
       {
         "date": "2026-11-27",
         "siteRevenue": 6795.5,
@@ -858,6 +850,14 @@
         "siteRevenue": 0.0,
         "closedDealsRevenue": 0,
         "spend": 66.6,
+        "roasSite": 0.0,
+        "roasTotal": 0.0
+      },
+      {
+        "date": "2026-12-26",
+        "siteRevenue": 0.0,
+        "closedDealsRevenue": 0,
+        "spend": 3.93,
         "roasSite": 0.0,
         "roasTotal": 0.0
       }
