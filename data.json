@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:10:00+02:00",
+  "updatedAt": "2026-12-29T20:11:14+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -51,10 +51,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 4.17,
-        "google": 0.29
+        "meta": 49.49,
+        "google": 2.13
       },
-      "spend": 4.46,
+      "spend": 51.62,
       "analytics": {
         "sessions": 149,
         "transactions": 1
@@ -89,10 +89,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 123.26,
+        "meta": 124.54,
         "google": 15.96
       },
-      "spend": 139.22,
+      "spend": 140.50,
       "analytics": {
         "sessions": 940,
         "transactions": 15
@@ -127,10 +127,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 341.57,
-        "google": 22.23
+        "meta": 342.85,
+        "google": 24.07
       },
-      "spend": 363.8,
+      "spend": 366.92,
       "analytics": {
         "sessions": 4511,
         "transactions": 61
@@ -175,10 +175,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 772.55,
+        "meta": 773.83,
         "google": 157.57
       },
-      "spend": 930.12,
+      "spend": 931.40,
       "analytics": {
         "sessions": 8713,
         "transactions": 91
@@ -348,10 +348,10 @@
         "revenue": 5476
       },
       "spendBreakdown": {
-        "meta": 16659.95,
+        "meta": 16661.23,
         "google": 703.98
       },
-      "spend": 17363.93,
+      "spend": 17365.21,
       "analytics": {
         "sessions": 18414,
         "transactions": 160
@@ -516,10 +516,10 @@
         "revenue": 4000
       },
       "spendBreakdown": {
-        "meta": 11890.44,
-        "google": 654.76
+        "meta": 11937.04,
+        "google": 656.6
       },
-      "spend": 12545.2,
+      "spend": 12593.64,
       "analytics": {
         "sessions": 17677,
         "transactions": 159
@@ -843,9 +843,9 @@
         "date": "2026-12-29",
         "siteRevenue": 594.15,
         "closedDealsRevenue": 0,
-        "spend": 4.46,
-        "roasSite": 133.22,
-        "roasTotal": 133.22
+        "spend": 51.62,
+        "roasSite": 11.51,
+        "roasTotal": 11.51
       }
     ]
   }
