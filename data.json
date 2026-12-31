@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:20:00+02:00",
+  "updatedAt": "2026-12-31T20:06:00+02:00",
   "sources": {
     "monday": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "googleAnalytics": {
       "status": "error",
-      "note": "אין חיבור פעיל ל-google_analytics ב-Composio (toolkit status: initiated, לא active). periods.*.analytics ו-funnel נשארו מהריצה הקודמת."
+      "note": "אין חיבור פעיל ל-google_analytics ב-Composio (toolkit status: no active connection). periods.*.analytics ו-funnel נשארו מהריצה הקודמת."
     }
   },
   "metaAccountNote": "חשבון ה-ILS (2111326855852065) ללא הוצאה, רק החשבון הראשי בדולרים פעיל.",
@@ -51,10 +51,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 20.02,
+        "meta": 161.32,
         "google": 6.29
       },
-      "spend": 26.31,
+      "spend": 167.61,
       "analytics": {
         "sessions": 149,
         "transactions": 1
@@ -99,10 +99,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 264.1,
+        "meta": 266.58,
         "google": 13.56
       },
-      "spend": 277.66,
+      "spend": 280.14,
       "analytics": {
         "sessions": 940,
         "transactions": 15
@@ -162,10 +162,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 508.12,
+        "meta": 510.6,
         "google": 24.48
       },
-      "spend": 532.60,
+      "spend": 535.08,
       "analytics": {
         "sessions": 4511,
         "transactions": 61
@@ -225,10 +225,10 @@
         "revenue": 0
       },
       "spendBreakdown": {
-        "meta": 942.47,
+        "meta": 944.95,
         "google": 97.26
       },
-      "spend": 1039.73,
+      "spend": 1042.21,
       "analytics": {
         "sessions": 8713,
         "transactions": 91
@@ -388,10 +388,10 @@
         "revenue": 4000
       },
       "spendBreakdown": {
-        "meta": 12271.13,
+        "meta": 12273.61,
         "google": 672.66
       },
-      "spend": 12943.79,
+      "spend": 12946.27,
       "analytics": {
         "sessions": 18414,
         "transactions": 160
@@ -556,10 +556,10 @@
         "revenue": 4000
       },
       "spendBreakdown": {
-        "meta": 12291.15,
+        "meta": 12434.93,
         "google": 678.95
       },
-      "spend": 12970.10,
+      "spend": 13113.88,
       "analytics": {
         "sessions": 17677,
         "transactions": 159
@@ -875,7 +875,7 @@
         "date": "2026-12-30",
         "siteRevenue": 581.4,
         "closedDealsRevenue": 0,
-        "spend": 101.80,
+        "spend": 101.8,
         "roasSite": 5.71,
         "roasTotal": 5.71
       },
@@ -883,9 +883,9 @@
         "date": "2026-12-31",
         "siteRevenue": 655.18,
         "closedDealsRevenue": 0,
-        "spend": 26.31,
-        "roasSite": 24.9,
-        "roasTotal": 24.9
+        "spend": 167.61,
+        "roasSite": 3.91,
+        "roasTotal": 3.91
       }
     ]
   }
